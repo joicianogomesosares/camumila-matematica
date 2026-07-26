@@ -1,0 +1,12115 @@
+# Temas de Ciência da Computação — Mapa Completo
+
+> Enumeração hierárquica exaustiva dos temas de Ciência da Computação, ancorada no
+> **ACM Computing Classification System (CCS 2012)** e no currículo **ACM/IEEE CS2023**.
+> Estrutura: Área → Subárea → Tema → Subtema. Este é o insumo da **Fase 0** da metodologia
+> da Camumila (a taxonomia de onde cada NUC nasce). Somente nomes, sem descrições.
+
+**Totais:** 15 áreas · 253 subáreas · 1542 temas · 9525 subtemas · 444 itens complementares (apêndice).
+
+## Índice de áreas
+
+1. Teoria da Computação
+2. Algoritmos e Estruturas de Dados
+3. Fundamentos Matematicos e Estatisticos da Computacao
+4. Linguagens de Programação e Compiladores
+5. Engenharia de Software e Fundamentos de Desenvolvimento
+6. Arquitetura, Organizacao de Computadores e Hardware
+7. Sistemas Operacionais e Fundamentos de Sistemas
+8. Redes de Computadores e Comunicação
+9. Computação Paralela e Distribuída e Concorrência
+10. Gerenciamento de Dados, Bancos de Dados e Sistemas de Informacao
+11. Inteligência Artificial e Aprendizado de Máquina
+12. Computacao Grafica, Visualizacao, Multimidia e Interacao Humano-Computador
+13. Seguranca, Privacidade e Criptografia
+14. Ciência de Dados, Recuperação de Informação e Analítica
+15. Computação Aplicada, Interdisciplinar e Emergente + Tópicos Sociais/Profissionais
+
+---
+
+## 1. Teoria da Computação
+
+### Autômatos e Linguagens Formais
+- **Linguagens Regulares e Autômatos Finitos**
+  - Autômatos Finitos Determinísticos (AFD)
+  - Autômatos Finitos Não-Determinísticos (AFN)
+  - Equivalência AFD-AFN (construção de subconjuntos)
+  - Autômatos finitos com transições-ε
+  - Expressões Regulares
+  - Teorema de Kleene
+  - Lema do Bombeamento para linguagens regulares
+  - Minimização de autômatos (algoritmos de Hopcroft e Moore)
+  - Teorema de Myhill-Nerode
+  - Autômatos finitos de duas vias (two-way DFA)
+  - Máquinas de Mealy e Moore (autômatos com saída)
+  - Propriedades de fechamento das linguagens regulares
+  - Autômatos finitos alternados
+  - Gramáticas regulares
+- **Linguagens Livres de Contexto e Autômatos de Pilha**
+  - Gramáticas Livres de Contexto (GLC)
+  - Árvores de derivação
+  - Ambiguidade e gramáticas ambíguas
+  - Forma Normal de Chomsky
+  - Forma Normal de Greibach
+  - Autômatos de Pilha (PDA)
+  - Autômatos de Pilha Determinísticos (DPDA)
+  - Equivalência entre GLC e autômatos de pilha
+  - Lema do Bombeamento para linguagens livres de contexto
+  - Propriedades de fechamento das linguagens livres de contexto
+  - Algoritmo CYK (Cocke-Younger-Kasami)
+  - Análise sintática (parsing) LL e LR
+  - Linguagens livres de contexto determinísticas
+- **Linguagens Sensíveis ao Contexto e Autômatos Limitados Linearmente**
+  - Gramáticas Sensíveis ao Contexto
+  - Autômatos Limitados Linearmente (LBA)
+  - Gramáticas irrestritas (tipo 0)
+  - Linguagens recursivamente enumeráveis
+- **Hierarquia de Chomsky**
+  - Gramáticas tipo 0 (irrestritas)
+  - Gramáticas tipo 1 (sensíveis ao contexto)
+  - Gramáticas tipo 2 (livres de contexto)
+  - Gramáticas tipo 3 (regulares)
+  - Correspondência entre classes de gramáticas e modelos de autômatos
+  - Relações de inclusão entre as classes
+- **Máquinas de Turing como Reconhecedores**
+  - Máquina de Turing determinística
+  - Máquina de Turing não-determinística
+  - Variações (múltiplas fitas, fita bi-infinita, multidimensional)
+  - Linguagens recursivas e recursivamente enumeráveis
+- **Tópicos Avançados em Autômatos**
+  - Autômatos sobre palavras infinitas (ω-autômatos)
+  - Autômatos de Büchi
+  - Autômatos de Rabin, Muller e Streett
+  - Autômatos de paridade
+  - Autômatos de árvore (tree automata)
+  - Transdutores finitos
+  - Autômatos ponderados (weighted automata)
+  - Autômatos temporizados (timed automata)
+  - Autômatos celulares
+  - Teoria algébrica de autômatos (monoide sintático, teorema de Krohn-Rhodes)
+  - Autômatos probabilísticos
+
+### Computabilidade e Decidibilidade
+- **Modelos de Computação**
+  - Máquina de Turing universal
+  - Tese de Church-Turing
+  - Cálculo lambda
+  - Funções primitivas recursivas
+  - Funções parciais recursivas e μ-recursão
+  - Máquinas de registradores (RAM, máquina de Minsky)
+  - Sistemas de reescrita e sistemas canônicos de Post
+  - Equivalência entre modelos de computação
+- **Decidibilidade e Indecidibilidade**
+  - Problemas decidíveis
+  - Problema da parada (Halting Problem)
+  - Método da diagonalização
+  - Redução de mapeamento (many-one)
+  - Redução de Turing
+  - Teorema de Rice
+  - Problema da correspondência de Post (PCP)
+  - Indecidibilidade de problemas sobre gramáticas
+  - Indecidibilidade da equivalência de linguagens livres de contexto
+- **Conjuntos Recursivos e Recursivamente Enumeráveis**
+  - Conjuntos recursivos (decidíveis)
+  - Conjuntos recursivamente enumeráveis
+  - Conjuntos co-recursivamente enumeráveis
+  - Teorema da enumeração
+  - Teorema s-m-n
+  - Teorema da recursão (ponto fixo de Kleene)
+  - Conjuntos produtivos e criativos
+  - Conjuntos simples
+- **Graus de Indecidibilidade**
+  - Redutibilidade de Turing
+  - Graus de Turing
+  - Graus de resolubilidade (degrees of unsolvability)
+  - Hierarquia aritmética
+  - Hierarquia hiperaritmética
+  - Problema de Post
+  - Método de prioridade (finite injury)
+  - Oráculos e computação relativa
+- **Teoria da Recursão Avançada**
+  - Funções computáveis por oráculo
+  - Salto de Turing (Turing jump)
+  - Reducibilidades fortes (truth-table, many-one)
+  - Conjuntos imunes e bi-imunes
+  - Teoria da recursão generalizada e de ordem superior
+
+### Teoria da Complexidade Computacional
+- **Fundamentos e Modelos de Custo**
+  - Complexidade de tempo
+  - Complexidade de espaço
+  - Notação assintótica em complexidade
+  - Teoremas de aceleração linear e compressão de fita
+  - Tese de Church-Turing estendida
+  - Modelos de máquina alternativos (RAM)
+- **Classes de Complexidade de Tempo**
+  - Classe P
+  - Classe NP
+  - Classe co-NP
+  - Classe EXP (EXPTIME)
+  - Classe NEXP
+  - Verificadores polinomiais
+  - Certificados e testemunhas
+- **Classes de Complexidade de Espaço**
+  - Classe L (LOGSPACE)
+  - Classe NL (NLOGSPACE)
+  - Classe PSPACE
+  - Classe EXPSPACE
+  - Teorema de Savitch
+  - Teorema de Immerman-Szelepcsényi
+  - Reducibilidade em espaço logarítmico
+- **Reduções e Completude**
+  - Redução de Karp (many-one polinomial)
+  - Redução de Cook (Turing polinomial)
+  - NP-completude
+  - Teorema de Cook-Levin
+  - SAT e 3-SAT
+  - Problemas NP-completos clássicos (clique, cobertura de vértices, ciclo hamiltoniano, mochila, coloração)
+  - PSPACE-completude (QBF/TQBF, jogos)
+  - P-completude
+  - NL-completude (conectividade de grafos)
+- **Teoremas de Hierarquia e Separações**
+  - Teorema da hierarquia de tempo
+  - Teorema da hierarquia de espaço
+  - Teorema da lacuna (gap theorem)
+  - Teorema de aceleração de Blum
+  - Relações entre classes (L ⊆ NL ⊆ P ⊆ NP ⊆ PSPACE ⊆ EXP)
+  - Problema P versus NP
+  - Relativização e teorema de Baker-Gill-Solovay
+- **Hierarquia Polinomial**
+  - Classes Σ_k e Π_k
+  - Definição por quantificadores alternados
+  - Definição por oráculos
+  - Colapso da hierarquia polinomial
+  - Classe PH e relação com PSPACE
+- **Complexidade Aleatorizada**
+  - Classe BPP
+  - Classes RP e co-RP
+  - Classe ZPP
+  - Classe PP
+  - Algoritmos de Monte Carlo e Las Vegas
+  - Amplificação de probabilidade
+  - Desaleatorização (derandomization)
+  - Geradores pseudoaleatórios
+  - Hipótese BPP = P
+- **Contagem e Complexidade #P**
+  - Classe #P
+  - #P-completude
+  - Permanente e teorema de Valiant
+  - Classe ⊕P (Parity-P)
+  - Teorema de Toda
+  - Contagem aproximada
+- **Provas Interativas e PCP**
+  - Sistemas de prova interativa (IP)
+  - Teorema IP = PSPACE
+  - Provas interativas com múltiplos provadores (MIP)
+  - Teorema MIP = NEXP
+  - Provas de conhecimento zero (zero-knowledge)
+  - Provas verificáveis probabilisticamente (PCP)
+  - Teorema PCP
+  - Classes de Arthur-Merlin (AM e MA)
+- **Complexidade de Caso Médio**
+  - Complexidade de caso médio
+  - Classe DistNP
+  - Problemas distribucionais
+  - Reduções que preservam distribuição
+  - Conexão pior caso versus caso médio
+- **Inaproximabilidade e Otimização**
+  - Esquemas de aproximação (PTAS, FPTAS)
+  - Classe APX
+  - Reduções que preservam aproximação (L-redução, AP-redução)
+  - Teorema PCP e limites de inaproximabilidade
+  - Conjectura dos Jogos Únicos (Unique Games Conjecture)
+  - Problemas de gap (gap problems)
+- **Complexidade Estrutural**
+  - Conjuntos esparsos e teorema de Mahaney
+  - Classes com advice e P/poly
+  - Teorema de Karp-Lipton
+  - Auto-redutibilidade
+  - Conjectura de isomorfismo de Berman-Hartmanis
+- **Complexidade de Prova (Proof Complexity)**
+  - Sistemas de prova proposicional
+  - Resolução
+  - Sistemas de Frege
+  - Limites inferiores para tamanho de prova
+  - Relação com NP versus co-NP
+- **Complexidade de Grão Fino (Fine-Grained)**
+  - Hipótese do tempo exponencial (ETH e SETH)
+  - Conjecturas de dureza (3SUM, produto de matrizes, APSP)
+  - Reduções de grão fino
+  - Limites inferiores condicionais
+
+### Complexidade de Circuitos
+- **Modelos de Circuitos Booleanos**
+  - Circuitos booleanos
+  - Fórmulas booleanas
+  - Tamanho e profundidade de circuitos
+  - Fan-in e fan-out
+  - Bases de portas lógicas
+  - Circuitos uniformes e não-uniformes
+- **Classes de Circuitos**
+  - Classe AC0
+  - Classe AC^k
+  - Hierarquia NC (NC^1, NC^2)
+  - Classe TC0 (portas de limiar)
+  - Classe ACC0
+  - Classe P/poly
+  - Relação entre NC e P (paralelismo)
+- **Limites Inferiores para Circuitos**
+  - Limites inferiores para AC0 (switching lemma de Håstad)
+  - Limites inferiores para circuitos monótonos (método de aproximações de Razborov)
+  - Limites para ACC0 (Williams)
+  - Método dos polinômios (Razborov-Smolensky)
+  - Barreira das provas naturais (Razborov-Rudich)
+- **Complexidade Algébrica e Aritmética**
+  - Circuitos aritméticos
+  - Complexidade do determinante e do permanente
+  - Classes VP e VNP (modelo de Valiant)
+  - Fórmulas aritméticas
+  - Limites inferiores algébricos
+  - Teste de identidade polinomial (PIT)
+- **Programas de Ramificação (Branching Programs)**
+  - Programas de ramificação
+  - Programas de ramificação de largura limitada
+  - Teorema de Barrington
+  - Programas de ramificação ordenados (OBDD)
+  - Diagramas de decisão binária (BDD)
+
+### Complexidade de Comunicação
+- **Modelo Determinístico**
+  - Modelo de dois jogadores (Alice e Bob)
+  - Complexidade de comunicação determinística
+  - Matriz de comunicação
+  - Cobertura por retângulos monocromáticos
+  - Posto (rank) e limites inferiores
+  - Método de fooling set
+  - Árvores de protocolo
+- **Modelos Não-Determinístico e Aleatorizado**
+  - Complexidade de comunicação não-determinística
+  - Complexidade de comunicação aleatorizada (moedas públicas e privadas)
+  - Teorema de Newman
+  - Complexidade de comunicação quântica
+  - Método da discrepância
+- **Modelos Multipartidos**
+  - Modelo number-on-forehead
+  - Modelo number-in-hand
+  - Comunicação em múltiplas partes
+  - Limites inferiores multipartidos
+- **Aplicações**
+  - Limites inferiores para estruturas de dados
+  - Limites inferiores para streaming
+  - Jogos de Karchmer-Wigderson (profundidade de circuitos)
+  - Complexidade de informação (information complexity)
+
+### Complexidade Parametrizada
+- **Fundamentos**
+  - Problemas parametrizados
+  - Tratabilidade por parâmetro fixo (FPT)
+  - Núcleo do problema (kernelization)
+  - Limites de tamanho de kernel
+  - Parâmetros estruturais
+- **Hierarquia W e Classes**
+  - Hierarquia W (W[1], W[2], W[t])
+  - Classe W[P]
+  - Classe XP
+  - Classe para-NP
+  - Reduções parametrizadas
+  - W[1]-dureza e W[2]-dureza
+- **Técnicas Algorítmicas**
+  - Árvores de busca limitada (bounded search trees)
+  - Programação dinâmica sobre decomposições em árvore (treewidth)
+  - Codificação por cores (color coding)
+  - Compressão iterativa (iterative compression)
+  - Teorema de Courcelle (MSO em largura de árvore limitada)
+  - Decomposições de grafos (treewidth, pathwidth, cliquewidth)
+- **Limites Inferiores Parametrizados**
+  - Limites baseados em ETH
+  - Não-existência de kernel polinomial (composição e OR/AND-composition)
+  - Dicotomias de complexidade parametrizada
+
+### Teoria da Informação Algorítmica (Complexidade de Kolmogorov)
+- **Complexidade de Kolmogorov**
+  - Complexidade de Kolmogorov simples (plain)
+  - Complexidade de Kolmogorov de prefixo
+  - Teorema da invariância
+  - Incompressibilidade e strings aleatórias
+  - Método da incompressibilidade
+- **Aleatoriedade Algorítmica**
+  - Aleatoriedade de Martin-Löf
+  - Testes de aleatoriedade efetivos
+  - Sequências normais e aleatórias
+  - Ω de Chaitin (probabilidade de parada)
+  - Teoria da aleatoriedade efetiva
+- **Informação e Conteúdo**
+  - Informação mútua algorítmica
+  - Complexidade condicional
+  - Profundidade lógica (logical depth)
+  - Sofisticação (sophistication)
+  - Relação com a entropia de Shannon
+- **Aplicações**
+  - Distância de informação normalizada
+  - Princípio da descrição mínima (MDL)
+  - Indução de Solomonoff
+  - Aplicações em limites inferiores
+
+### Computação Quântica Teórica
+- **Fundamentos**
+  - Qubits e estados quânticos
+  - Superposição e emaranhamento
+  - Portas quânticas e circuitos quânticos
+  - Modelo de circuito quântico
+  - Medição quântica
+  - Teorema da não-clonagem
+- **Algoritmos Quânticos**
+  - Transformada quântica de Fourier
+  - Algoritmo de Shor (fatoração)
+  - Algoritmo de Grover (busca)
+  - Estimativa de fase quântica
+  - Problema do subgrupo oculto
+  - Passeios quânticos (quantum walks)
+  - Algoritmos de Deutsch-Jozsa e Simon
+- **Classes de Complexidade Quântica**
+  - Classe BQP
+  - Classe QMA
+  - Classe QIP
+  - Relação entre BQP e classes clássicas
+  - Complexidade de consulta quântica (query complexity)
+- **Informação Quântica Teórica**
+  - Códigos de correção de erro quânticos
+  - Teorema do limiar (threshold theorem) e tolerância a falhas
+  - Emaranhamento como recurso
+  - Entropia de von Neumann
+  - Teleportação quântica e codificação superdensa
+- **Modelos Alternativos**
+  - Computação quântica adiabática
+  - Computação quântica baseada em medição
+  - Computação quântica topológica
+  - Amostragem de bósons (boson sampling)
+  - Vantagem/supremacia quântica
+
+### Teoria dos Tipos e Lógica na Computação
+- **Lógica Matemática para Computação**
+  - Lógica proposicional
+  - Lógica de primeira ordem
+  - Sistemas de dedução (dedução natural, cálculo de sequentes, sistema de Hilbert)
+  - Teorema da completude
+  - Teorema da compacidade
+  - Teoremas de incompletude de Gödel
+  - Teoria da prova (proof theory)
+- **Cálculo Lambda**
+  - Cálculo lambda não-tipado
+  - Redução beta e forma normal
+  - Teorema de Church-Rosser (confluência)
+  - Lógica combinatória e combinadores
+  - Estratégias de avaliação (call-by-name, call-by-value)
+  - Codificações de Church
+- **Sistemas de Tipos**
+  - Cálculo lambda simplesmente tipado
+  - Polimorfismo (System F, cálculo lambda de segunda ordem)
+  - Inferência de tipos (algoritmo de Hindley-Milner)
+  - Tipos dependentes
+  - Tipos indutivos e coindutivos
+  - Subtipagem
+  - Cubo lambda de Barendregt
+  - Cálculo de construções
+- **Correspondência de Curry-Howard**
+  - Isomorfismo proposições-como-tipos
+  - Provas-como-programas
+  - Correspondência entre lógica intuicionista e tipos
+  - Extração de programas a partir de provas
+  - Lógica linear e tipos lineares
+- **Lógica na Verificação**
+  - Lógica de Hoare
+  - Lógica temporal (LTL, CTL, CTL*)
+  - Lógica de separação (separation logic)
+  - Mu-cálculo (μ-calculus)
+  - Lógicas modais e dinâmicas na computação
+- **Fundamentos e Assistentes de Prova**
+  - Teoria dos tipos de Martin-Löf
+  - Teoria homotópica dos tipos (HoTT)
+  - Fundamentos univalentes
+  - Assistentes de prova (Coq, Agda, Lean)
+  - Verificação formal de teoremas
+
+### Semântica Formal
+- **Semântica Operacional**
+  - Semântica operacional estrutural (SOS)
+  - Semântica de passos pequenos (small-step)
+  - Semântica de passos grandes (big-step / natural)
+  - Sistemas de transição rotulados
+  - Relações de redução
+- **Semântica Denotacional**
+  - Teoria de domínios (domain theory)
+  - Ordens parciais completas (CPOs)
+  - Funções contínuas de Scott
+  - Teorema do ponto fixo de Kleene
+  - Domínios de Scott
+- **Semântica Axiomática**
+  - Lógica de Hoare
+  - Pré-condições e pós-condições
+  - Transformadores de predicados (weakest precondition de Dijkstra)
+  - Invariantes de laço
+  - Correção parcial e total
+- **Teoria da Concorrência**
+  - Cálculo de sistemas comunicantes (CCS)
+  - Processos sequenciais comunicantes (CSP)
+  - Cálculo-pi (π-calculus)
+  - Redes de Petri
+  - Bissimulação e equivalências comportamentais
+  - Álgebra de processos
+  - Modelo de atores
+- **Semântica de Jogos e Categórica**
+  - Semântica de jogos (game semantics)
+  - Semântica categórica
+  - Abstração plena (full abstraction)
+  - Semântica de continuações
+  - Mônadas e efeitos computacionais
+
+### Teoria das Categorias Aplicada
+- **Conceitos Fundamentais**
+  - Categorias, objetos e morfismos
+  - Functores
+  - Transformações naturais
+  - Isomorfismos e equivalências de categorias
+  - Categorias duais e princípio da dualidade
+  - Diagramas comutativos
+- **Construções Universais**
+  - Objetos inicial e terminal
+  - Produtos e coprodutos
+  - Limites e colimites
+  - Pullbacks e pushouts
+  - Equalizadores e coequalizadores
+  - Propriedades universais
+- **Adjunções e Mônadas**
+  - Functores adjuntos
+  - Unidade e counidade
+  - Mônadas e comônadas
+  - Álgebras de Eilenberg-Moore
+  - Categoria de Kleisli
+  - Mônadas em programação funcional
+- **Categorias Cartesianas Fechadas e Lógica**
+  - Categorias cartesianas fechadas
+  - Objeto exponencial
+  - Correspondência com o cálculo lambda tipado
+  - Topos e teoria de topos
+  - Semântica categórica da lógica
+- **Teoria de Categorias de Ordem Superior**
+  - Categorias monoidais
+  - Categorias monoidais simétricas e trançadas
+  - Bicategorias e 2-categorias
+  - Categorias enriquecidas
+  - ∞-categorias
+  - Teoria de categorias aplicada (applied category theory)
+
+## 2. Algoritmos e Estruturas de Dados
+
+### Análise de Algoritmos
+- **Análise Assintótica**
+  - Notação O (Big-O)
+  - Notação Ω (Big-Omega)
+  - Notação Θ (Big-Theta)
+  - Notação o pequeno
+  - Notação ω pequeno
+  - Ordens de crescimento
+  - Comparação de funções assintóticas
+  - Cotas superiores e inferiores
+  - Termos dominantes
+- **Análise de Pior, Médio e Melhor Caso**
+  - Análise de pior caso
+  - Análise de caso médio
+  - Análise de melhor caso
+  - Distribuição de entradas
+  - Análise de sensibilidade
+- **Análise Probabilística**
+  - Esperança e linearidade da esperança
+  - Variáveis indicadoras
+  - Variância
+  - Argumento probabilístico
+  - Análise em média sobre entradas aleatórias
+- **Análise Amortizada**
+  - Método agregado
+  - Método contábil (accounting)
+  - Método do potencial
+  - Custo amortizado de tabelas dinâmicas
+  - Amortização em estruturas de dados
+- **Recorrências**
+  - Método da substituição
+  - Árvore de recursão
+  - Teorema Mestre (Master Theorem)
+  - Método de Akra-Bazzi
+  - Recorrências lineares homogêneas
+  - Recorrências de divisão-e-conquista
+  - Funções geradoras aplicadas a recorrências
+- **Complexidade de Tempo e Espaço**
+  - Complexidade de tempo
+  - Complexidade de espaço
+  - Tradeoff tempo-espaço
+  - Complexidade de saída (output-sensitive)
+  - Complexidade de bits vs operações
+- **Modelos de Computação**
+  - Máquina RAM (Random Access Machine)
+  - Word RAM
+  - Modelo de comparação
+  - Modelo cell-probe
+  - Modelo de memória externa (I/O model)
+  - Modelo cache-oblivious
+  - Modelo de árvore de decisão
+  - Máquina de ponteiros (pointer machine)
+- **Limites Inferiores**
+  - Limite Ω(n log n) para ordenação por comparação
+  - Árvores de decisão
+  - Argumento da adversária
+  - Argumentos de teoria da informação
+  - Limites inferiores em cell-probe
+
+### Paradigmas de Projeto de Algoritmos
+- **Divisão e Conquista**
+  - Merge sort
+  - Quicksort
+  - Multiplicação de Karatsuba
+  - Algoritmo de Strassen
+  - Par de pontos mais próximo
+  - Transformada rápida de Fourier (FFT)
+  - Seleção por mediana das medianas
+  - Exponenciação rápida
+- **Algoritmos Gulosos (Greedy)**
+  - Propriedade da escolha gulosa
+  - Subestrutura ótima
+  - Escalonamento de atividades
+  - Codificação de Huffman
+  - Troco de moedas
+  - Fundamentação por matroides
+  - Escalonamento com prazos e penalidades
+- **Programação Dinâmica**
+  - Memoização (top-down)
+  - Abordagem bottom-up
+  - Subsequência comum mais longa (LCS)
+  - Problema da mochila (knapsack)
+  - Multiplicação de cadeias de matrizes
+  - Distância de edição
+  - DP em intervalos
+  - DP em árvores
+  - DP com máscara de bits (bitmask)
+  - DP em dígitos
+  - Convex hull trick
+  - Divide-and-conquer optimization
+  - Knuth optimization
+- **Backtracking**
+  - N-rainhas
+  - Enumeração de soluções
+  - Poda (pruning)
+  - Satisfação de restrições
+  - Sudoku
+  - Coloração de grafos por backtracking
+- **Branch and Bound**
+  - Funções de limite (bounding)
+  - Estratégias de ramificação
+  - Busca best-first
+  - Caixeiro-viajante por branch-and-bound
+  - Poda por limites
+- **Método Incremental**
+  - Insertion sort
+  - Construção incremental
+  - Inserção sucessiva em estruturas
+- **Meet in the Middle**
+  - Enumeração de metades
+  - Subset-sum por meia-enumeração
+  - Combinação de resultados parciais
+- **Redução e Transformação**
+  - Redução entre problemas
+  - Pré-processamento de entradas
+  - Transformação de instâncias
+  - Redução a fluxo ou emparelhamento
+
+### Estruturas de Dados
+- **Estruturas Lineares**
+  - Arrays (vetores)
+  - Arrays dinâmicos
+  - Listas ligadas simples
+  - Listas duplamente ligadas
+  - Listas circulares
+  - Pilhas (stacks)
+  - Filas (queues)
+  - Deques
+  - Filas de prioridade
+- **Árvores**
+  - Árvores binárias
+  - Árvores binárias de busca (BST)
+  - Percursos (pré/in/pós-ordem, nível)
+  - Árvores n-árias
+  - Árvores de expressão
+  - Florestas
+- **Árvores Balanceadas**
+  - Árvores AVL
+  - Árvores rubro-negras (red-black)
+  - Árvores B
+  - Árvores B+
+  - Árvores 2-3
+  - Árvores 2-3-4
+  - Splay trees
+  - Treaps
+  - Scapegoat trees
+  - AA trees
+  - Weight-balanced trees
+- **Heaps e Filas de Prioridade**
+  - Heap binário
+  - Heap d-ário
+  - Heap binomial
+  - Heap de Fibonacci
+  - Pairing heap
+  - Leftist heap
+  - Skew heap
+  - Min-max heap
+  - Fila de prioridade indexada
+  - Operação decrease-key
+- **Tabelas Hash**
+  - Funções de hash
+  - Encadeamento separado (chaining)
+  - Endereçamento aberto
+  - Sondagem linear
+  - Sondagem quadrática
+  - Hashing duplo
+  - Cuckoo hashing
+  - Hopscotch hashing
+  - Hashing universal
+  - Hashing perfeito
+  - Rehashing
+  - Fator de carga
+- **Tries e Estruturas de Prefixo**
+  - Trie (árvore de prefixos)
+  - Radix tree (Patricia trie)
+  - Ternary search tree
+  - Trie comprimida
+  - Trie binária para XOR
+- **Estruturas de Consulta de Faixa e Intervalo**
+  - Árvore de segmentos (segment tree)
+  - Segment tree com lazy propagation
+  - Árvore de Fenwick (BIT)
+  - BIT 2D
+  - Árvore de intervalos (interval tree)
+  - Range tree
+  - Sparse table
+  - Merge sort tree
+  - Wavelet tree
+  - k-d tree
+- **Estruturas Espaciais**
+  - Quadtree
+  - Octree
+  - R-tree
+  - BSP tree
+  - Grid espacial (spatial hashing)
+  - Bounding volume hierarchy (BVH)
+- **Conjuntos Disjuntos (Union-Find)**
+  - Union by rank
+  - Union by size
+  - Path compression
+  - Floresta de conjuntos disjuntos
+  - Union-find com rollback (DSU persistente/offline)
+  - DSU ponderada
+- **Estruturas Probabilísticas**
+  - Skip list
+  - Bloom filter
+  - Counting Bloom filter
+  - Cuckoo filter
+  - Quotient filter
+  - HyperLogLog
+  - Count-Min sketch
+  - MinHash
+- **Estruturas Persistentes**
+  - Persistência parcial
+  - Persistência total
+  - Persistência confluente
+  - Segment tree persistente
+  - Árvores de busca persistentes
+  - Estruturas de dados funcionais (imutáveis)
+- **Estruturas para Memória Externa e Cache**
+  - B-tree para disco
+  - Buffer trees
+  - van Emde Boas layout
+  - Estruturas cache-oblivious
+  - Funnel sort
+- **Estruturas Sucintas e Compactas**
+  - Bitvector com rank/select
+  - Wavelet tree
+  - FM-index
+  - Árvores sucintas
+  - Compressed suffix array
+  - van Emde Boas tree
+  - Y-fast trie
+  - Fusion tree
+- **Representação de Grafos**
+  - Matriz de adjacência
+  - Lista de adjacência
+  - Matriz de incidência
+  - Lista de arestas
+  - Grafos implícitos
+
+### Algoritmos de Ordenação e Busca
+- **Ordenação por Comparação**
+  - Bubble sort
+  - Insertion sort
+  - Selection sort
+  - Merge sort
+  - Quicksort
+  - Heapsort
+  - Shellsort
+  - Introsort
+  - Timsort
+  - Tree sort
+  - Comb sort
+- **Ordenação em Tempo Linear**
+  - Counting sort
+  - Radix sort (LSD e MSD)
+  - Bucket sort
+  - Pigeonhole sort
+  - Flashsort
+- **Ordenação Externa**
+  - External merge sort
+  - Merge de k-vias
+  - Polyphase merge sort
+  - Ordenação em disco/fita
+  - Replacement selection
+- **Propriedades de Ordenação**
+  - Estabilidade
+  - Ordenação in-place
+  - Adaptatividade
+  - Limite inferior Ω(n log n)
+  - Redes de ordenação (sorting networks)
+  - Bitonic sort
+- **Seleção e Estatísticas de Ordem**
+  - Quickselect
+  - Mediana das medianas
+  - k-ésimo menor elemento
+  - Seleção em tempo linear
+  - Mediana em fluxo
+- **Algoritmos de Busca**
+  - Busca linear
+  - Busca binária
+  - Busca binária na resposta
+  - Busca por interpolação
+  - Busca exponencial
+  - Busca ternária (função unimodal)
+  - Jump search
+- **Busca em Conjuntos Ordenados**
+  - Predecessor e sucessor
+  - Busca de faixa (range search)
+  - Fractional cascading
+
+### Algoritmos em Grafos
+- **Travessia de Grafos**
+  - Busca em largura (BFS)
+  - Busca em profundidade (DFS)
+  - Ordenação topológica
+  - Detecção de ciclos
+  - Classificação de arestas (árvore/retorno/avanço/cruzamento)
+  - Componentes conexas
+- **Caminhos Mínimos**
+  - Dijkstra
+  - Bellman-Ford
+  - Floyd-Warshall
+  - Johnson
+  - A*
+  - SPFA
+  - 0-1 BFS
+  - Caminho mínimo em DAG
+  - Fonte única (SSSP)
+  - Todos os pares (APSP)
+- **Árvore Geradora Mínima**
+  - Kruskal
+  - Prim
+  - Borůvka
+  - Arborescência mínima (Chu-Liu/Edmonds)
+  - Árvore geradora em grafos densos
+- **Fluxo em Redes**
+  - Ford-Fulkerson
+  - Edmonds-Karp
+  - Dinic
+  - Push-relabel
+  - Fluxo máximo
+  - Corte mínimo (min-cut)
+  - Teorema max-flow min-cut
+  - Fluxo de custo mínimo (MCMF)
+  - Fluxo com limites inferiores
+  - Multi-commodity flow
+- **Emparelhamento (Matching)**
+  - Emparelhamento bipartido máximo
+  - Algoritmo Húngaro
+  - Hopcroft-Karp
+  - Emparelhamento de Blossom (Edmonds)
+  - Emparelhamento estável (Gale-Shapley)
+  - Emparelhamento de peso máximo
+  - Teorema de König e Hall
+- **Conectividade**
+  - Componentes fortemente conexas (Tarjan)
+  - Componentes fortemente conexas (Kosaraju)
+  - Pontos de articulação
+  - Pontes
+  - Componentes biconexas
+  - Conectividade de arestas e vértices
+  - Grafo condensado (SCC)
+  - 2-SAT
+- **Algoritmos em Árvores**
+  - Lowest Common Ancestor (LCA)
+  - Binary lifting
+  - Heavy-light decomposition
+  - Euler tour technique
+  - Centroid decomposition
+  - Link-cut trees
+  - Diâmetro de árvore
+  - Isomorfismo de árvores
+- **Coloração, Cliques e Conjuntos**
+  - Coloração de vértices
+  - Coloração de arestas
+  - Número cromático
+  - Clique máxima
+  - Conjunto independente máximo
+  - Cobertura de vértices
+  - Conjunto dominante
+- **Grafos Eulerianos e Hamiltonianos**
+  - Circuito euleriano
+  - Caminho euleriano
+  - Algoritmo de Hierholzer
+  - Ciclo hamiltoniano
+  - Caminho hamiltoniano
+- **Grafos Especiais**
+  - Grafos planares
+  - Teste de planaridade
+  - Grafos de intervalo
+  - Grafos cordais (chordal)
+  - Grafos bipartidos
+  - DAGs
+- **Contagem e Enumeração em Grafos**
+  - Contagem de triângulos
+  - Contagem de caminhos e ciclos
+  - Matrix-Tree theorem (Kirchhoff)
+  - PageRank
+  - Enumeração de spanning trees
+
+### Geometria Computacional
+- **Primitivas Geométricas**
+  - Produto vetorial e orientação
+  - Interseção de segmentos
+  - Distância ponto-reta
+  - Área de polígono (shoelace)
+  - Teste ponto-em-polígono
+  - Rotação e translação de pontos
+- **Fecho Convexo (Convex Hull)**
+  - Graham scan
+  - Jarvis march (gift wrapping)
+  - Andrew's monotone chain
+  - QuickHull
+  - Fecho convexo dinâmico
+  - Fecho convexo 3D
+- **Varredura e Interseção**
+  - Line sweep (varredura)
+  - Bentley-Ottmann
+  - Interseção de conjunto de segmentos
+  - Interseção de retângulos
+  - Interseção e união de polígonos
+- **Problemas de Proximidade**
+  - Par de pontos mais próximo
+  - Diagrama de Voronoi
+  - Triangulação de Delaunay
+  - Algoritmo de Fortune
+  - Busca de vizinho mais próximo
+- **Localização e Consulta de Faixa**
+  - Point location
+  - Range searching
+  - Consultas em kd-tree
+  - Consultas em range tree
+- **Triangulação e Decomposição**
+  - Triangulação de polígonos
+  - Ear clipping
+  - Decomposição em polígonos monótonos
+  - Triangulação de Delaunay
+- **Geometria de Polígonos**
+  - Área e perímetro
+  - Centroide
+  - Rotating calipers
+  - Diâmetro de conjunto de pontos
+  - Retângulo envolvente mínimo
+  - Largura mínima
+- **Geometria em Dimensões Superiores**
+  - Fecho convexo em d dimensões
+  - Programação linear de baixa dimensão
+  - Envelopes superior/inferior
+  - Half-plane intersection
+
+### Algoritmos de Strings
+- **Casamento de Padrões**
+  - Busca por força bruta
+  - Knuth-Morris-Pratt (KMP)
+  - Boyer-Moore
+  - Rabin-Karp
+  - Z-algorithm
+  - Aho-Corasick (multipadrão)
+  - Bitap (shift-or)
+  - Casamento aproximado
+- **Estruturas de Índice de Sufixos**
+  - Suffix array
+  - Suffix tree
+  - Suffix automaton
+  - LCP array
+  - Construção de Ukkonen
+  - Algoritmo DC3/skew
+  - FM-index
+- **Períodos e Repetições**
+  - Bordas e períodos
+  - Função de falha
+  - Menor período
+  - Detecção de repetições (Main-Lorentz)
+  - Runs em strings
+- **Palíndromos**
+  - Algoritmo de Manacher
+  - Árvore de palíndromos (Eertree)
+  - Substring palíndroma mais longa
+- **Distância e Alinhamento**
+  - Distância de edição (Levenshtein)
+  - Distância de Damerau-Levenshtein
+  - Distância de Hamming
+  - Subsequência comum mais longa
+  - Alinhamento global (Needleman-Wunsch)
+  - Alinhamento local (Smith-Waterman)
+- **Compressão de Texto**
+  - Codificação de Huffman
+  - LZ77
+  - LZ78
+  - LZW
+  - Run-length encoding
+  - Burrows-Wheeler transform
+  - Move-to-front
+  - Codificação aritmética
+- **Hashing de Strings**
+  - Hash polinomial (rolling hash)
+  - Hash duplo
+  - Comparação de substrings por hash
+  - Prefixos de hash
+
+### Algoritmos Numéricos
+- **Aritmética de Precisão Arbitrária**
+  - Inteiros grandes (bignum)
+  - Multiplicação de Karatsuba
+  - Multiplicação de Toom-Cook
+  - Multiplicação via FFT/NTT
+  - Divisão de inteiros grandes
+  - Aritmética de ponto flutuante
+- **Teoria dos Números Computacional**
+  - Máximo divisor comum (Euclides)
+  - Euclides estendido
+  - Exponenciação modular
+  - Inverso modular
+  - Teorema chinês do resto
+  - Crivo de Eratóstenes
+  - Crivo linear
+  - Teste de primalidade de Miller-Rabin
+  - Fatoração de Pollard rho
+  - Função totiente de Euler
+  - Logaritmo discreto (baby-step giant-step)
+- **Transformadas e Convoluções**
+  - Transformada rápida de Fourier (FFT)
+  - Transformada teórica de números (NTT)
+  - Transformada de Walsh-Hadamard
+  - Convolução
+  - Convolução de subconjuntos (SOS DP)
+- **Álgebra Linear Numérica**
+  - Eliminação de Gauss
+  - Decomposição LU
+  - Decomposição QR
+  - Multiplicação de matrizes
+  - Exponenciação de matrizes
+  - Inversão de matrizes
+  - Cálculo de determinante
+  - Resolução de sistemas lineares
+  - Eliminação gaussiana sobre GF(2)
+- **Métodos Numéricos**
+  - Método de Newton-Raphson
+  - Método da bissecção
+  - Método da secante
+  - Interpolação polinomial
+  - Integração numérica (trapézio, Simpson)
+  - Diferenciação numérica
+  - Iteração de ponto fixo
+- **Erros e Estabilidade Numérica**
+  - Erro de arredondamento
+  - Erro de truncamento
+  - Estabilidade numérica
+  - Número de condicionamento
+  - Epsilon de máquina
+
+### Algoritmos Aleatorizados
+- **Tipos de Algoritmos Aleatorizados**
+  - Algoritmos de Las Vegas
+  - Algoritmos de Monte Carlo
+  - Derandomização
+  - Método probabilístico
+- **Ferramentas Probabilísticas**
+  - Desigualdade de Markov
+  - Desigualdade de Chebyshev
+  - Limites de Chernoff
+  - Union bound
+  - Desigualdades de concentração
+  - Independência k-wise
+- **Algoritmos Aleatorizados Clássicos**
+  - Quicksort aleatorizado
+  - Seleção aleatorizada
+  - Corte mínimo de Karger
+  - Teste de primalidade aleatorizado
+  - Skip lists
+  - Treaps
+- **Amostragem**
+  - Amostragem de reservatório (reservoir sampling)
+  - Amostragem por rejeição
+  - Amostragem ponderada
+  - Estimativa de Monte Carlo
+  - Geração de permutações aleatórias (Fisher-Yates)
+- **Hashing Aleatorizado**
+  - Hashing universal
+  - Hashing k-independente
+  - Tabulation hashing
+  - Locality-sensitive hashing (LSH)
+- **Algoritmos de Streaming e Sketches**
+  - Count-Min sketch
+  - HyperLogLog
+  - Heavy hitters
+  - Estimativa de elementos distintos
+  - Amostragem em fluxo
+
+### Algoritmos de Aproximação
+- **Fundamentos de Aproximação**
+  - Razão de aproximação
+  - PTAS
+  - FPTAS
+  - Gap de integralidade
+  - Limite inferior por relaxação
+- **Técnicas de Aproximação**
+  - Algoritmos gulosos de aproximação
+  - Arredondamento de LP (LP rounding)
+  - Método primal-dual
+  - Arredondamento aleatorizado
+  - Busca local
+  - Dual fitting
+- **Problemas Clássicos Aproximados**
+  - Cobertura de vértices 2-aproximada
+  - Cobertura de conjuntos (set cover)
+  - TSP métrico e Christofides
+  - Bin packing
+  - Escalonamento de máquinas
+  - Steiner tree
+  - Max-SAT
+  - Max-Cut
+  - k-center
+  - Facility location
+  - Knapsack (FPTAS)
+- **Dureza de Aproximação**
+  - Teorema PCP
+  - Reduções que preservam gap
+  - APX-dificuldade
+  - Unique Games Conjecture
+  - Limites de inaproximabilidade
+
+### Algoritmos Online
+- **Fundamentos de Algoritmos Online**
+  - Razão competitiva
+  - Análise competitiva
+  - Adversário oblívio
+  - Adversário adaptativo
+  - Randomização em algoritmos online
+- **Problemas Online Clássicos**
+  - Paginação (paging)
+  - LRU e FIFO
+  - Aluguel de esquis (ski rental)
+  - Problema dos k-servidores
+  - List update
+  - Escalonamento online
+  - Bin packing online
+  - Emparelhamento online
+- **Técnicas para Algoritmos Online**
+  - Função potencial
+  - Doubling trick
+  - Work function algorithm
+  - Aprendizado online / experts
+  - Weighted majority
+
+### Algoritmos Paralelos e Distribuídos
+- **Modelos de Computação Paralela**
+  - PRAM (EREW, CREW, CRCW)
+  - Modelo work-span
+  - Bulk Synchronous Parallel (BSP)
+  - Modelo de circuitos
+  - MapReduce
+  - Massively Parallel Computation (MPC)
+- **Medidas de Desempenho Paralelo**
+  - Trabalho (work) e profundidade (span)
+  - Speedup
+  - Eficiência
+  - Lei de Amdahl
+  - Lei de Gustafson
+  - Escalabilidade
+- **Primitivas Paralelas**
+  - Redução paralela (reduce)
+  - Prefix sum (scan)
+  - Broadcast
+  - Pointer jumping
+  - List ranking
+  - Merge paralelo
+- **Algoritmos Paralelos Clássicos**
+  - Bitonic sort
+  - Sample sort
+  - BFS paralelo
+  - MST paralelo
+  - Componentes conexas paralelas
+  - Multiplicação de matrizes paralela
+- **Algoritmos Distribuídos**
+  - Modelo LOCAL
+  - Modelo CONGEST
+  - Eleição de líder
+  - Coloração distribuída
+  - Conjunto independente maximal (MIS)
+  - Consenso
+  - Broadcast e gossip
+  - Detecção de terminação
+- **Concorrência e Sincronização**
+  - Estruturas de dados concorrentes
+  - Estruturas lock-free
+  - Estruturas wait-free
+  - Memória transacional
+  - Prevenção de deadlock
+
+### Otimização Combinatória
+- **Programação Matemática**
+  - Programação linear
+  - Programação inteira
+  - Programação inteira mista (MIP)
+  - Dualidade LP
+  - Método simplex
+  - Método de pontos interiores
+  - Relaxação lagrangeana
+- **Problemas Combinatórios Clássicos**
+  - Caixeiro-viajante (TSP)
+  - Problema da mochila (knapsack)
+  - Problema de atribuição (assignment)
+  - Escalonamento (scheduling)
+  - Cobertura de conjuntos
+  - Bin packing
+  - Corte de estoque
+  - Roteamento de veículos (VRP)
+- **Teoria Poliédrica e Matroides**
+  - Matroides
+  - Interseção de matroides
+  - Poliedros e facetas
+  - Desigualdades válidas
+  - Total unimodularidade
+  - Funções submodulares
+- **Métodos Exatos**
+  - Branch and bound
+  - Branch and cut
+  - Branch and price
+  - Planos de corte (cutting planes)
+  - Programação dinâmica exata
+- **Metaheurísticas**
+  - Busca local
+  - Simulated annealing
+  - Algoritmos genéticos
+  - Busca tabu
+  - Colônia de formigas (ACO)
+  - Otimização por enxame de partículas (PSO)
+  - GRASP
+  - Variable neighborhood search
+- **Otimização Submodular**
+  - Maximização submodular
+  - Minimização submodular
+  - Restrições de matroide
+  - Garantia gulosa (1-1/e)
+
+### Algoritmos Parametrizados e Exatos
+- **Complexidade Parametrizada**
+  - Fixed-parameter tractable (FPT)
+  - Hierarquia W[1]/W[2]
+  - Treewidth e decomposição em árvore
+  - Parâmetros estruturais
+  - Kernel polinomial
+- **Algoritmos Exatos Exponenciais**
+  - DP sobre subconjuntos
+  - Inclusão-exclusão
+  - Branching
+  - Measure and conquer
+  - Meet in the middle exponencial
+- **Kernelização**
+  - Regras de redução
+  - Crown decomposition
+  - Sunflower lemma
+  - Limites inferiores de kernel
+
+## 3. Fundamentos Matematicos e Estatisticos da Computacao
+
+### Matematica Discreta
+- **Logica Proposicional**
+  - Proposicoes e valores-verdade
+  - Conectivos logicos
+  - Tabelas-verdade
+  - Tautologias, contradicoes e contingencias
+  - Equivalencias logicas
+  - Formas normais (FNC, FND)
+  - Formas normais negativas
+  - Funcoes booleanas
+  - Argumentos e validade
+  - Satisfatibilidade (SAT)
+  - Completude funcional de conectivos
+- **Logica de Predicados (Primeira Ordem)**
+  - Predicados e relacoes
+  - Quantificadores universal e existencial
+  - Variaveis livres e ligadas
+  - Escopo e aninhamento de quantificadores
+  - Negacao de quantificadores
+  - Formas prenex
+  - Interpretacao e modelos
+  - Traducao de linguagem natural
+- **Teoria dos Conjuntos**
+  - Notacao e pertinencia
+  - Subconjuntos e igualdade
+  - Operacoes (uniao, intersecao, diferenca, complemento)
+  - Diagramas de Venn
+  - Conjunto potencia
+  - Produto cartesiano
+  - Particoes
+  - Cardinalidade
+  - Conjuntos enumeraveis e nao-enumeraveis
+  - Argumento diagonal de Cantor
+  - Axiomas de Zermelo-Fraenkel
+  - Paradoxo de Russell
+- **Relacoes**
+  - Relacoes binarias
+  - Propriedades (reflexiva, simetrica, antissimetrica, transitiva)
+  - Relacoes de equivalencia
+  - Classes de equivalencia
+  - Relacoes de ordem parcial e total
+  - Diagramas de Hasse
+  - Reticulados (lattices)
+  - Fecho reflexivo, simetrico e transitivo
+  - Relacoes n-arias
+  - Composicao de relacoes
+- **Funcoes**
+  - Dominio, contradominio e imagem
+  - Funcoes injetoras, sobrejetoras e bijetoras
+  - Composicao de funcoes
+  - Funcao inversa
+  - Funcoes parciais e totais
+  - Imagem e pre-imagem
+  - Funcoes piso e teto
+  - Funcoes de multiplas variaveis
+- **Metodos de Prova**
+  - Prova direta
+  - Prova por contrapositiva
+  - Prova por contradicao (reducao ao absurdo)
+  - Prova por casos
+  - Inducao matematica
+  - Inducao forte
+  - Inducao estrutural
+  - Principio da boa ordenacao
+  - Contraexemplos
+  - Prova por construcao
+- **Recorrencias**
+  - Relacoes de recorrencia
+  - Recorrencias lineares homogeneas
+  - Recorrencias lineares nao-homogeneas
+  - Equacao caracteristica
+  - Metodo da substituicao
+  - Metodo da arvore de recursao
+  - Teorema mestre
+  - Recorrencias de divisao e conquista
+- **Combinatoria**
+  - Principios da adicao e multiplicacao
+  - Permutacoes
+  - Arranjos
+  - Combinacoes
+  - Permutacoes e combinacoes com repeticao
+  - Coeficientes binomiais
+  - Teorema binomial e multinomial
+  - Triangulo de Pascal
+  - Principio da inclusao-exclusao
+  - Principio da casa dos pombos
+  - Numeros de Stirling
+  - Numeros de Catalan
+  - Numeros de Bell
+  - Particoes de inteiros
+  - Desarranjos
+- **Funcoes Geradoras**
+  - Funcoes geradoras ordinarias
+  - Funcoes geradoras exponenciais
+  - Operacoes com funcoes geradoras
+  - Solucao de recorrencias via funcoes geradoras
+  - Aplicacoes em contagem
+- **Teoria dos Grafos**
+  - Definicoes e terminologia
+  - Grafos direcionados e nao-direcionados
+  - Grau de vertices e handshaking
+  - Representacoes (matriz de adjacencia, lista, matriz de incidencia)
+  - Caminhos, trilhas e ciclos
+  - Conectividade e componentes
+  - Arvores e florestas
+  - Arvores geradoras
+  - Grafos bipartidos
+  - Grafos completos e regulares
+  - Grafos eulerianos
+  - Grafos hamiltonianos
+  - Grafos planares e formula de Euler
+  - Coloracao de grafos e numero cromatico
+  - Isomorfismo de grafos
+  - Emparelhamento (matching)
+  - Grafos ponderados
+  - Grafos direcionados aciclicos (DAG)
+  - Teoria espectral de grafos
+
+### Logica Matematica e Prova Formal
+- **Sistemas Formais e Teoria da Prova**
+  - Sistemas axiomaticos
+  - Sistemas de Hilbert
+  - Deducao natural
+  - Calculo de sequentes
+  - Regras de inferencia
+  - Correcao (soundness)
+  - Completude
+  - Eliminacao de corte
+  - Normalizacao de provas
+- **Logica de Primeira Ordem (Metateoria)**
+  - Semantica e estruturas
+  - Satisfatibilidade e validade
+  - Teorema da completude de Godel
+  - Teorema da compacidade
+  - Teorema de Lowenheim-Skolem
+  - Consequencia logica
+  - Unificacao e resolucao
+- **Teoremas de Incompletude**
+  - Codificacao de Godel
+  - Primeiro teorema da incompletude
+  - Segundo teorema da incompletude
+  - Sentencas indecidiveis
+  - Teorema de Tarski da indefinibilidade da verdade
+- **Teoria dos Modelos**
+  - Modelos e interpretacoes
+  - Teoria de modelos finitos
+  - Elementaridade e submodelos
+  - Categoricidade
+  - Ultraprodutos
+- **Logicas Nao-Classicas**
+  - Logica modal
+  - Semantica de Kripke
+  - Logica temporal (LTL, CTL)
+  - Logica epistemica
+  - Logica intuicionista e construtiva
+  - Logica de ordem superior
+  - Logica linear
+  - Logica fuzzy
+- **Teoria dos Tipos**
+  - Calculo lambda tipado
+  - Correspondencia de Curry-Howard
+  - Tipos dependentes
+  - Teoria dos tipos de Martin-Lof
+  - Teoria homotopica dos tipos
+  - Sistema F e polimorfismo
+- **Verificacao Formal e Prova Assistida**
+  - Assistentes de prova (Coq, Lean, Isabelle, Agda)
+  - Verificacao de modelos (model checking)
+  - SAT solvers
+  - SMT solvers
+  - Logica de Hoare
+  - Semantica axiomatica de programas
+  - Interpretacao abstrata
+
+### Teoria dos Numeros e Algebra Abstrata
+- **Divisibilidade e Aritmetica**
+  - Divisibilidade e algoritmo da divisao
+  - Maximo divisor comum (MDC)
+  - Minimo multiplo comum (MMC)
+  - Algoritmo de Euclides
+  - Algoritmo de Euclides estendido
+  - Identidade de Bezout
+  - Teorema fundamental da aritmetica
+- **Numeros Primos**
+  - Crivo de Eratostenes
+  - Distribuicao dos primos
+  - Teorema dos numeros primos
+  - Primos de Mersenne e Fermat
+  - Testes de primalidade (Miller-Rabin, Fermat)
+  - Fatoracao de inteiros
+  - Conjecturas (Goldbach, primos gemeos)
+- **Aritmetica Modular**
+  - Congruencias
+  - Classes residuais
+  - Aritmetica em Zn
+  - Pequeno teorema de Fermat
+  - Teorema de Euler
+  - Funcao totiente de Euler
+  - Teorema chines do resto
+  - Inversos modulares
+  - Logaritmo discreto
+  - Residuos quadraticos e reciprocidade
+  - Raizes primitivas
+- **Estruturas Algebricas**
+  - Semigrupos e monoides
+  - Grupos e subgrupos
+  - Grupos ciclicos e geradores
+  - Teorema de Lagrange
+  - Grupos de permutacao
+  - Homomorfismos e isomorfismos
+  - Aneis e ideais
+  - Dominios de integridade
+  - Corpos
+  - Corpos finitos (Galois)
+  - Espacos vetoriais sobre corpos
+  - Modulos
+- **Topicos Avancados**
+  - Teoria de Galois
+  - Curvas elipticas
+  - Reticulados algebricos (lattices)
+  - Formas quadraticas
+  - Teoria algebrica dos numeros
+
+### Algebra Linear
+- **Vetores e Espacos Vetoriais**
+  - Vetores e operacoes
+  - Espacos e subespacos vetoriais
+  - Combinacao linear e span
+  - Independencia linear
+  - Base e dimensao
+  - Coordenadas e mudanca de base
+- **Matrizes**
+  - Operacoes matriciais
+  - Multiplicacao de matrizes
+  - Transposicao
+  - Matriz inversa
+  - Traco
+  - Posto (rank)
+  - Matrizes especiais (diagonal, triangular, simetrica, ortogonal)
+  - Matrizes esparsas
+  - Matriz de permutacao
+- **Sistemas Lineares**
+  - Eliminacao de Gauss
+  - Eliminacao de Gauss-Jordan
+  - Decomposicao LU
+  - Espaco nulo e espaco coluna
+  - Sistemas homogeneos
+  - Solucoes por minimos quadrados
+  - Regra de Cramer
+- **Determinantes**
+  - Definicao e propriedades
+  - Expansao de Laplace
+  - Regra de Sarrus
+  - Determinante e invertibilidade
+  - Interpretacao geometrica (volume)
+- **Transformacoes Lineares**
+  - Nucleo e imagem
+  - Teorema do nucleo e da imagem
+  - Matriz de uma transformacao
+  - Composicao de transformacoes
+  - Projecoes e reflexoes
+  - Rotacoes
+- **Autovalores e Autovetores**
+  - Polinomio caracteristico
+  - Autovalores e autovetores
+  - Multiplicidade algebrica e geometrica
+  - Diagonalizacao
+  - Decomposicao espectral
+  - Forma canonica de Jordan
+- **Ortogonalidade e Produto Interno**
+  - Produto interno e normas
+  - Ortogonalidade e ortonormalidade
+  - Processo de Gram-Schmidt
+  - Projecoes ortogonais
+  - Complemento ortogonal
+  - Bases ortonormais
+- **Decomposicoes Matriciais**
+  - Decomposicao QR
+  - Decomposicao de Cholesky
+  - Decomposicao em valores singulares (SVD)
+  - Decomposicao em autovalores
+  - Pseudo-inversa de Moore-Penrose
+  - Decomposicao de baixo posto
+- **Formas Quadraticas e Aplicacoes**
+  - Formas quadraticas
+  - Matrizes definidas positivas
+  - Analise de componentes principais (PCA)
+  - Espacos vetoriais normados
+  - Introducao a algebra tensorial
+
+### Calculo e Analise Matematica
+- **Limites e Continuidade**
+  - Nocao de limite
+  - Limites laterais e infinitos
+  - Continuidade de funcoes
+  - Teorema do valor intermediario
+  - Assintotas
+- **Calculo Diferencial**
+  - Definicao de derivada
+  - Regras de derivacao
+  - Regra da cadeia
+  - Derivacao implicita
+  - Derivadas de ordem superior
+  - Teorema do valor medio
+  - Regra de L'Hopital
+  - Aproximacao linear e diferenciais
+- **Calculo Integral**
+  - Integral indefinida
+  - Integral definida (Riemann)
+  - Teorema fundamental do calculo
+  - Tecnicas de integracao
+  - Integrais improprias
+  - Aplicacoes (area, volume)
+- **Sequencias e Series**
+  - Convergencia de sequencias
+  - Series numericas e criterios de convergencia
+  - Series de potencias
+  - Series de Taylor e Maclaurin
+  - Series de Fourier
+  - Raio de convergencia
+- **Calculo Multivariavel**
+  - Derivadas parciais
+  - Gradiente
+  - Matriz jacobiana
+  - Matriz hessiana
+  - Regra da cadeia multivariavel
+  - Integrais multiplas
+  - Teoremas de Green, Stokes e da divergencia
+  - Diferenciacao automatica (autodiff)
+- **Equacoes Diferenciais**
+  - Equacoes diferenciais ordinarias (EDOs)
+  - EDOs de primeira ordem
+  - EDOs lineares de ordem superior
+  - Introducao a equacoes diferenciais parciais (EDPs)
+  - Sistemas de equacoes diferenciais
+- **Analise Real e Funcional**
+  - Construcao dos numeros reais
+  - Supremo e infimo
+  - Sequencias de Cauchy e completude
+  - Topologia da reta
+  - Teoria da medida e integracao de Lebesgue
+  - Espacos metricos
+  - Espacos de Banach
+  - Espacos de Hilbert
+  - Introducao a analise complexa
+
+### Probabilidade
+- **Fundamentos de Probabilidade**
+  - Espaco amostral e eventos
+  - Axiomas de Kolmogorov
+  - Probabilidade classica e frequentista
+  - Probabilidade condicional
+  - Independencia de eventos
+  - Regra da probabilidade total
+  - Teorema de Bayes
+  - Probabilidade combinatoria
+- **Variaveis Aleatorias**
+  - Variaveis aleatorias discretas e continuas
+  - Funcao de distribuicao acumulada (CDF)
+  - Funcao massa de probabilidade (PMF)
+  - Funcao densidade de probabilidade (PDF)
+  - Distribuicoes conjuntas
+  - Distribuicoes marginais e condicionais
+  - Independencia de variaveis aleatorias
+  - Transformacoes de variaveis aleatorias
+- **Distribuicoes Discretas**
+  - Bernoulli
+  - Binomial
+  - Geometrica
+  - Binomial negativa
+  - Poisson
+  - Hipergeometrica
+  - Uniforme discreta
+- **Distribuicoes Continuas**
+  - Uniforme continua
+  - Normal (gaussiana)
+  - Exponencial
+  - Gama
+  - Beta
+  - Qui-quadrado
+  - t de Student
+  - F de Snedecor
+  - Log-normal
+  - Distribuicoes de valores extremos
+- **Esperanca e Momentos**
+  - Valor esperado
+  - Variancia e desvio padrao
+  - Covariancia e correlacao
+  - Momentos e momentos centrais
+  - Funcao geradora de momentos
+  - Funcao caracteristica
+  - Esperanca condicional
+- **Desigualdades de Concentracao**
+  - Desigualdade de Markov
+  - Desigualdade de Chebyshev
+  - Limite da uniao (union bound)
+  - Desigualdade de Chernoff
+  - Desigualdade de Hoeffding
+  - Desigualdade de Jensen
+  - Desigualdade de Cauchy-Schwarz
+- **Teoremas Limite**
+  - Lei fraca dos grandes numeros
+  - Lei forte dos grandes numeros
+  - Teorema central do limite
+  - Convergencia em probabilidade
+  - Convergencia quase certa
+  - Convergencia em distribuicao
+  - Convergencia em media quadratica
+- **Probabilidade Multivariada e Bayesiana**
+  - Vetores aleatorios
+  - Normal multivariada
+  - Matriz de covariancia
+  - Distribuicoes a priori e a posteriori
+  - Verossimilhanca
+  - Distribuicoes conjugadas
+
+### Estatistica
+- **Estatistica Descritiva**
+  - Medidas de tendencia central
+  - Medidas de dispersao
+  - Quantis e percentis
+  - Assimetria e curtose
+  - Correlacao e associacao
+  - Visualizacao de dados
+- **Amostragem**
+  - Populacao e amostra
+  - Metodos de amostragem
+  - Distribuicao amostral
+  - Erro padrao
+  - Teorema central do limite aplicado a amostragem
+  - Vies de amostragem
+- **Estimacao**
+  - Estimadores pontuais
+  - Vies, consistencia e eficiencia
+  - Estimacao por maxima verossimilhanca (MLE)
+  - Metodo dos momentos
+  - Estimacao bayesiana (MAP)
+  - Limite de Cramer-Rao
+  - Estatisticas suficientes
+  - Intervalos de confianca
+- **Testes de Hipoteses**
+  - Hipotese nula e alternativa
+  - Erros tipo I e tipo II
+  - Nivel de significancia e p-valor
+  - Poder do teste
+  - Testes z e t
+  - Teste qui-quadrado
+  - ANOVA
+  - Testes nao-parametricos
+  - Correcao para multiplas comparacoes
+  - Teste da razao de verossimilhanca
+- **Regressao e Modelos Lineares**
+  - Regressao linear simples
+  - Regressao linear multipla
+  - Metodo dos minimos quadrados
+  - Regressao logistica
+  - Modelos lineares generalizados (GLM)
+  - Diagnostico de residuos
+  - Regularizacao (ridge, lasso, elastic net)
+  - Multicolinearidade
+- **Estatistica Bayesiana**
+  - Inferencia bayesiana
+  - Distribuicoes conjugadas
+  - Metodos MCMC
+  - Selecao bayesiana de modelos
+  - Fatores de Bayes
+  - Modelagem hierarquica
+- **Teoria do Aprendizado Estatistico**
+  - Compromisso vies-variancia
+  - Dimensao de Vapnik-Chervonenkis (VC)
+  - Complexidade de Rademacher
+  - Aprendizado PAC
+  - Minimizacao de risco empirico
+  - Limites de generalizacao
+  - Regularizacao e sobreajuste
+- **Reamostragem e Validacao**
+  - Bootstrap
+  - Jackknife
+  - Validacao cruzada
+  - Testes de permutacao
+- **Analise Multivariada e Series Temporais**
+  - Analise de componentes principais (PCA)
+  - Analise fatorial
+  - Analise discriminante
+  - Analise de agrupamento (clustering) estatistico
+  - Series temporais e estacionariedade
+  - Modelos ARIMA
+  - Autocorrelacao
+  - Teoria da decisao estatistica (risco, minimax)
+
+### Processos Estocasticos
+- **Cadeias de Markov**
+  - Cadeias de Markov de tempo discreto
+  - Matriz de transicao
+  - Classificacao de estados (recorrente, transiente, absorvente)
+  - Distribuicao estacionaria
+  - Ergodicidade e irredutibilidade
+  - Cadeias de Markov de tempo continuo
+  - Tempo de mistura (mixing time)
+- **Processos de Poisson e Contagem**
+  - Processo de Poisson homogeneo
+  - Processo de Poisson nao-homogeneo
+  - Processos de contagem
+  - Processos de nascimento e morte
+  - Processos de renovacao
+- **Teoria das Filas**
+  - Notacao de Kendall
+  - Fila M/M/1
+  - Fila M/M/c
+  - Fila M/G/1
+  - Lei de Little
+  - Redes de filas
+- **Processos em Tempo Continuo**
+  - Movimento browniano
+  - Processos de Wiener
+  - Martingales
+  - Processos gaussianos
+  - Passeios aleatorios (random walks)
+  - Introducao ao calculo estocastico
+- **Metodos de Monte Carlo**
+  - Simulacao de Monte Carlo
+  - Monte Carlo via cadeias de Markov (MCMC)
+  - Algoritmo de Metropolis-Hastings
+  - Amostragem de Gibbs
+  - Amostragem por importancia
+  - Amostragem por rejeicao
+- **Modelos Ocultos de Markov**
+  - Modelos ocultos de Markov (HMM)
+  - Algoritmo forward-backward
+  - Algoritmo de Viterbi
+  - Algoritmo de Baum-Welch
+
+### Teoria da Informacao
+- **Medidas de Informacao**
+  - Entropia de Shannon
+  - Entropia conjunta e condicional
+  - Informacao mutua
+  - Divergencia de Kullback-Leibler (entropia relativa)
+  - Entropia cruzada
+  - Informacao de Fisher
+  - Entropia diferencial
+- **Codificacao de Fonte (Compressao)**
+  - Teorema de codificacao de fonte
+  - Codigo de Huffman
+  - Codificacao aritmetica
+  - Codigo de Shannon-Fano
+  - Compressao sem perdas
+  - Compressao com perdas
+  - Teoria da taxa-distorcao (rate-distortion)
+- **Codificacao de Canal**
+  - Capacidade de canal
+  - Teorema de codificacao de canal
+  - Canal simetrico binario
+  - Canais com ruido
+  - Canal gaussiano
+- **Codigos Corretores de Erros**
+  - Distancia de Hamming
+  - Codigos de bloco lineares
+  - Codigos de Hamming
+  - Codigos ciclicos
+  - Codigos de Reed-Solomon
+  - Codigos convolucionais
+  - Codigos LDPC
+  - Codigos turbo
+  - Codigos de paridade
+- **Informacao Algoritmica e Aplicacoes**
+  - Complexidade de Kolmogorov
+  - Teoria da informacao algoritmica
+  - Principio da maxima entropia
+  - Comprimento minimo de descricao (MDL)
+  - Introducao a teoria da informacao quantica
+
+### Metodos Numericos e Computacao Cientifica
+- **Aritmetica e Analise de Erros**
+  - Representacao em ponto flutuante (IEEE 754)
+  - Erros de arredondamento e truncamento
+  - Propagacao de erros
+  - Estabilidade numerica
+  - Condicionamento de problemas
+  - Precisao de maquina
+- **Solucao de Equacoes Nao-Lineares**
+  - Metodo da bissecao
+  - Metodo de Newton-Raphson
+  - Metodo da secante
+  - Iteracao de ponto fixo
+  - Metodo de Muller
+  - Convergencia e ordem de convergencia
+- **Sistemas Lineares Numericos**
+  - Eliminacao gaussiana com pivotamento
+  - Decomposicoes LU e Cholesky
+  - Metodos iterativos (Jacobi, Gauss-Seidel, SOR)
+  - Metodo do gradiente conjugado
+  - Metodos de subespacos de Krylov
+  - Pre-condicionamento
+  - Numero de condicao
+- **Interpolacao e Aproximacao**
+  - Interpolacao polinomial
+  - Polinomios de Lagrange
+  - Diferencas divididas de Newton
+  - Splines cubicos
+  - Aproximacao por minimos quadrados
+  - Aproximacao de Chebyshev
+  - Fenomeno de Runge
+- **Integracao e Diferenciacao Numerica**
+  - Regra do trapezio
+  - Regra de Simpson
+  - Quadratura de Gauss
+  - Quadratura adaptativa
+  - Formulas de Newton-Cotes
+  - Diferencas finitas
+- **Solucao Numerica de Equacoes Diferenciais**
+  - Metodo de Euler
+  - Metodos de Runge-Kutta
+  - Metodos multipasso (Adams)
+  - Problemas rigidos (stiff)
+  - Problemas de valor de contorno
+  - Metodo de diferencas finitas
+  - Metodo de elementos finitos
+  - Metodo de volumes finitos
+  - Metodos espectrais
+- **Autovalores e Transformadas**
+  - Metodo das potencias
+  - Algoritmo QR
+  - Iteracao de Lanczos
+  - Iteracao de Arnoldi
+  - Transformada rapida de Fourier (FFT)
+  - Transformada wavelet
+- **Computacao Cientifica de Alto Desempenho**
+  - Bibliotecas BLAS e LAPACK
+  - Computacao paralela e distribuida
+  - Computacao em GPU
+  - Simulacao e modelagem numerica
+  - Validacao e verificacao de modelos
+  - Reproducibilidade numerica
+
+### Otimizacao
+- **Programacao Linear**
+  - Formulacao e forma padrao
+  - Metodo simplex
+  - Simplex revisado
+  - Dualidade em programacao linear
+  - Analise de sensibilidade
+  - Metodos de pontos interiores
+  - Degenerescencia
+- **Otimizacao Nao-Linear Irrestrita**
+  - Condicoes de otimalidade
+  - Metodo do gradiente descendente
+  - Metodo de Newton
+  - Metodos quasi-Newton (BFGS, L-BFGS)
+  - Gradiente conjugado nao-linear
+  - Metodos de regiao de confianca
+  - Busca em linha (line search)
+- **Otimizacao com Restricoes**
+  - Multiplicadores de Lagrange
+  - Condicoes de Karush-Kuhn-Tucker (KKT)
+  - Dualidade lagrangiana
+  - Metodos de penalidade
+  - Metodos de barreira
+  - Lagrangiano aumentado
+  - Programacao quadratica sequencial (SQP)
+- **Otimizacao Convexa**
+  - Conjuntos convexos
+  - Funcoes convexas
+  - Problemas de otimizacao convexa
+  - Dualidade de Lagrange e gap de dualidade
+  - Programacao conica de segunda ordem (SOCP)
+  - Programacao semidefinida (SDP)
+  - Metodos de subgradiente
+  - Metodo do gradiente proximal
+- **Programacao Inteira e Combinatoria**
+  - Programacao linear inteira
+  - Programacao inteira mista (MILP)
+  - Branch and bound
+  - Planos de corte
+  - Branch and cut
+  - Relaxacao linear
+  - Relaxacao lagrangiana
+  - Otimizacao combinatoria
+- **Otimizacao Estocastica**
+  - Gradiente descendente estocastico (SGD)
+  - SGD com momentum
+  - AdaGrad, RMSProp e Adam
+  - Aproximacao estocastica
+  - Reducao de variancia (SVRG, SAGA)
+  - Programacao estocastica
+- **Metaheuristicas e Otimizacao Global**
+  - Algoritmos geneticos
+  - Recozimento simulado (simulated annealing)
+  - Busca tabu
+  - Otimizacao por enxame de particulas (PSO)
+  - Colonia de formigas
+  - Estrategias evolutivas
+  - Otimizacao global deterministica
+- **Topicos Avancados**
+  - Otimizacao multiobjetivo e fronteira de Pareto
+  - Programacao dinamica
+  - Calculo variacional
+  - Controle otimo
+  - Otimizacao nao-suave
+  - Otimizacao robusta
+  - Otimizacao distribuida (ADMM)
+
+### Teoria dos Jogos
+- **Jogos na Forma Normal**
+  - Estrategias puras e mistas
+  - Dominancia estrita e fraca
+  - Equilibrio de Nash
+  - Jogos de soma zero
+  - Teorema minimax
+  - Equilibrio correlacionado
+  - Melhores respostas
+- **Jogos na Forma Extensiva**
+  - Arvores de jogo
+  - Informacao perfeita e imperfeita
+  - Inducao retroativa (backward induction)
+  - Equilibrio perfeito em subjogos
+  - Conjuntos de informacao
+- **Jogos com Informacao Incompleta**
+  - Jogos bayesianos
+  - Equilibrio bayesiano de Nash
+  - Equilibrio bayesiano perfeito
+  - Sinalizacao (signaling)
+- **Jogos Cooperativos**
+  - Funcao caracteristica
+  - Nucleo (core)
+  - Valor de Shapley
+  - Coalizoes
+  - Jogos de barganha (bargaining)
+  - Nucleolo
+- **Jogos Repetidos e Evolutivos**
+  - Jogos repetidos finitos e infinitos
+  - Teorema folclorico (folk theorem)
+  - Estrategias de gatilho
+  - Estrategias evolutivamente estaveis
+  - Dinamica do replicador
+- **Desenho de Mecanismos e Leiloes**
+  - Compatibilidade de incentivos
+  - Principio da revelacao
+  - Teorema de Gibbard-Satterthwaite
+  - Leilao de Vickrey
+  - Mecanismo VCG
+  - Leiloes de primeiro e segundo preco
+  - Votacao e escolha social
+- **Teoria dos Jogos Algoritmica**
+  - Preco da anarquia
+  - Preco da estabilidade
+  - Complexidade de equilibrios (classe PPAD)
+  - Aprendizado sem arrependimento (no-regret)
+  - Fictitious play
+  - Jogos de congestionamento
+
+### Criptografia Matematica (Teoria)
+- **Fundamentos Teoricos**
+  - Seguranca incondicional vs. computacional
+  - Sigilo perfeito
+  - Cifra de Vernam (one-time pad)
+  - Teoria de Shannon da criptografia
+  - Modelos de adversario
+  - Nocoes de seguranca (IND-CPA, IND-CCA)
+- **Primitivas Matematicas**
+  - Funcoes unidirecionais (one-way functions)
+  - Permutacoes com alcapao (trapdoor)
+  - Geradores pseudoaleatorios (PRG)
+  - Funcoes pseudoaleatorias (PRF)
+  - Funcoes de hash criptograficas (teoria)
+  - Resistencia a colisao e a pre-imagem
+- **Criptografia de Chave Publica (Fundamentos)**
+  - Problema da fatoracao de inteiros
+  - Fundamentos matematicos do RSA
+  - Problema do logaritmo discreto
+  - Troca de chaves de Diffie-Hellman
+  - Criptografia de curvas elipticas (teoria)
+  - Problema Diffie-Hellman computacional e decisional
+- **Provas e Protocolos**
+  - Seguranca demonstravel (provable security)
+  - Reducoes criptograficas
+  - Modelo do oraculo aleatorio
+  - Provas de conhecimento zero (zero-knowledge)
+  - Compartilhamento de segredos (esquema de Shamir)
+  - Computacao segura multipartes (teoria)
+- **Criptografia Avancada e Pos-Quantica**
+  - Criptografia baseada em reticulados (lattices)
+  - Problema LWE (Learning With Errors)
+  - Problema SIS
+  - Criptografia totalmente homomorfica (teoria)
+  - Fundamentos da criptografia pos-quantica
+  - Relacao entre complexidade computacional e criptografia
+
+## 4. Linguagens de Programação e Compiladores
+
+### Fundamentos e Conceitos de Linguagens de Programação
+- **Elementos Fundamentais das Linguagens**
+  - Sintaxe
+  - Semântica
+  - Pragmática
+  - Tokens e lexemas
+  - Identificadores e palavras reservadas
+  - Literais e constantes
+  - Comentários e anotações
+- **Vinculação (Binding) e Tempo de Vinculação**
+  - Binding time
+  - Vinculação estática vs dinâmica
+  - Vinculação de nomes
+  - Vinculação de tipos
+  - Vinculação de endereços
+  - Early binding e late binding
+- **Escopo e Ambiente de Nomes**
+  - Escopo estático (léxico)
+  - Escopo dinâmico
+  - Blocos e aninhamento
+  - Resolução de nomes
+  - Shadowing
+  - Namespaces e espaços de nomes
+  - Regras de visibilidade
+- **Tempo de Vida e Alocação de Variáveis**
+  - Variáveis estáticas
+  - Variáveis automáticas (stack)
+  - Variáveis de heap
+  - Extensão (extent)
+  - Dangling references
+  - Aliasing
+- **Valores, Variáveis e Expressões**
+  - L-values e R-values
+  - Mutabilidade e imutabilidade
+  - Avaliação de expressões
+  - Efeitos colaterais
+  - Ordem de avaliação
+  - Precedência e associatividade
+  - Transparência referencial
+- **Comandos e Estruturas de Controle**
+  - Atribuição
+  - Sequenciamento
+  - Seleção e condicionais
+  - Iteração e laços
+  - Desvio incondicional (goto)
+  - Recursão
+  - Comandos guardados (guarded commands)
+  - Continuações e fluxo não local
+- **Abstração Procedural**
+  - Procedimentos e funções
+  - Parâmetros e argumentos
+  - Passagem por valor
+  - Passagem por referência
+  - Passagem por valor-resultado
+  - Passagem por nome
+  - Passagem por necessidade
+  - Registros de ativação
+  - Closures
+  - Funções de alta ordem
+- **Critérios e Princípios de Projeto de Linguagens**
+  - Legibilidade
+  - Escrevibilidade
+  - Confiabilidade
+  - Ortogonalidade
+  - Uniformidade e regularidade
+  - Simplicidade e minimalidade
+  - Expressividade
+  - Custo e portabilidade
+- **História e Evolução das Linguagens**
+  - Gerações de linguagens
+  - Genealogia e influências
+  - Linguagens marcantes
+  - Padronização de linguagens
+
+### Paradigmas de Programação
+- **Paradigma Imperativo e Procedural**
+  - Estado mutável e atribuição
+  - Modelo de execução von Neumann
+  - Estruturas de controle imperativas
+  - Sub-rotinas e procedimentos
+  - Programação estruturada
+- **Paradigma Orientado a Objetos**
+  - Objetos e classes
+  - Encapsulamento
+  - Herança simples e múltipla
+  - Polimorfismo de subtipo
+  - Despacho dinâmico (dynamic dispatch)
+  - Métodos virtuais e vtables
+  - Interfaces e classes abstratas
+  - Protótipos (prototype-based)
+  - Traits e mixins
+  - Metaclasses
+  - Composição vs herança
+- **Paradigma Funcional**
+  - Funções puras
+  - Funções de alta ordem
+  - Imutabilidade
+  - Recursão e recursão de cauda
+  - Currying e aplicação parcial
+  - Avaliação preguiçosa (lazy) vs estrita
+  - Composição de funções
+  - Pattern matching
+  - Tipos algébricos de dados
+  - Mônadas, functores e aplicativos
+  - Efeitos algébricos
+- **Paradigma Lógico**
+  - Cláusulas de Horn
+  - Unificação
+  - Resolução SLD
+  - Backtracking
+  - Corte (cut) e negação por falha
+  - Datalog
+  - Answer Set Programming (ASP)
+  - Programação por restrições lógicas
+- **Paradigma Concorrente**
+  - Memória compartilhada
+  - Troca de mensagens
+  - Modelo de atores (actors)
+  - Communicating Sequential Processes (CSP)
+  - Futures e promises
+  - Async/await
+  - Corrotinas
+  - Software Transactional Memory (STM)
+  - Paralelismo de dados
+- **Paradigma Declarativo**
+  - Programação por restrições (constraint)
+  - Linguagens de consulta
+  - Programação reativa
+  - Programação dataflow
+  - Especificação vs execução
+- **Multiparadigma**
+  - Combinação de paradigmas
+  - Interoperabilidade entre paradigmas
+  - Linguagens multiparadigma
+- **Paradigmas Emergentes e Especializados**
+  - Programação orientada a aspectos (AOP)
+  - Programação orientada a eventos
+  - Programação genérica
+  - Programação orientada a dados
+  - Programação probabilística
+  - Programação diferenciável
+  - Programação quântica
+  - Array programming
+
+### Sistemas de Tipos e Teoria de Tipos
+- **Conceitos Fundamentais de Tipos**
+  - Tipagem estática vs dinâmica
+  - Tipagem forte vs fraca
+  - Tipagem nominal vs estrutural
+  - Tipagem manifesta vs inferida
+  - Segurança de tipos (type safety)
+  - Verificação de tipos (type checking)
+  - Erros de tipo
+- **Categorias de Tipos de Dados**
+  - Tipos escalares e primitivos
+  - Tipos enumerados
+  - Tipos produto (registros e tuplas)
+  - Tipos soma (uniões e variantes)
+  - Tipos algébricos de dados (ADT)
+  - Tipos recursivos
+  - Tipos função
+  - Ponteiros e referências
+  - Arrays e tipos indexados
+- **Equivalência e Compatibilidade de Tipos**
+  - Equivalência nominal
+  - Equivalência estrutural
+  - Coerção de tipos
+  - Conversão implícita e explícita
+  - Casting
+  - Promoção de tipos
+- **Polimorfismo**
+  - Polimorfismo paramétrico (genéricos)
+  - Polimorfismo ad-hoc (sobrecarga)
+  - Polimorfismo de subtipo
+  - Polimorfismo de linha (row polymorphism)
+  - Polimorfismo limitado (bounded)
+  - Polimorfismo de rank superior
+- **Subtipagem e Variância**
+  - Covariância
+  - Contravariância
+  - Invariância
+  - Subtipagem estrutural
+  - Princípio de substituição de Liskov
+  - Subtipagem de registros e funções
+- **Inferência de Tipos**
+  - Sistema Hindley-Milner
+  - Algoritmo W
+  - Unificação de tipos
+  - Inferência bidirecional
+  - Inferência local
+  - Anotações de tipo
+- **Fundamentos de Teoria de Tipos**
+  - Cálculo lambda simplesmente tipado
+  - Sistema F (polimórfico)
+  - Sistema F-ômega
+  - Cálculo de construções
+  - Cubo lambda (lambda cube)
+  - Correspondência de Curry-Howard
+  - Teoria de tipos dependentes
+  - Teoria de tipos homotópica (HoTT)
+- **Sistemas de Tipos Avançados**
+  - Tipos dependentes
+  - Tipos lineares e afins
+  - Tipos de sessão (session types)
+  - Tipos refinados (refinement types)
+  - Tipagem gradual (gradual typing)
+  - GADTs
+  - Tipos existenciais
+  - Sistemas de efeitos (effect types)
+  - Tipos fantasma (phantom types)
+  - Kinds e tipos de ordem superior
+- **Mecanismos de Abstração de Tipos**
+  - Type classes
+  - Traits e interfaces
+  - Módulos e functores (ML)
+  - Constraints e contextos
+  - Resolução de instâncias
+
+### Semântica de Linguagens de Programação
+- **Semântica Operacional**
+  - Semântica operacional estrutural (small-step)
+  - Semântica natural (big-step)
+  - Sistemas de transição
+  - Regras de inferência
+  - Máquinas abstratas (SECD, CEK, CESK)
+  - Configurações e reduções
+- **Semântica Denotacional**
+  - Domínios semânticos
+  - Teoria de domínios
+  - Ordens parciais completas (CPO)
+  - Pontos fixos e teorema de Tarski
+  - Funções de significado
+  - Semântica de continuações
+- **Semântica Axiomática**
+  - Lógica de Hoare
+  - Pré-condições e pós-condições
+  - Invariantes de laço
+  - Weakest precondition (wp)
+  - Correção parcial e total
+  - Lógica de separação (separation logic)
+- **Fundamentos Matemáticos**
+  - Cálculo lambda
+  - Cálculo de combinadores
+  - Teoria de reescrita (rewriting)
+  - Álgebras de processos (CCS, CSP, pi-cálculo)
+  - Coindução e bissimulação
+  - Teoria de categorias aplicada
+- **Propriedades Semânticas e Raciocínio**
+  - Equivalência de programas
+  - Equivalência contextual
+  - Relações lógicas
+  - Preservação e progresso (type soundness)
+  - Determinismo e não determinismo
+  - Terminação
+- **Semântica de Efeitos e Concorrência**
+  - Modelagem de efeitos colaterais
+  - Mônadas e efeitos algébricos
+  - Continuações
+  - Semântica de concorrência
+  - Modelos de memória (memory models)
+
+### Arquitetura e Estrutura de Compiladores
+- **Fases e Organização da Compilação**
+  - Front-end, middle-end e back-end
+  - Análise vs síntese
+  - Pipeline de compilação
+  - Passagens (passes) de compilação
+  - Compilação de passada única vs múltiplas passadas
+- **Tipos de Tradutores**
+  - Compiladores
+  - Interpretadores
+  - Compiladores híbridos
+  - Transpiladores (source-to-source)
+  - Montadores (assemblers)
+  - Pré-processadores
+  - Cross-compilers
+  - Bootstrapping e auto-hospedagem
+- **Infraestrutura de Compiladores**
+  - LLVM
+  - GCC
+  - MLIR
+  - IR reutilizável
+  - Bibliotecas de otimização
+  - Frameworks de construção de compiladores
+- **Ambiente de Ligação e Carga**
+  - Ligadores (linkers)
+  - Carregadores (loaders)
+  - Compilação separada e modular
+  - Bibliotecas estáticas e dinâmicas
+  - Relocação de código
+  - Sistemas de build
+- **Suporte a Depuração e Diagnóstico**
+  - Informação de depuração (DWARF)
+  - Mapeamento fonte-a-código
+  - Mensagens de erro e diagnósticos
+  - Profilers e instrumentação
+
+### Análise Léxica e Sintática (Parsing)
+- **Análise Léxica (Scanning)**
+  - Tokens, lexemas e padrões
+  - Expressões regulares
+  - Autômatos finitos (AFD e AFN)
+  - Conversão de ER para autômato
+  - Geradores léxicos (Lex, Flex)
+  - Buffer de entrada
+  - Tratamento de erros léxicos
+- **Gramáticas e Linguagens Formais**
+  - Hierarquia de Chomsky
+  - Gramáticas livres de contexto (GLC)
+  - Gramáticas regulares
+  - Derivações e árvores de derivação
+  - Ambiguidade gramatical
+  - Formas normais (Chomsky, Greibach)
+  - Gramáticas de atributos
+- **Análise Sintática Descendente (Top-Down)**
+  - Análise recursiva descendente
+  - Parsing preditivo LL(1)
+  - Conjuntos FIRST e FOLLOW
+  - Tabela de análise LL
+  - Eliminação de recursão à esquerda
+  - Fatoração à esquerda
+  - Parsers LL(k) e LL(*)
+- **Análise Sintática Ascendente (Bottom-Up)**
+  - Análise deslocamento-redução (shift-reduce)
+  - Parsing LR(0)
+  - SLR(1)
+  - LALR(1)
+  - LR(1) canônico
+  - Itens LR e autômato LR
+  - Tabelas de ação e desvio (action/goto)
+  - Conflitos shift-reduce e reduce-reduce
+  - Geradores (Yacc, Bison)
+- **Técnicas Avançadas de Parsing**
+  - Algoritmo de Earley
+  - Algoritmo CYK
+  - Parsing GLR
+  - Parsing Packrat e PEG
+  - Combinadores de parser (parser combinators)
+  - Pratt parsing (orientado por operador)
+  - Parsing incremental
+  - Recuperação de erros sintáticos
+- **Representação da Sintaxe**
+  - Árvore sintática concreta (parse tree)
+  - Árvore sintática abstrata (AST)
+  - Sintaxe abstrata vs concreta
+  - Desugaring
+  - Sintaxe abstrata de ordem superior (HOAS)
+
+### Análise Semântica
+- **Verificação Semântica Estática**
+  - Verificação de tipos
+  - Verificação de declaração e uso
+  - Aplicação das regras de escopo
+  - Resolução de nomes e sobrecarga
+  - Verificação de definição antes do uso
+  - Verificação de fluxo de controle
+- **Gramáticas de Atributos**
+  - Atributos sintetizados
+  - Atributos herdados
+  - Definições dirigidas por sintaxe (SDD)
+  - Esquemas de tradução dirigidos por sintaxe
+  - Grafos de dependência
+  - Gramáticas S-atribuídas e L-atribuídas
+  - Avaliação de atributos
+- **Tabela de Símbolos**
+  - Estrutura da tabela de símbolos
+  - Organização por hashing
+  - Escopos aninhados
+  - Informação de tipo e binding
+  - Gerenciamento de escopo
+- **Representação Anotada**
+  - Árvore sintática anotada
+  - Anotação de tipos
+  - Análise de escopo e ligação
+
+### Representação Intermediária e Geração de Código
+- **Representações Intermediárias (IR)**
+  - Código de três endereços
+  - Quádruplas e triplas
+  - Notação pós-fixa
+  - IR de árvore
+  - Grafo de fluxo de controle (CFG)
+  - Forma SSA (Static Single Assignment)
+  - Bytecode
+  - Continuation-passing style (CPS)
+  - IR de alto vs baixo nível
+- **Tradução Dirigida por Sintaxe**
+  - Geração para expressões
+  - Geração para comandos de controle
+  - Geração para chamadas de função
+  - Tradução de acesso a arrays e registros
+  - Backpatching
+  - Geração de rótulos e saltos
+- **Geração de Código de Máquina**
+  - Seleção de instruções (instruction selection)
+  - Casamento de padrões em árvore
+  - Geração para RISC e CISC
+  - Macroexpansão
+  - Geração a partir de SSA
+- **Alocação de Registradores**
+  - Coloração de grafos (graph coloring)
+  - Análise de interferência
+  - Spilling (derramamento)
+  - Alocação linear scan
+  - Coalescing (fusão)
+  - Alocação global vs local
+- **Escalonamento de Instruções**
+  - Escalonamento de lista (list scheduling)
+  - Pipelining de software
+  - Escalonamento de blocos básicos
+  - Dependências de dados e hazards
+
+### Otimização de Código
+- **Análise de Fluxo de Dados**
+  - Análise de vivacidade (liveness)
+  - Definições alcançáveis (reaching definitions)
+  - Expressões disponíveis (available expressions)
+  - Framework de fluxo de dados
+  - Análises forward e backward
+  - Ponto fixo em fluxo de dados
+- **Otimizações Locais e de Blocos Básicos**
+  - Eliminação de subexpressões comuns (CSE)
+  - Propagação de cópias
+  - Propagação de constantes
+  - Dobramento de constantes (constant folding)
+  - Eliminação de código morto (dead code elimination)
+  - Redução de força (strength reduction)
+  - DAG de blocos básicos
+- **Otimizações Globais**
+  - Movimentação de código invariante de laço
+  - Eliminação de variáveis de indução
+  - Desenrolamento de laços (loop unrolling)
+  - Fusão e distribuição de laços
+  - Peephole optimization
+  - Numeração de valores global (global value numbering)
+- **Otimizações Interprocedurais**
+  - Inlining (expansão em linha)
+  - Análise interprocedural
+  - Especialização de procedimentos
+  - Análise de escape (escape analysis)
+  - Análise de alias e ponteiros
+- **Otimizações Baseadas em SSA**
+  - Propagação condicional esparsa de constantes (SCCP)
+  - Eliminação de redundância parcial (PRE)
+  - Value numbering em SSA
+- **Otimizações Dependentes de Arquitetura**
+  - Vetorização (SIMD)
+  - Otimização de cache e localidade
+  - Loop tiling/blocking
+  - Prefetching
+  - Otimização guiada por perfil (PGO)
+  - Otimização em tempo de link (LTO)
+- **Otimização Poliédrica de Laços**
+  - Modelo poliédrico
+  - Transformações afins de laços
+  - Paralelização automática
+
+### Gerenciamento de Memória e Garbage Collection
+- **Organização de Memória em Runtime**
+  - Segmentação de memória (código, dados, pilha, heap)
+  - Registro de ativação (stack frame)
+  - Pilha de execução
+  - Alocação estática
+  - Alocação em pilha
+  - Alocação em heap
+- **Alocação Dinâmica de Memória**
+  - Alocadores de heap
+  - Listas livres (free lists)
+  - Estratégias first-fit e best-fit
+  - Buddy system
+  - Fragmentação interna e externa
+  - Alocadores por classe de tamanho (slab)
+- **Gerenciamento Manual de Memória**
+  - malloc e free
+  - Vazamentos de memória (memory leaks)
+  - Ponteiros pendentes (dangling pointers)
+  - Uso após liberação (use-after-free)
+  - Contagem de referências manual
+- **Coleta de Lixo (Garbage Collection)**
+  - Contagem de referências (reference counting)
+  - Mark-and-sweep
+  - Mark-compact
+  - Coleta por cópia (copying/Cheney)
+  - Coleta geracional (generational GC)
+  - Coleta incremental
+  - Coleta concorrente e paralela
+  - Coleta em tempo real
+  - Barreiras de escrita e leitura
+  - Alcançabilidade e raízes (roots)
+  - Tri-color marking
+  - Coleta por regiões
+- **Gerenciamento Seguro de Memória**
+  - Ownership e borrowing
+  - Tempo de vida (lifetimes)
+  - RAII
+  - Ponteiros inteligentes (smart pointers)
+  - Verificação estática de memória
+- **Interação Memória-Hardware**
+  - Localidade de referência
+  - Alinhamento de dados
+  - Modelos de memória e caches
+  - NUMA
+
+### Sistemas de Runtime, Máquinas Virtuais e Interpretadores
+- **Interpretadores**
+  - Interpretação de AST (tree-walking)
+  - Interpretadores de bytecode
+  - Loop de despacho (dispatch loop)
+  - Threaded code (direct e indirect)
+  - Interpretador vs compilador
+- **Máquinas Virtuais**
+  - VMs baseadas em pilha
+  - VMs baseadas em registradores
+  - JVM (Java Virtual Machine)
+  - CLR (.NET)
+  - WebAssembly (Wasm)
+  - Verificação de bytecode
+  - Máquinas abstratas (SECD, WAM, ZINC)
+- **Compilação Just-in-Time (JIT)**
+  - JIT baseline e otimizante
+  - Compilação por método vs por traço (tracing JIT)
+  - Especulação e desotimização (deoptimization)
+  - Feedback de perfil em execução
+  - Inline caching
+  - Compilação em camadas (tiered compilation)
+  - Detecção de hotspots e warm-up
+- **Suporte de Execução (Runtime System)**
+  - Informação de tipo em runtime (RTTI)
+  - Reflexão em runtime
+  - Despacho dinâmico
+  - Boxing e unboxing
+  - Marshalling
+  - Suporte a exceções e stack unwinding
+- **Interoperabilidade e Ligação**
+  - Interface de função estrangeira (FFI)
+  - Ligação estática e dinâmica
+  - Bibliotecas compartilhadas
+  - Ligação tardia (late binding)
+  - Application Binary Interface (ABI)
+  - Name mangling
+- **Concorrência em Runtime**
+  - Threads gerenciadas
+  - Green threads e fibers
+  - Escalonamento de tarefas
+  - Modelo de memória do runtime
+  - Sincronização em runtime
+
+### Verificação e Análise Estática de Programas
+- **Análise Estática**
+  - Análise de fluxo de controle
+  - Interpretação abstrata (abstract interpretation)
+  - Domínios abstratos
+  - Análise de ponteiros (points-to)
+  - Análise de contaminação (taint analysis)
+  - Análise de terminação
+  - Detecção de código morto e inalcançável
+- **Verificação Formal**
+  - Verificação de modelos (model checking)
+  - Model checking simbólico (BDD, SAT)
+  - Bounded model checking
+  - Verificação dedutiva
+  - Assistentes de prova (Coq, Isabelle, Agda, Lean)
+  - Prova automática de teoremas
+- **Lógicas para Verificação**
+  - Lógica temporal (LTL, CTL)
+  - Lógica de Hoare
+  - Lógica de separação
+  - Autômatos e propriedades
+  - Refinamento
+- **Execução Simbólica e Teste**
+  - Execução simbólica (symbolic execution)
+  - Execução concólica
+  - Solucionadores SMT e SAT
+  - Geração de casos de teste
+  - Fuzzing guiado
+- **Sistemas de Tipos como Verificação**
+  - Tipos para segurança de memória
+  - Tipos para ausência de data races
+  - Typestate
+  - Design by contract (contratos)
+- **Análise de Propriedades Não Funcionais**
+  - Análise de complexidade e custo
+  - Tempo de execução no pior caso (WCET)
+  - Análise de recursos
+
+### Linguagens de Domínio Específico (DSL)
+- **Conceitos de DSL**
+  - DSL vs linguagem de propósito geral
+  - DSL interna vs externa
+  - Linguagens de modelagem
+  - Notações específicas de domínio
+- **Implementação de DSLs**
+  - DSL embarcada (embedded DSL)
+  - Deep vs shallow embedding
+  - DSL como biblioteca
+  - Interpretação e compilação de DSL
+  - Geração de código a partir de DSL
+  - Language workbenches
+- **Engenharia de Linguagens**
+  - Projeto de sintaxe de DSL
+  - Semântica de DSL
+  - Ferramentas e suporte de IDE
+  - Composição de linguagens
+  - Extensão de linguagens
+- **Exemplos e Aplicações**
+  - Linguagens de consulta (SQL)
+  - Linguagens de marcação e configuração
+  - Linguagens de shell e scripting
+  - Linguagens de build
+  - Linguagens gráficas e de layout
+
+### Metaprogramação e Reflexão
+- **Metaprogramação em Tempo de Compilação**
+  - Macros higiênicas e não higiênicas
+  - Sistemas de quasi-quote
+  - Templates (C++)
+  - Metaprogramação com templates
+  - Avaliação em tempo de compilação (const-eval)
+  - Geração de código em tempo de compilação
+- **Metaprogramação em Tempo de Execução**
+  - Reflexão (reflection)
+  - Introspecção
+  - Protocolo de metaobjetos (MOP)
+  - Geração dinâmica de código
+  - eval e execução dinâmica
+  - Proxies e interceptação
+- **Avaliação Parcial e Especialização**
+  - Avaliação parcial (partial evaluation)
+  - Staging e multi-stage programming
+  - Especialização de programas
+  - Projeções de Futamura
+- **Transformação e Síntese de Programas**
+  - Reescrita de termos
+  - Transformação fonte-a-fonte
+  - Refatoração automática
+  - Síntese de programas (program synthesis)
+
+## 5. Engenharia de Software e Fundamentos de Desenvolvimento
+
+### Fundamentos de Desenvolvimento de Software
+- **Programação Básica**
+  - Variáveis e tipos de dados
+  - Operadores e expressões
+  - Estruturas de controle condicionais
+  - Laços e iteração
+  - Funções e procedimentos
+  - Escopo e tempo de vida de variáveis
+  - Passagem de parâmetros (por valor e por referência)
+  - Recursão
+  - Entrada e saída (I/O)
+  - Manipulação de strings
+  - Arrays e coleções básicas
+  - Tratamento de exceções e erros
+  - Modularização e reúso de código
+- **Paradigmas de Programação (introdução)**
+  - Programação imperativa
+  - Programação procedural
+  - Programação orientada a objetos (introdução)
+  - Programação funcional (introdução)
+  - Programação declarativa
+  - Programação orientada a eventos
+- **Boas Práticas de Codificação**
+  - Convenções de nomenclatura
+  - Estilo e formatação de código (code style)
+  - Comentários e documentação de código
+  - Legibilidade e código limpo (clean code)
+  - Guias de estilo (style guides)
+  - Idiomatismo de linguagem
+  - Tratamento defensivo de erros
+  - Detecção de code smells básicos
+- **Depuração (Debugging)**
+  - Tipos de erros (sintaxe, execução, lógica)
+  - Uso de depurador (breakpoints, watch, step)
+  - Rastreamento (tracing) e logging
+  - Print debugging
+  - Análise de stack trace
+  - Análise de causa raiz (root cause analysis)
+  - Bissecção e isolamento de falhas
+  - Rubber duck debugging
+- **Ambientes e Ferramentas de Desenvolvimento**
+  - IDEs e editores de código
+  - Compiladores e interpretadores
+  - Sistemas de build (Make, Maven, Gradle, npm)
+  - Gerenciadores de pacotes e dependências
+  - Linters e formatadores
+  - Ferramentas de linha de comando
+  - Ambientes virtuais e containers de desenvolvimento
+- **Controle de Versão (fundamentos)**
+  - Conceito de repositório
+  - Commit, staging e histórico
+  - Branch e merge (fundamentos)
+  - Git fundamentos
+  - Repositórios remotos (clone, push, pull, fetch)
+  - Resolução básica de conflitos
+  - Fluxos de trabalho básicos (workflows)
+- **Fundamentos de Estruturas de Dados e Algoritmos Aplicados**
+  - Escolha de estruturas de dados adequadas
+  - Noções de complexidade (Big-O) aplicada
+  - Manipulação de listas, pilhas e filas
+  - Mapas e conjuntos (hashing aplicado)
+  - Decomposição de problemas
+  - Padrões de codificação (idiomas algorítmicos)
+
+### Processos e Ciclos de Vida de Software
+- **Ciclo de Vida de Desenvolvimento de Software (SDLC)**
+  - Fases do ciclo de vida
+  - Atividades de engenharia de software
+  - Papéis e responsabilidades
+  - Artefatos de processo
+  - Adaptação (tailoring) de processos
+- **Modelos Prescritivos e Sequenciais**
+  - Modelo cascata (waterfall)
+  - Modelo em V (V-model)
+  - Modelo incremental
+  - Modelo evolutivo
+  - Prototipagem
+  - Modelo espiral
+  - Rapid Application Development (RAD)
+  - Processo Unificado (UP / RUP)
+- **Métodos Ágeis**
+  - Manifesto Ágil e princípios
+  - Scrum
+  - Extreme Programming (XP)
+  - Kanban
+  - Lean Software Development
+  - Feature-Driven Development (FDD)
+  - Crystal
+  - Dynamic Systems Development Method (DSDM)
+  - Escalonamento ágil (SAFe, LeSS, Nexus, Scrum of Scrums)
+- **Scrum**
+  - Papéis (Product Owner, Scrum Master, Time de Desenvolvimento)
+  - Artefatos (Product Backlog, Sprint Backlog, Incremento)
+  - Eventos (Sprint, Planning, Daily, Review, Retrospective)
+  - Timeboxing
+  - Definition of Done
+  - Definition of Ready
+  - Velocity e burndown/burnup
+- **Extreme Programming (XP)**
+  - Programação em par (pair programming)
+  - Integração contínua
+  - Design simples
+  - Propriedade coletiva do código
+  - Releases pequenas e frequentes
+  - Metáfora do sistema
+  - Ritmo sustentável
+  - Cliente presente (on-site customer)
+- **DevOps e Cultura**
+  - Princípios e cultura DevOps
+  - Colaboração Dev + Ops
+  - Modelo CALMS
+  - DevSecOps
+  - Site Reliability Engineering (SRE)
+  - GitOps
+  - Platform Engineering
+  - Value Stream Mapping
+- **Modelos de Maturidade e Melhoria de Processo**
+  - CMMI
+  - ISO/IEC 15504 (SPICE)
+  - ISO/IEC 12207
+  - IDEAL
+  - Personal Software Process (PSP)
+  - Team Software Process (TSP)
+  - Kaizen e melhoria contínua
+
+### Engenharia de Requisitos
+- **Elicitação de Requisitos**
+  - Entrevistas
+  - Questionários e surveys
+  - Workshops (JAD)
+  - Observação e etnografia
+  - Brainstorming
+  - Prototipagem para elicitação
+  - Análise de documentos
+  - Cenários e casos de uso
+- **Análise de Requisitos**
+  - Classificação de requisitos
+  - Requisitos funcionais
+  - Requisitos não funcionais
+  - Priorização (MoSCoW, Kano, 100 dólares)
+  - Negociação de requisitos
+  - Resolução de conflitos
+  - Análise de viabilidade
+- **Especificação de Requisitos**
+  - Documento de especificação (SRS)
+  - Requisitos em linguagem natural
+  - Histórias de usuário (user stories)
+  - Critérios de aceitação
+  - Casos de uso
+  - Especificação baseada em cenários
+  - Especificação formal de requisitos
+- **Verificação e Validação de Requisitos**
+  - Revisão de requisitos
+  - Prototipagem de validação
+  - Consistência e completude
+  - Detecção de ambiguidades
+  - Testes de aceitação a partir de requisitos
+- **Gestão de Requisitos**
+  - Rastreabilidade (traceability)
+  - Gestão de mudanças de requisitos
+  - Baselines de requisitos
+  - Versionamento de requisitos
+  - Matriz de rastreabilidade
+- **Modelagem de Requisitos**
+  - Modelagem orientada a objetivos (i*, KAOS)
+  - Modelagem de casos de uso
+  - Modelagem de processos de negócio
+  - User story mapping
+  - Modelagem de domínio para requisitos
+- **Requisitos Não Funcionais**
+  - Desempenho
+  - Segurança
+  - Usabilidade
+  - Confiabilidade
+  - Escalabilidade
+  - Manutenibilidade
+  - Portabilidade
+  - Disponibilidade
+  - Conformidade legal e regulatória
+
+### Modelagem e Projeto de Software
+- **Modelagem UML**
+  - Diagrama de classes
+  - Diagrama de objetos
+  - Diagrama de casos de uso
+  - Diagrama de sequência
+  - Diagrama de comunicação/colaboração
+  - Diagrama de atividades
+  - Diagrama de máquina de estados
+  - Diagrama de componentes
+  - Diagrama de implantação (deployment)
+  - Diagrama de pacotes
+  - Diagrama de estrutura composta
+  - Diagrama de tempo (timing)
+  - Object Constraint Language (OCL)
+- **Outras Notações de Modelagem**
+  - BPMN
+  - Diagramas de fluxo de dados (DFD)
+  - Diagrama entidade-relacionamento (ER)
+  - SysML
+  - Modelo C4
+  - Fluxogramas
+- **Princípios de Projeto**
+  - Abstração
+  - Encapsulamento
+  - Modularidade
+  - Separação de interesses (separation of concerns)
+  - Acoplamento e coesão
+  - Ocultação de informação (information hiding)
+  - Princípios SOLID
+  - DRY (Don't Repeat Yourself)
+  - KISS e YAGNI
+  - Lei de Deméter
+  - Inversão de controle e injeção de dependência
+  - Composição sobre herança
+- **Projeto Orientado a Objetos**
+  - Classes, objetos e interfaces
+  - Herança e polimorfismo
+  - Classes abstratas e interfaces
+  - Cartões CRC (responsabilidades e colaborações)
+  - Padrões GRASP
+  - Modelagem de domínio
+- **Padrões de Projeto (Design Patterns)**
+  - Padrões de criação (Factory Method, Abstract Factory, Builder, Prototype, Singleton)
+  - Padrões estruturais (Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy)
+  - Padrões comportamentais (Observer, Strategy, Command, State, Template Method, Iterator, Mediator, Memento, Visitor, Chain of Responsibility, Interpreter)
+  - Padrões GoF (Gang of Four)
+  - Antipadrões (anti-patterns)
+  - Padrões de concorrência
+  - Padrões de integração corporativa (enterprise patterns)
+- **Projeto de Interfaces e Contratos**
+  - Projeto de API
+  - Contratos de interface
+  - Design by contract
+  - Pré-condições, pós-condições e invariantes
+  - Projeto para testabilidade
+- **Reúso de Software**
+  - Bibliotecas e frameworks
+  - Componentes de software
+  - Linhas de produto de software (SPL)
+  - Reúso baseado em domínio
+  - COTS (Commercial off-the-shelf)
+  - Programação orientada a componentes
+
+### Arquitetura de Software
+- **Fundamentos de Arquitetura**
+  - Definição e importância da arquitetura
+  - Visões arquiteturais (modelo 4+1)
+  - Requisitos e drivers arquiteturais
+  - Atributos de qualidade
+  - Registros de decisão arquitetural (ADR)
+  - Documentação de arquitetura
+- **Estilos e Padrões Arquiteturais**
+  - Arquitetura em camadas (layered)
+  - Cliente-servidor
+  - Arquitetura orientada a serviços (SOA)
+  - Microsserviços
+  - Arquitetura monolítica
+  - MVC, MVP e MVVM
+  - Arquitetura orientada a eventos (event-driven)
+  - Publish-subscribe
+  - Pipes and filters
+  - Arquitetura hexagonal (ports and adapters)
+  - Clean Architecture e Onion Architecture
+  - Serverless / FaaS
+  - Microkernel / plugin
+  - Space-based e blackboard
+- **Táticas e Atributos de Qualidade Arquitetural**
+  - Desempenho
+  - Escalabilidade
+  - Disponibilidade e tolerância a falhas
+  - Modificabilidade
+  - Segurança arquitetural
+  - Testabilidade
+  - Interoperabilidade
+- **Avaliação de Arquitetura**
+  - ATAM (Architecture Tradeoff Analysis Method)
+  - SAAM
+  - CBAM
+  - Revisões de arquitetura
+  - Análise de trade-offs
+- **Projeto Orientado a Domínio (DDD)**
+  - Domínio e subdomínios
+  - Linguagem ubíqua
+  - Contextos delimitados (bounded contexts)
+  - Entidades, objetos de valor e agregados
+  - Repositórios e fábricas
+  - Eventos de domínio
+  - CQRS
+  - Event Sourcing
+- **Arquiteturas Distribuídas e em Nuvem**
+  - Padrões de integração (messaging, API Gateway)
+  - Service mesh
+  - Padrões de resiliência (circuit breaker, bulkhead, retry)
+  - Arquitetura nativa em nuvem (cloud-native)
+  - Contêineres e orquestração (visão arquitetural)
+  - Teorema CAP e consistência
+
+### Qualidade de Software
+- **Modelos e Normas de Qualidade**
+  - ISO/IEC 25010 (SQuaRE)
+  - ISO/IEC 9126
+  - Modelo de McCall
+  - Modelo de Boehm
+  - ISO 9001
+- **Atributos de Qualidade**
+  - Qualidade interna e externa
+  - Qualidade em uso
+  - Funcionalidade, confiabilidade e usabilidade
+  - Eficiência, manutenibilidade e portabilidade
+  - Segurança e compatibilidade
+- **Garantia de Qualidade de Software (SQA)**
+  - Planejamento de qualidade
+  - Processos de SQA
+  - Auditorias de qualidade
+  - Aderência a padrões e normas
+  - Gestão de qualidade total
+- **Revisões e Inspeções**
+  - Revisão por pares (peer review)
+  - Inspeção de software (Fagan)
+  - Walkthroughs
+  - Revisão de código (code review)
+  - Revisões técnicas formais
+  - Checklists de revisão
+- **Dívida Técnica**
+  - Conceito e tipos de dívida técnica
+  - Gestão de dívida técnica
+  - Medição e priorização da dívida
+  - Refatoração como pagamento de dívida
+- **Qualidade de Código**
+  - Análise estática de código
+  - Identificação de code smells
+  - Complexidade de código
+  - Cobertura de código
+  - Ferramentas de qualidade (SonarQube, etc.)
+
+### Testes de Software
+- **Fundamentos de Teste**
+  - Princípios de teste
+  - Objetivos e psicologia do teste
+  - Caso de teste e conjunto de testes
+  - Oráculo de teste
+  - Defeito, erro e falha
+  - Processo e ciclo de vida de teste
+- **Níveis de Teste**
+  - Teste de unidade
+  - Teste de integração
+  - Teste de sistema
+  - Teste de aceitação
+  - Teste de regressão
+  - Smoke testing e sanity testing
+- **Tipos e Abordagens de Teste**
+  - Teste funcional
+  - Teste não funcional
+  - Teste de desempenho (carga, estresse, volume)
+  - Teste de segurança
+  - Teste de usabilidade
+  - Teste de compatibilidade
+  - Teste de confiabilidade
+  - Teste de recuperação
+  - Teste de acessibilidade
+  - Teste alfa e beta
+- **Técnicas de Caixa-Preta**
+  - Particionamento de equivalência
+  - Análise de valor limite
+  - Tabela de decisão
+  - Teste de transição de estados
+  - Teste baseado em casos de uso
+  - Teste combinatório (pairwise)
+- **Técnicas de Caixa-Branca**
+  - Cobertura de instrução
+  - Cobertura de decisão/ramo
+  - Cobertura de condição e MC/DC
+  - Cobertura de caminho
+  - Teste de fluxo de dados
+  - Complexidade ciclomática
+  - Teste de mutação (mutation testing)
+- **Abordagens Dirigidas por Testes**
+  - Test-Driven Development (TDD)
+  - Behavior-Driven Development (BDD)
+  - Acceptance Test-Driven Development (ATDD)
+  - Ciclo red-green-refactor
+  - Especificação por exemplo
+- **Automação de Testes**
+  - Frameworks de teste (xUnit, JUnit, pytest)
+  - Automação de UI (Selenium, Cypress, Playwright)
+  - Testes de API
+  - Pirâmide de testes
+  - Integração de testes com CI
+  - Testes paralelos e flaky tests
+- **Dublês de Teste (Test Doubles)**
+  - Mocks
+  - Stubs
+  - Fakes
+  - Spies
+  - Dummies
+- **Geração e Seleção de Dados de Teste**
+  - Dados de teste
+  - Teste baseado em propriedades (property-based)
+  - Fuzzing
+  - Teste aleatório
+  - Teste baseado em modelos (model-based)
+  - Priorização e seleção de casos de teste
+- **Gestão de Testes**
+  - Plano e estratégia de teste
+  - Estimativa de teste
+  - Gestão de defeitos (bug tracking)
+  - Relatórios e métricas de teste
+  - Ambientes de teste
+
+### Verificação e Validação
+- **Conceitos de V&V**
+  - Verificação vs. validação
+  - Independent Verification and Validation (IV&V)
+  - Planejamento de V&V
+- **Análise Estática**
+  - Análise estática de código
+  - Análise de fluxo de controle e de dados
+  - Interpretação abstrata
+  - Ferramentas de análise estática
+  - Detecção de vulnerabilidades estática (SAST)
+- **Análise Dinâmica**
+  - Execução monitorada
+  - Análise de cobertura
+  - Detecção de vazamento de memória
+  - Profiling
+  - Análise dinâmica de segurança (DAST)
+- **Métodos Formais**
+  - Especificação formal (Z, VDM, B)
+  - Verificação de modelos (model checking)
+  - Prova de teoremas (theorem proving)
+  - Verificação dedutiva e lógica de Hoare
+  - Verificação em tempo de execução (runtime verification)
+  - Solucionadores SAT/SMT
+
+### Manutenção e Evolução de Software
+- **Tipos de Manutenção**
+  - Manutenção corretiva
+  - Manutenção adaptativa
+  - Manutenção perfectiva
+  - Manutenção preventiva
+- **Evolução de Software**
+  - Leis de Lehman
+  - Modelos de evolução
+  - Envelhecimento de software (software aging)
+  - Erosão e degradação arquitetural
+- **Compreensão e Engenharia Reversa**
+  - Compreensão de programas (program comprehension)
+  - Engenharia reversa
+  - Reengenharia
+  - Recuperação de arquitetura
+  - Análise de impacto
+- **Refatoração**
+  - Catálogo de refatorações
+  - Identificação de code smells
+  - Refatoração para padrões
+  - Refatoração de banco de dados
+  - Refatoração automatizada
+- **Sistemas Legados**
+  - Modernização de sistemas legados
+  - Migração de sistemas
+  - Wrapping e encapsulamento
+  - Padrão strangler fig
+  - Reescrita vs. evolução
+- **Documentação de Software**
+  - Documentação técnica
+  - Documentação de código
+  - Documentação de usuário
+  - Documentação de arquitetura
+  - Docs-as-code
+
+### Gestão de Configuração e Versionamento
+- **Fundamentos de Gestão de Configuração (GCS)**
+  - Itens de configuração
+  - Identificação de configuração
+  - Controle de configuração
+  - Auditoria de configuração
+  - Contabilização de status
+  - Baselines
+- **Sistemas de Controle de Versão**
+  - Sistemas centralizados (SVN, CVS)
+  - Sistemas distribuídos (Git, Mercurial)
+  - Repositórios e histórico
+  - Commits atômicos
+  - Tags e releases
+- **Ramificação e Fusão (Branching e Merging)**
+  - Estratégias de branching
+  - Merge e rebase
+  - Resolução de conflitos
+  - Cherry-picking
+  - Bisect
+- **Fluxos de Trabalho com Git**
+  - Git Flow
+  - GitHub Flow
+  - GitLab Flow
+  - Trunk-based development
+  - Forking workflow
+- **Gestão de Releases**
+  - Versionamento semântico (SemVer)
+  - Notas de release e changelog
+  - Empacotamento e distribuição
+  - Feature flags / toggles
+- **Gestão de Dependências**
+  - Gerenciadores de pacotes
+  - Versionamento e resolução de dependências
+  - Repositórios de artefatos
+  - Análise de dependências vulneráveis (SCA)
+  - Software Bill of Materials (SBOM)
+
+### Integração e Entrega Contínua (CI/CD) e DevOps
+- **Integração Contínua (CI)**
+  - Princípios de CI
+  - Pipeline de build
+  - Testes automatizados no pipeline
+  - Build reproduzível
+  - Servidores de CI (Jenkins, GitLab CI, GitHub Actions)
+- **Entrega e Implantação Contínua (CD)**
+  - Continuous delivery vs. continuous deployment
+  - Pipeline de entrega
+  - Ambientes (dev, staging, produção)
+  - Estratégias de implantação (blue-green, canary, rolling)
+  - Rollback e recuperação
+- **Automação de Build**
+  - Ferramentas de build
+  - Gerenciamento de artefatos
+  - Cache de build
+  - Builds incrementais
+- **Infraestrutura como Código (IaC)**
+  - Terraform, Ansible, Pulumi
+  - Provisionamento automatizado
+  - Gestão de configuração de infraestrutura
+  - Ambientes imutáveis
+- **Contêineres e Orquestração**
+  - Docker e conteinerização
+  - Kubernetes e orquestração
+  - Registries de imagem
+  - Helm e empacotamento
+- **Monitoramento e Observabilidade**
+  - Logging estruturado
+  - Métricas e monitoramento
+  - Tracing distribuído
+  - Alertas e SLO/SLI/SLA
+  - APM (Application Performance Monitoring)
+
+### Gestão de Projetos de Software
+- **Planejamento de Projetos**
+  - Escopo e objetivos
+  - Estrutura analítica do projeto (WBS)
+  - Cronograma e marcos
+  - Alocação de recursos
+  - Planejamento ágil (release/sprint planning)
+- **Estimativa de Software**
+  - Estimativa de esforço e custo
+  - Análise de pontos de função
+  - Pontos de história (story points)
+  - COCOMO e COCOMO II
+  - Planning poker
+  - Estimativa por analogia
+  - Análise de pontos de caso de uso
+  - Wideband Delphi
+- **Cronograma e Acompanhamento**
+  - Gráfico de Gantt
+  - PERT/CPM e caminho crítico
+  - Burndown e burnup charts
+  - Earned Value Management (EVM)
+  - Diagrama de rede de atividades
+- **Gestão de Riscos**
+  - Identificação de riscos
+  - Análise e priorização de riscos
+  - Mitigação e contingência
+  - Monitoramento de riscos
+- **Gestão de Equipes**
+  - Estruturas de equipe
+  - Comunicação e coordenação
+  - Liderança e motivação
+  - Equipes distribuídas e remotas
+  - Lei de Conway
+- **Modelos e Frameworks de Gestão**
+  - PMBOK
+  - PRINCE2
+  - Gestão ágil de projetos
+  - Gestão de portfólio e programas
+- **Aspectos Profissionais e Éticos**
+  - Código de ética ACM/IEEE
+  - Licenciamento de software
+  - Propriedade intelectual
+  - Responsabilidade profissional e legal
+
+### Métricas de Software
+- **Fundamentos de Medição**
+  - Teoria da medição
+  - Goal-Question-Metric (GQM)
+  - Escalas de medição
+  - Medidas, métricas e indicadores
+- **Métricas de Produto**
+  - Métricas de tamanho (LOC, pontos de função)
+  - Métricas de complexidade (ciclomática, Halstead)
+  - Métricas de acoplamento e coesão
+  - Métricas orientadas a objetos (CK metrics)
+  - Índice de manutenibilidade
+- **Métricas de Processo**
+  - Produtividade
+  - Densidade de defeitos
+  - Eficiência de remoção de defeitos
+  - Lead time e cycle time
+  - Vazão (throughput)
+- **Métricas de Projeto e Qualidade**
+  - Métricas de esforço e custo
+  - Métricas de cronograma e progresso
+  - Confiabilidade (MTBF, MTTF, MTTR)
+  - Cobertura de testes
+- **Métricas de DevOps**
+  - Métricas DORA (deployment frequency, lead time, MTTR, change failure rate)
+  - Flow metrics
+  - Métricas de fluxo de valor
+
+### Engenharia de Software Empírica
+- **Métodos de Pesquisa**
+  - Experimentos controlados
+  - Estudos de caso
+  - Surveys (levantamentos)
+  - Pesquisa-ação (action research)
+  - Etnografia
+  - Grounded theory
+- **Revisões Secundárias**
+  - Revisão sistemática da literatura (SLR)
+  - Estudo de mapeamento sistemático
+  - Meta-análise
+- **Análise de Dados**
+  - Estatística descritiva e inferencial
+  - Análise qualitativa
+  - Mineração de repositórios de software (MSR)
+  - Análise de código-fonte em larga escala
+- **Validade e Rigor**
+  - Ameaças à validade
+  - Validade interna, externa, de construto e de conclusão
+  - Replicação de estudos
+  - Pesquisa reprodutível e open science
+
+### Tópicos Emergentes e de Pesquisa
+- **Inteligência Artificial na Engenharia de Software**
+  - Geração de código assistida por IA
+  - Assistentes de programação (AI pair programming)
+  - Reparo automático de programas (automated program repair)
+  - Teste e detecção de defeitos com aprendizado de máquina
+  - Engenharia de prompt para desenvolvimento
+- **Engenharia de Software para IA/ML**
+  - MLOps
+  - Ciclo de vida de sistemas de ML
+  - Versionamento de dados e modelos
+  - Testes de sistemas baseados em ML
+- **Novos Paradigmas de Desenvolvimento**
+  - Desenvolvimento low-code / no-code
+  - Engenharia de software baseada em buscas (SBSE)
+  - Desenvolvimento global e distribuído de software
+  - Engenharia de software sustentável (green software)
+  - Engenharia de software para sistemas ciberfísicos e IoT
+
+## 6. Arquitetura, Organizacao de Computadores e Hardware
+
+### Fundamentos de Logica Digital e Circuitos
+- **Algebra Booleana e Logica Combinacional**
+  - Postulados e teoremas de Boole
+  - Portas logicas (AND, OR, NOT, NAND, NOR, XOR, XNOR)
+  - Conjuntos completos de portas (NAND/NOR universais)
+  - Tabelas-verdade
+  - Formas canonicas (soma de produtos, produto de somas)
+  - Mintermos e maxtermos
+  - Simplificacao por Mapas de Karnaugh
+  - Metodo de Quine-McCluskey
+  - Condicoes irrelevantes (don't cares)
+  - Riscos e hazards estaticos e dinamicos
+- **Blocos Combinacionais**
+  - Multiplexadores e demultiplexadores
+  - Codificadores e decodificadores
+  - Codificadores de prioridade
+  - Comparadores de magnitude
+  - Geradores e verificadores de paridade
+  - Deslocadores (shifters) e barrel shifters
+  - Somadores e subtratores combinacionais
+  - Unidade logica e aritmetica (ULA/ALU)
+- **Logica Sequencial**
+  - Latches (SR, D)
+  - Flip-flops (D, JK, T, mestre-escravo)
+  - Setup time, hold time e metaestabilidade
+  - Registradores e registradores de deslocamento
+  - Contadores sincronos e assincronos
+  - Maquinas de estados finitos (Mealy e Moore)
+  - Codificacao de estados
+  - Diagramas e tabelas de estados
+  - Sincronizacao de sinais e cruzamento de dominios de clock (CDC)
+- **Temporizacao e Sinais de Relogio**
+  - Sinal de clock e periodo
+  - Clock skew e clock jitter
+  - Distribuicao de clock (clock tree)
+  - Logica sincrona versus assincrona
+  - Pipelining de nivel de registrador
+  - Circuitos autotemporizados e handshake
+- **Tecnologia de Circuitos e Familias Logicas**
+  - Transistores MOS (nMOS, pMOS)
+  - Logica CMOS
+  - Logica transistor-transistor (TTL) e ECL
+  - Niveis logicos, margens de ruido e fan-out
+  - Portas tri-state e barramentos compartilhados
+  - Logica programavel (PLA, PAL, PLD)
+  - Memorias ROM como logica combinacional
+- **Descricao de Hardware e Projeto Logico**
+  - Linguagens de descricao de hardware (Verilog, VHDL, SystemVerilog)
+  - Modelagem RTL (Register Transfer Level)
+  - Sintese logica
+  - Simulacao logica e testbenches
+  - Verificacao funcional
+
+### Representacao de Dados e Aritmetica Computacional
+- **Sistemas Numericos e Codificacao**
+  - Sistemas posicionais (binario, octal, hexadecimal)
+  - Conversao entre bases
+  - Codigo BCD e codigos decimais
+  - Codigo Gray
+  - Codificacao de caracteres (ASCII, Unicode, UTF-8)
+  - Endianness (big-endian e little-endian)
+- **Representacao de Inteiros**
+  - Sinal e magnitude
+  - Complemento de um
+  - Complemento de dois
+  - Representacao em excesso (bias)
+  - Extensao de sinal e extensao de zero
+  - Overflow e underflow em inteiros
+- **Aritmetica de Inteiros**
+  - Somador ripple-carry
+  - Somador carry-lookahead (antecipacao de vai-um)
+  - Somadores carry-select e carry-save
+  - Somadores prefix (Kogge-Stone, Brent-Kung)
+  - Subtracao em complemento de dois
+  - Multiplicacao (shift-and-add)
+  - Algoritmo de Booth e Booth modificado
+  - Multiplicadores em arvore (Wallace, Dadda)
+  - Divisao (restauradora e nao restauradora)
+  - Divisao SRT
+  - Aritmetica modular
+- **Ponto Flutuante**
+  - Padrao IEEE 754 (precisao simples, dupla, meia)
+  - Formatos bfloat16 e formatos reduzidos
+  - Mantissa, expoente e bit implicito
+  - Numeros normalizados e subnormais
+  - Zero, infinito e NaN
+  - Modos de arredondamento
+  - Adicao e subtracao em ponto flutuante
+  - Multiplicacao e divisao em ponto flutuante
+  - Fused multiply-add (FMA)
+  - Erros de arredondamento e propagacao de erro
+  - Excecoes e flags aritmeticas
+- **Aritmetica Especializada**
+  - Aritmetica de ponto fixo
+  - Aritmetica de precisao arbitraria (bignum)
+  - Aritmetica saturada
+  - Representacoes redundantes (carry-save, signed-digit)
+  - Algoritmos CORDIC
+  - Aritmetica em corpos finitos (GF(2^m))
+  - Sistema numerico residual (RNS)
+
+### Organizacao e Microarquitetura do Processador
+- **Modelo de Von Neumann e Alternativas**
+  - Arquitetura de Von Neumann
+  - Arquitetura Harvard e Harvard modificada
+  - Ciclo de busca-decodificacao-execucao
+  - Gargalo de Von Neumann
+  - Modelos de fluxo de dados (dataflow)
+- **Caminho de Dados (Datapath)**
+  - Banco de registradores (register file)
+  - ULA e unidades funcionais
+  - Barramentos internos e multiplexadores
+  - Registradores de proposito especial (PC, IR, MAR, MDR)
+  - Datapath monociclo
+  - Datapath multiciclo
+- **Unidade de Controle**
+  - Controle cabeado (hardwired)
+  - Controle microprogramado
+  - Microinstrucoes horizontais e verticais
+  - Microssequenciamento
+  - Nanoprogramacao
+  - Sinais de controle e temporizacao
+- **Registradores e Estado do Processador**
+  - Registradores de proposito geral
+  - Registrador de status/flags (PSW)
+  - Ponteiro de pilha (stack pointer)
+  - Registradores de controle e sistema
+  - Renomeacao arquitetural versus fisica
+- **Microarquitetura Avancada**
+  - Emissao em ordem versus fora de ordem (out-of-order)
+  - Renomeacao de registradores
+  - Algoritmo de Tomasulo
+  - Estacoes de reserva
+  - Buffer de reordenamento (ROB)
+  - Emissao superescalar
+  - Execucao especulativa
+  - Micro-operacoes (micro-ops) e fusao de micro-ops
+  - Cache de micro-operacoes
+  - Wide issue e front-end de decodificacao
+
+### Conjunto de Instrucoes (ISA)
+- **Principios de Projeto de ISA**
+  - Filosofias RISC versus CISC
+  - Ortogonalidade e regularidade
+  - Compatibilidade binaria e retrocompatibilidade
+  - Codigo de operacao (opcode) e campos de instrucao
+  - Instrucoes de tamanho fixo versus variavel
+  - Interface hardware-software
+  - ISAs abertas (RISC-V) versus proprietarias
+- **Formatos de Instrucao**
+  - Instrucoes de zero, um, dois e tres operandos
+  - Arquiteturas de pilha, acumulador e registrador
+  - Arquiteturas load/store
+  - Codificacao de instrucoes
+  - Conjuntos de instrucoes comprimidas (Thumb, RVC)
+- **Modos de Enderecamento**
+  - Imediato
+  - Direto e indireto
+  - Registrador e registrador indireto
+  - Base-deslocamento (base+offset)
+  - Indexado e escalado
+  - Relativo ao PC
+  - Auto-incremento e auto-decremento
+- **Tipos de Instrucao**
+  - Instrucoes aritmeticas e logicas
+  - Instrucoes de movimentacao de dados
+  - Instrucoes de controle de fluxo (desvios, saltos, chamadas)
+  - Instrucoes de acesso a memoria
+  - Instrucoes de manipulacao de bits
+  - Instrucoes de sistema e privilegiadas
+  - Instrucoes atomicas e de sincronizacao
+- **Extensoes e ISAs Especializadas**
+  - Extensoes SIMD (MMX, SSE, AVX, NEON, SVE)
+  - Extensoes vetoriais (RISC-V V)
+  - Instrucoes de criptografia (AES-NI)
+  - Extensoes de virtualizacao
+  - Extensoes de aprendizado de maquina
+  - Arquiteturas VLIW e EPIC
+- **Familias de ISA**
+  - x86 e x86-64
+  - ARM (AArch32, AArch64)
+  - RISC-V
+  - MIPS
+  - POWER e PowerPC
+  - SPARC
+  - Conjuntos de instrucao historicos (IBM 360, VAX, DEC Alpha)
+
+### Pipeline e Paralelismo em Nivel de Instrucao (ILP)
+- **Fundamentos de Pipeline**
+  - Estagios classicos do pipeline (IF, ID, EX, MEM, WB)
+  - Registradores de pipeline (latches inter-estagio)
+  - Throughput, latencia e CPI
+  - Balanceamento de estagios
+  - Superpipelining
+- **Hazards de Pipeline**
+  - Hazards estruturais
+  - Hazards de dados (RAW, WAR, WAW)
+  - Encaminhamento (forwarding/bypassing)
+  - Interlocks e stalls (bolhas)
+  - Hazards de controle
+  - Hazard de load-use
+- **Predicao de Desvios**
+  - Predicao estatica
+  - Predicao dinamica (contadores de saturacao)
+  - Tabela de historico de padroes (PHT)
+  - Preditores de dois niveis e correlacionados
+  - Preditores de torneio (tournament)
+  - Preditores TAGE e perceptron
+  - Buffer de alvo de desvio (BTB)
+  - Pilha de enderecos de retorno (RAS)
+  - Delay slots de desvio
+- **Exploracao de ILP**
+  - Emissao multipla e superescalaridade
+  - Escalonamento dinamico de instrucoes
+  - Especulacao de hardware
+  - Especulacao de memoria e desambiguacao
+  - Loop unrolling
+  - Escalonamento estatico pelo compilador
+  - Software pipelining
+  - Predicacao e execucao condicional
+  - Limites do ILP
+- **Paralelismo em Nivel de Thread no Nucleo**
+  - Multithreading de granularidade fina
+  - Multithreading de granularidade grossa
+  - Multithreading simultaneo (SMT/Hyper-Threading)
+- **Excecoes e Interrupcoes no Pipeline**
+  - Excecoes precisas versus imprecisas
+  - Tratamento de excecoes em pipeline
+  - Interrupcoes e reinicio de instrucao
+  - Serializacao e barreiras
+
+### Hierarquia de Memoria e Caches
+- **Principios da Hierarquia de Memoria**
+  - Localidade temporal e espacial
+  - Piramide de memoria
+  - Compromisso custo-capacidade-velocidade
+  - Tempo medio de acesso a memoria (AMAT)
+- **Organizacao de Cache**
+  - Mapeamento direto
+  - Mapeamento totalmente associativo
+  - Mapeamento associativo por conjunto (set-associative)
+  - Linhas de cache e tags
+  - Bits de validade e sujeira (dirty)
+  - Caches de multiplos niveis (L1, L2, L3)
+  - Caches separadas versus unificadas (instrucao/dados)
+  - Caches inclusivas, exclusivas e nao inclusivas
+- **Politicas de Cache**
+  - Politicas de substituicao (LRU, pseudo-LRU, FIFO, aleatoria, LFU)
+  - Politicas de escrita (write-through, write-back)
+  - Alocacao na escrita (write-allocate, no-write-allocate)
+  - Buffers de escrita
+  - Prefetching por hardware e software
+- **Desempenho e Otimizacao de Cache**
+  - Taxas de hit e miss
+  - Modelo dos tres C (compulsorios, capacidade, conflito)
+  - Miss de coerencia (quarto C)
+  - Caches non-blocking e hit-under-miss
+  - Caches multibanco e pipeline de cache
+  - Cache vitima (victim cache)
+  - Critical word first e early restart
+  - Otimizacoes de cache orientadas ao compilador
+- **Tecnologias de Memoria Principal**
+  - SRAM
+  - DRAM (organizacao de linhas/colunas, refresh)
+  - SDRAM, DDR, DDR2/3/4/5
+  - Memoria empilhada e HBM
+  - Memoria de banda larga (GDDR)
+  - Controladores de memoria e escalonamento de acessos
+  - Memorias nao volateis emergentes (PCM, ReRAM, MRAM, memristor)
+  - Memoria persistente e NVDIMM
+  - Codigos corretores de erro (ECC) em memoria
+
+### Memoria Virtual e Suporte de Hardware
+- **Conceitos de Memoria Virtual**
+  - Espaco de enderecos virtual versus fisico
+  - Paginacao
+  - Segmentacao
+  - Segmentacao paginada
+  - Paginas e quadros (frames)
+  - Paginas grandes (huge pages)
+- **Traducao de Enderecos**
+  - Tabelas de paginas (uni e multinivel)
+  - Tabelas de paginas invertidas
+  - Buffer de traducao (TLB)
+  - Falhas de TLB e recarga por hardware/software
+  - Caches indexadas virtual e fisicamente (VIVT, VIPT, PIPT)
+  - Aliasing e homonimos em cache virtual
+- **Protecao e Gerenciamento**
+  - Bits de protecao e permissao
+  - Niveis de privilegio e modos de execucao
+  - Falha de pagina (page fault)
+  - Suporte de hardware a virtualizacao de memoria
+  - Traducao de dois niveis (SLAT/EPT/NPT)
+  - IOMMU e traducao de enderecos de E/S
+
+### Entrada/Saida, Armazenamento e Barramentos
+- **Tecnicas de Entrada/Saida**
+  - E/S mapeada em memoria versus E/S isolada
+  - E/S por polling (programada)
+  - E/S dirigida por interrupcao
+  - Acesso direto a memoria (DMA)
+  - Canais e processadores de E/S
+  - Coalescencia de interrupcoes
+- **Interrupcoes e Controle**
+  - Interrupcoes mascaraveis e nao mascaraveis
+  - Vetores de interrupcao
+  - Prioridade e aninhamento de interrupcoes
+  - Controladores de interrupcao (PIC, APIC)
+  - Interrupcoes sinalizadas por mensagem (MSI/MSI-X)
+- **Barramentos e Interconexoes**
+  - Barramentos sincronos e assincronos
+  - Arbitragem de barramento
+  - Protocolos de handshake
+  - Barramentos paralelos versus seriais
+  - PCI e PCI Express
+  - Barramentos on-chip (AMBA, AXI, AHB, Wishbone)
+  - Compute Express Link (CXL)
+  - Interconexoes coerentes (CCIX, NVLink)
+- **Sistemas de Armazenamento**
+  - Discos magneticos (geometria, latencia rotacional, seek)
+  - Unidades de estado solido (SSD) e memoria flash
+  - Interfaces de armazenamento (SATA, SAS, NVMe)
+  - Arranjos RAID (niveis 0-6)
+  - Hierarquia de armazenamento e caching de disco
+  - Storage class memory
+- **Interfaces Externas e Perifericos**
+  - USB
+  - Interfaces seriais (UART, SPI, I2C)
+  - Ethernet e controladores de rede (NIC)
+  - Interfaces de video (HDMI, DisplayPort)
+  - GPIO e interfaces de sensores
+
+### Arquiteturas Paralelas e Multiprocessadores
+- **Taxonomia e Modelos**
+  - Taxonomia de Flynn (SISD, SIMD, MISD, MIMD)
+  - Paralelismo de dados versus de tarefas
+  - Multiprocessadores versus multicomputadores
+  - Modelo SPMD
+  - Lei de Amdahl
+  - Lei de Gustafson
+  - Escalabilidade forte e fraca
+- **Organizacao de Memoria Paralela**
+  - Multiprocessadores de memoria compartilhada (UMA)
+  - Acesso nao uniforme a memoria (NUMA)
+  - Sistemas de memoria distribuida
+  - Memoria compartilhada distribuida (DSM)
+  - Arquiteturas COMA
+- **Coerencia e Consistencia de Cache**
+  - Problema da coerencia de cache
+  - Protocolos snooping (bus-based)
+  - Protocolos baseados em diretorio
+  - Protocolos MSI, MESI, MOESI, MESIF
+  - Modelos de consistencia de memoria
+  - Consistencia sequencial
+  - Modelos relaxados (weak, release, TSO)
+  - Barreiras de memoria (fences)
+- **Sincronizacao**
+  - Operacoes atomicas (test-and-set, compare-and-swap, LL/SC)
+  - Locks e spinlocks
+  - Barreiras de sincronizacao
+  - Semaforos em hardware
+  - Memoria transacional (hardware e software)
+  - Estruturas de dados lock-free
+- **Redes de Interconexao**
+  - Topologias (barramento, anel, malha, toro, hipercubo, arvore gorda)
+  - Redes crossbar e multiestagio
+  - Redes em chip (Network-on-Chip, NoC)
+  - Roteamento e controle de fluxo
+  - Chaveamento (store-and-forward, wormhole, virtual cut-through)
+  - Deadlock e livelock em redes
+  - Metricas (latencia, largura de banda, bisseccao)
+- **Processadores Multicore e Manycore**
+  - Chips multiprocessador (CMP)
+  - Arquiteturas manycore
+  - Arquiteturas heterogeneas (big.LITTLE)
+  - Chiplets e integracao multi-die
+  - Compartilhamento de cache de ultimo nivel
+  - Escalonamento de energia e afinidade de nucleos
+
+### GPUs e Computacao Massivamente Paralela
+- **Arquitetura de GPU**
+  - Multiprocessadores de streaming (SM)
+  - Modelo SIMT (Single Instruction Multiple Thread)
+  - Warps e wavefronts
+  - Hierarquia de threads (grid, blocos, warps)
+  - Divergencia de warp
+  - Nucleos tensoriais (tensor cores)
+  - Nucleos de ray tracing
+- **Modelo de Memoria de GPU**
+  - Memoria global, compartilhada e local
+  - Memoria de constantes e de texturas
+  - Coalescencia de acessos a memoria
+  - Conflitos de banco em memoria compartilhada
+  - Memoria unificada
+- **Programacao e Execucao em GPU**
+  - Modelo de programacao CUDA
+  - OpenCL
+  - Ocupacao (occupancy) e latency hiding
+  - GPGPU (computacao de proposito geral)
+  - Streams e execucao concorrente de kernels
+- **Arquiteturas Vetoriais e SIMD**
+  - Processadores vetoriais classicos
+  - Registradores vetoriais e comprimento de vetor
+  - Encadeamento (chaining) vetorial
+  - Mascaras vetoriais e predicacao
+  - Gather/scatter
+  - Unidades SIMD empacotadas
+  - Vetorizacao automatica
+
+### Aceleradores e Hardware Especializado
+- **Dispositivos Logicos Reconfiguraveis**
+  - FPGA (blocos logicos, LUTs, roteamento)
+  - Blocos DSP e RAM embutida em FPGA
+  - CPLD
+  - Fluxo de projeto para FPGA (sintese, place-and-route)
+  - Sintese de alto nivel (HLS)
+  - Computacao reconfiguravel e reconfiguracao parcial
+- **Circuitos Integrados de Aplicacao Especifica**
+  - ASIC full-custom
+  - ASIC baseado em celulas-padrao (standard cell)
+  - Gate arrays e structured ASIC
+  - System-on-Chip (SoC)
+  - Blocos de propriedade intelectual (IP cores)
+- **Aceleradores de IA e Aprendizado de Maquina**
+  - Unidades de processamento tensorial (TPU)
+  - Arranjos sistolicos (systolic arrays)
+  - Unidades de processamento neural (NPU)
+  - Aceleradores de inferencia versus treinamento
+  - Quantizacao e aritmetica de baixa precisao em hardware
+  - Aproveitamento de esparsidade (sparsity)
+  - Dataflow e mapeamento de tensores
+- **Aceleradores de Dominio Especifico**
+  - Processadores de sinais digitais (DSP)
+  - Aceleradores criptograficos
+  - Codecs de video/imagem em hardware
+  - Aceleradores de rede (SmartNIC, DPU)
+  - Aceleradores de banco de dados e analytics
+  - Arquiteturas de dominio especifico (DSA)
+- **Paradigmas Computacionais Emergentes**
+  - Computacao neuromorfica
+  - Processamento em memoria (in-memory computing, PIM)
+  - Computacao proxima a memoria (near-data computing)
+  - Computacao aproximada (approximate computing)
+  - Computacao estocastica
+  - Computacao quantica (fundamentos de hardware)
+  - Computacao fotonica
+
+### Projeto de Circuitos Integrados e VLSI
+- **Tecnologia de Fabricacao**
+  - Processo CMOS
+  - Escalonamento tecnologico e Lei de Moore
+  - Nos de processo (process nodes)
+  - Transistores FinFET e GAAFET
+  - Litografia e limites de fabricacao
+  - Rendimento (yield) e defeitos
+- **Fluxo de Projeto VLSI**
+  - Projeto full-custom versus semi-custom
+  - Bibliotecas de celulas-padrao
+  - Sintese logica e mapeamento tecnologico
+  - Floorplanning
+  - Posicionamento (placement)
+  - Roteamento
+  - Fechamento de temporizacao (timing closure)
+  - Verificacao fisica (DRC, LVS)
+  - Extracao de parasitas
+- **Analise de Circuitos e Temporizacao**
+  - Analise de temporizacao estatica (STA)
+  - Caminhos criticos e slack
+  - Atraso de propagacao e capacitancia de carga
+  - Modelos de atraso (Elmore, logical effort)
+  - Integridade de sinal e crosstalk
+  - Distribuicao de energia e IR drop
+- **Teste e Verificacao de Hardware**
+  - Modelos de falha (stuck-at, transicao)
+  - Geracao automatica de padroes de teste (ATPG)
+  - Design for testability (DFT)
+  - Scan chains
+  - Autoteste embutido (BIST)
+  - Boundary scan (JTAG)
+  - Cobertura de falhas
+  - Verificacao formal e model checking
+- **Integracao Avancada**
+  - Integracao 3D (empilhamento de dies)
+  - Vias de silicio (TSV)
+  - Interposers e integracao 2.5D
+  - Chiplets e padroes de interconexao (UCIe)
+  - System-in-Package (SiP)
+
+### Sistemas Embarcados e de Tempo Real
+- **Fundamentos de Sistemas Embarcados**
+  - Microcontroladores versus microprocessadores
+  - Arquiteturas de microcontroladores (AVR, PIC, ARM Cortex-M)
+  - System-on-Chip embarcado
+  - Restricoes de memoria e recursos
+  - Firmware e boot
+  - Toolchains e cross-compilation
+- **Interface com o Mundo Fisico**
+  - Conversores analogico-digital (ADC)
+  - Conversores digital-analogico (DAC)
+  - Modulacao por largura de pulso (PWM)
+  - Temporizadores e watchdog timers
+  - Interfaces de sensores e atuadores
+  - Barramentos embarcados (CAN, LIN, I2C, SPI)
+- **Sistemas de Tempo Real**
+  - Restricoes hard, firm e soft real-time
+  - Determinismo e previsibilidade
+  - Analise de pior tempo de execucao (WCET)
+  - Escalonamento de tempo real (RM, EDF)
+  - Latencia de interrupcao
+  - Sistemas operacionais de tempo real (RTOS)
+- **Projeto Conjunto Hardware-Software (Co-design)**
+  - Particionamento hardware/software
+  - Modelos de computacao
+  - Sintese em nivel de sistema
+  - Plataformas de prototipagem
+  - Processadores soft-core e ISAs customizaveis
+  - Sistemas ciberfisicos
+  - Internet das Coisas (IoT) e edge computing
+
+### Arquitetura de Baixa Potencia e Eficiencia Energetica
+- **Fontes de Consumo**
+  - Potencia dinamica (chaveamento)
+  - Potencia estatica (corrente de fuga/leakage)
+  - Potencia de curto-circuito
+  - Densidade de potencia e dark silicon
+  - Relacao potencia-desempenho (metricas EDP, ED2P)
+- **Tecnicas de Gerenciamento de Energia**
+  - Escalonamento dinamico de tensao e frequencia (DVFS)
+  - Clock gating
+  - Power gating
+  - Ilhas de tensao (voltage islands)
+  - Multiplos limiares de tensao (multi-Vt)
+  - Estados de energia (P-states, C-states)
+  - Race-to-idle
+- **Projeto de Baixa Potencia**
+  - Arquiteturas de baixa potencia (in-order, cores eficientes)
+  - Computacao heterogenea para eficiencia
+  - Gerenciamento termico e throttling
+  - Energy harvesting e computacao intermitente
+  - Computacao subthreshold e near-threshold
+  - Design consciente de energia (energy-aware)
+
+### Avaliacao de Desempenho e Metodologia
+- **Metricas de Desempenho**
+  - Tempo de execucao e throughput
+  - Ciclos por instrucao (CPI) e IPC
+  - MIPS, FLOPS e suas limitacoes
+  - Frequencia de clock e equacao de desempenho da CPU
+  - Media aritmetica, geometrica e harmonica
+  - Speedup e eficiencia
+- **Benchmarking**
+  - Benchmarks sinteticos e de kernel
+  - Suites de benchmark (SPEC, LINPACK, TPC)
+  - Benchmarks de aprendizado de maquina (MLPerf)
+  - Microbenchmarks
+  - Armadilhas de benchmarking
+- **Modelagem e Simulacao**
+  - Simuladores de conjunto de instrucoes
+  - Simuladores ciclo-a-ciclo (cycle-accurate)
+  - Simulacao dirigida por traces
+  - Emulacao em FPGA
+  - Modelo Roofline
+  - Analise de gargalos e profiling
+  - Contadores de desempenho de hardware
+
+### Confiabilidade, Seguranca de Hardware e Topicos Avancados
+- **Confiabilidade e Tolerancia a Falhas**
+  - Falhas transitorias (soft errors) e SEU
+  - Redundancia modular (TMR, DMR)
+  - Codigos detectores e corretores de erro
+  - Checkpointing e recuperacao
+  - Deteccao de falhas e degradacao graciosa
+  - Envelhecimento de circuitos (aging, NBTI)
+  - Metricas de confiabilidade (MTBF, FIT)
+- **Seguranca em Nivel de Arquitetura**
+  - Ataques de canal lateral (side-channel)
+  - Ataques de temporizacao e por cache
+  - Execucao especulativa insegura (Spectre, Meltdown)
+  - Ambientes de execucao confiavel (TEE, SGX, TrustZone)
+  - Raiz de confianca e boot seguro
+  - Modulos de plataforma confiavel (TPM)
+  - Aceleracao criptografica e RNG em hardware
+  - Cavalos de Troia de hardware (hardware trojans)
+  - Memoria criptografada e integridade de memoria
+  - Rowhammer e vulnerabilidades de DRAM
+- **Virtualizacao de Hardware**
+  - Suporte de hardware a virtualizacao (VT-x, AMD-V)
+  - Hypervisors e maquinas virtuais
+  - Virtualizacao de E/S (SR-IOV)
+  - Passthrough de dispositivos
+  - Aninhamento de virtualizacao
+- **Tendencias e Pesquisa**
+  - Fim do escalonamento de Dennard
+  - Arquiteturas pos-Moore
+  - Especializacao e aceleracao de dominio
+  - Desagregacao de recursos (disaggregation)
+  - Codesign de hardware para IA
+  - Arquiteturas open-source (RISC-V, OpenPOWER)
+  - Sustentabilidade e computacao verde
+
+## 7. Sistemas Operacionais e Fundamentos de Sistemas
+
+### Princípios e Fundamentos de Sistemas
+- **Papel e Funções do Sistema Operacional**
+  - Definição e objetivos do SO
+  - Gerenciador de recursos
+  - Máquina estendida e abstração de hardware
+  - SO como intermediário aplicação-hardware
+  - Multiprogramação
+  - Multitarefa (multitasking) preemptiva e cooperativa
+  - Time-sharing
+  - Processamento em lote (batch)
+  - Sistemas interativos
+- **Abstrações Fundamentais**
+  - Processo
+  - Thread
+  - Espaço de endereçamento
+  - Arquivo
+  - Descritor de arquivo (file descriptor)
+  - Socket
+  - Nomeação (naming) e espaços de nomes
+  - Recurso e handle
+  - Namespace
+- **Modo de Operação e Proteção**
+  - Modo usuário e modo kernel (dual-mode)
+  - Anéis de proteção (protection rings)
+  - Instruções privilegiadas
+  - Transição de modo (mode switch)
+  - Bit de modo
+  - Domínios de proteção
+- **Chamadas de Sistema (System Calls)**
+  - Interface de chamada de sistema
+  - Mecanismo trap/syscall
+  - Passagem de parâmetros para o kernel
+  - Categorias de chamadas de sistema
+  - POSIX
+  - API vs ABI
+  - Wrappers de biblioteca (libc)
+  - vDSO (virtual dynamic shared object)
+- **Interrupções e Exceções**
+  - Interrupções de hardware
+  - Interrupções de software (traps)
+  - Exceções e faults
+  - Vetor de interrupções (interrupt vector table)
+  - Tratador de interrupção (interrupt handler / ISR)
+  - Top-half e bottom-half
+  - Softirq, tasklet e workqueue
+  - Latência de interrupção
+  - Mascaramento de interrupções
+  - Interrupt coalescing
+- **Princípios de Projeto de Sistemas**
+  - Abstração
+  - Camadas (layering)
+  - Modularidade
+  - Separação de mecanismo e política
+  - Indireção e níveis de indireção
+  - Hierarquia de memória e localidade
+  - Princípio do menor privilégio
+  - Idempotência e recuperabilidade
+  - Trade-offs de desempenho, simplicidade e generalidade
+  - Fim-a-fim (end-to-end argument)
+- **Estrutura e Evolução Histórica**
+  - Gerações de sistemas operacionais
+  - UNIX e derivados
+  - Linux
+  - BSD
+  - Windows NT
+  - macOS / XNU
+  - Sistemas embarcados e móveis (Android, iOS)
+  - Padrões POSIX e Single UNIX Specification
+
+### Processos e Threads
+- **Conceito e Modelo de Processo**
+  - Programa vs processo
+  - Bloco de controle de processo (PCB)
+  - Contexto de processo
+  - Imagem de memória do processo (texto, dados, heap, pilha)
+  - Identificador de processo (PID)
+  - Espaço de usuário vs espaço de kernel do processo
+- **Estados e Ciclo de Vida do Processo**
+  - Estados (novo, pronto, executando, bloqueado, terminado)
+  - Diagrama de transição de estados
+  - Suspensão e swapping de processos
+  - Processo zumbi (zombie)
+  - Processo órfão (orphan)
+  - Reaping e wait
+- **Criação e Término de Processos**
+  - fork
+  - exec (família execve)
+  - copy-on-write no fork
+  - vfork e posix_spawn
+  - wait e waitpid
+  - exit e códigos de saída
+  - Árvore de processos e hierarquia pai-filho
+  - Processo init / systemd
+- **Troca de Contexto (Context Switch)**
+  - Salvamento e restauração de estado
+  - Custo da troca de contexto
+  - Troca de contexto de processo vs thread
+  - Impacto em cache e TLB
+  - Preempção
+- **Threads**
+  - Modelo de thread
+  - Threads de usuário (user-level threads)
+  - Threads de kernel (kernel-level threads)
+  - Modelos de mapeamento (1:1, N:1, M:N)
+  - Bloco de controle de thread (TCB)
+  - Thread-local storage (TLS)
+  - Pilhas por thread
+  - Green threads e fibers
+  - Corrotinas (coroutines)
+- **Bibliotecas e APIs de Threads**
+  - POSIX Threads (pthreads)
+  - Criação e junção (join) de threads
+  - Cancelamento de threads
+  - Atributos de threads
+  - Thread pools
+  - std::thread e modelos de linguagem
+- **Comunicação entre Processos (IPC)**
+  - Memória compartilhada (shared memory)
+  - Pipes anônimos e nomeados (FIFO)
+  - Filas de mensagens (message queues)
+  - Sinais (signals)
+  - Sockets de domínio UNIX
+  - Memory-mapped files (mmap)
+  - eventfd, signalfd e futex
+  - Passagem de mensagens vs memória compartilhada
+  - RPC local (D-Bus, Binder, Mach ports)
+- **Sinais e Tratamento Assíncrono**
+  - Modelo de sinais POSIX
+  - Sinais síncronos e assíncronos
+  - Manipuladores de sinais (signal handlers)
+  - Máscara de sinais e bloqueio
+  - Funções async-signal-safe
+  - Sinais em tempo real (realtime signals)
+
+### Escalonamento (Scheduling)
+- **Fundamentos de Escalonamento**
+  - Objetivos do escalonador
+  - Escalonamento preemptivo vs não preemptivo
+  - Escalonador de curto, médio e longo prazo
+  - Dispatcher e latência de despacho
+  - Rajadas de CPU e de E/S (CPU-bound vs I/O-bound)
+  - Quantum e time-slice
+- **Métricas e Critérios**
+  - Utilização de CPU
+  - Throughput (vazão)
+  - Tempo de retorno (turnaround)
+  - Tempo de espera
+  - Tempo de resposta
+  - Justiça (fairness)
+  - Starvation (inanição)
+  - Convoy effect
+- **Algoritmos Clássicos de Escalonamento**
+  - FCFS (First-Come First-Served)
+  - SJF (Shortest Job First)
+  - SRTF (Shortest Remaining Time First)
+  - Prioridades (estáticas e dinâmicas)
+  - Round-Robin
+  - Filas multinível (multilevel queue)
+  - Filas multinível com realimentação (multilevel feedback queue)
+  - Escalonamento por loteria (lottery scheduling)
+  - Escalonamento por participação justa (fair-share)
+  - Escalonamento garantido
+- **Escalonadores de Sistemas Reais**
+  - Completely Fair Scheduler (CFS) do Linux
+  - EEVDF (Earliest Eligible Virtual Deadline First)
+  - Classes de escalonamento do Linux (SCHED_NORMAL, SCHED_FIFO, SCHED_RR, SCHED_DEADLINE)
+  - Nice value e prioridades
+  - Escalonador do Windows
+  - cgroups e controle de recursos de CPU
+- **Escalonamento em Tempo Real**
+  - Rate Monotonic (RMS)
+  - Earliest Deadline First (EDF)
+  - Least Laxity First (LLF)
+  - Análise de escalonabilidade
+  - Inversão de prioridade
+  - Protocolo de herança de prioridade (priority inheritance)
+  - Priority ceiling protocol
+- **Escalonamento Multiprocessador**
+  - Escalonamento simétrico (SMP)
+  - Afinidade de CPU (CPU affinity)
+  - Balanceamento de carga (load balancing)
+  - Migração de processos
+  - Filas de execução por CPU (per-CPU run queues)
+  - Escalonamento consciente de NUMA
+  - Gang scheduling
+  - Work stealing
+- **Escalonamento de Energia e Heterogêneo**
+  - Escalonamento consciente de energia (energy-aware)
+  - Arquiteturas big.LITTLE / heterogêneas
+  - Energy Aware Scheduling (EAS)
+  - DVFS e governadores de frequência
+
+### Concorrência e Sincronização
+- **Fundamentos de Concorrência**
+  - Condição de corrida (race condition)
+  - Seção crítica (critical section)
+  - Exclusão mútua (mutual exclusion)
+  - Progresso e espera limitada
+  - Atomicidade
+  - Intercalação (interleaving) de execuções
+  - Determinismo e não-determinismo
+- **Soluções de Software Clássicas**
+  - Algoritmo de Peterson
+  - Algoritmo de Dekker
+  - Algoritmo da padaria (Lamport bakery)
+  - Alternância estrita
+  - Espera ocupada (busy waiting)
+- **Primitivas de Hardware para Sincronização**
+  - Test-and-set (TAS)
+  - Compare-and-swap (CAS)
+  - Fetch-and-add
+  - Load-linked/store-conditional (LL/SC)
+  - Barreiras de memória (memory barriers/fences)
+  - Instruções atômicas
+- **Mecanismos de Sincronização (Locks)**
+  - Mutex (mutual exclusion lock)
+  - Spinlock
+  - Ticket lock
+  - MCS lock
+  - Read-Write lock (rwlock)
+  - Seqlock
+  - RCU (Read-Copy-Update)
+  - Adaptive mutex
+  - Recursive lock
+  - Futex (fast userspace mutex)
+- **Semáforos**
+  - Semáforo binário e contador
+  - Operações wait/signal (P/V)
+  - Semáforos POSIX
+  - Semáforos System V
+  - Implementação de semáforos
+  - Uso de semáforos para exclusão mútua e sincronização
+- **Monitores e Variáveis de Condição**
+  - Monitores
+  - Variáveis de condição (condition variables)
+  - Semântica de sinalização (Hoare vs Mesa)
+  - wait, signal e broadcast
+  - Spurious wakeups
+  - Blocos synchronized e monitores em linguagens
+- **Problemas Clássicos de Sincronização**
+  - Produtor-consumidor (buffer limitado)
+  - Leitores-escritores (readers-writers)
+  - Jantar dos filósofos (dining philosophers)
+  - Barbeiro dorminhoco (sleeping barber)
+  - Barreiras (barriers)
+  - Rendezvous
+- **Deadlock**
+  - Condições de Coffman (exclusão mútua, posse e espera, não-preempção, espera circular)
+  - Grafo de alocação de recursos
+  - Prevenção de deadlock
+  - Evitação de deadlock (algoritmo do banqueiro)
+  - Detecção e recuperação de deadlock
+  - Ignorar deadlock (algoritmo do avestruz)
+  - Livelock
+  - Starvation vs deadlock
+- **Modelos de Memória e Ordenação**
+  - Consistência sequencial
+  - Modelos de memória relaxados
+  - Reordenação de instruções
+  - Coerência de cache (MESI, MOESI)
+  - Falso compartilhamento (false sharing)
+  - Modelo de memória C/C++ e Java
+  - Acquire-release semantics
+- **Concorrência Sem Bloqueio**
+  - Estruturas lock-free e wait-free
+  - Problema ABA
+  - Hazard pointers
+  - Memória transacional (STM e HTM)
+  - Filas e pilhas concorrentes
+  - Reclamação de memória concorrente
+- **Modelos de Programação Concorrente**
+  - Modelo de atores (actor model)
+  - Comunicação por passagem de mensagens (CSP)
+  - Programação assíncrona e event loop
+  - Paralelismo de dados vs de tarefas
+  - Futuros e promessas (futures/promises)
+  - Async/await
+
+### Gerenciamento de Memória
+- **Fundamentos de Memória**
+  - Hierarquia de memória
+  - Endereços lógicos vs físicos
+  - Vinculação de endereços (address binding)
+  - Realocação (estática e dinâmica)
+  - Unidade de gerenciamento de memória (MMU)
+  - Registrador base e limite
+  - Proteção de memória
+- **Alocação Contígua**
+  - Partições fixas
+  - Partições variáveis
+  - Estratégias de alocação (first-fit, best-fit, worst-fit, next-fit)
+  - Fragmentação interna
+  - Fragmentação externa
+  - Compactação de memória
+- **Paginação**
+  - Frames e páginas
+  - Tabela de páginas (page table)
+  - Tradução de endereços na paginação
+  - Tabela de páginas multinível
+  - Tabela de páginas invertida
+  - Tabela de páginas hash
+  - Translation Lookaside Buffer (TLB)
+  - TLB miss e walk de tabela de páginas
+  - Páginas grandes (huge pages / superpages)
+  - Bits de controle (present, dirty, accessed, protection)
+- **Segmentação**
+  - Segmentos e tabela de segmentos
+  - Endereçamento segmentado
+  - Segmentação com paginação
+  - Proteção e compartilhamento por segmento
+  - Modelo de segmentação x86
+- **Memória Virtual**
+  - Conceito de memória virtual
+  - Paginação por demanda (demand paging)
+  - Page fault e tratamento
+  - Copy-on-write
+  - Overcommit de memória
+  - Backing store e área de swap
+  - Localidade de referência e working set
+  - Thrashing
+  - Prefetching e prepaging
+- **Algoritmos de Substituição de Páginas**
+  - FIFO
+  - Ótimo (OPT / Belady)
+  - LRU (Least Recently Used)
+  - Aproximações de LRU (clock / second chance)
+  - NRU (Not Recently Used)
+  - LFU e MFU
+  - Working set model
+  - WSClock
+  - Anomalia de Belady
+  - Alocação de frames (local vs global)
+- **Alocação de Memória do Kernel**
+  - Buddy system
+  - Slab allocator
+  - SLUB e SLOB
+  - Alocadores de laje (slab caches)
+  - Zonas de memória
+  - Gerenciamento de páginas físicas
+- **Alocação Dinâmica em Espaço de Usuário**
+  - malloc / free
+  - brk e sbrk
+  - mmap para alocação
+  - Fragmentação de heap
+  - Alocadores modernos (ptmalloc, jemalloc, tcmalloc, mimalloc)
+  - Arenas e pools de memória
+- **Gerência Automática de Memória**
+  - Garbage collection
+  - Contagem de referências (reference counting)
+  - Mark-and-sweep
+  - Coletores por cópia (copying)
+  - Coleta geracional (generational GC)
+  - Coletores incrementais e concorrentes
+  - Vazamento de memória (memory leak)
+  - Dangling pointers e use-after-free
+- **Tópicos Avançados de Memória**
+  - Arquiteturas NUMA e políticas de alocação
+  - Compactação e deduplicação (KSM)
+  - Memória persistente (persistent memory / NVDIMM)
+  - Compressão de memória (zswap, zram)
+  - Memory ballooning em virtualização
+  - Memory tiering
+  - Kernel same-page merging
+
+### Sistemas de Arquivos
+- **Conceitos de Arquivo**
+  - Arquivo e atributos
+  - Tipos de arquivo
+  - Operações sobre arquivos
+  - Métodos de acesso (sequencial, direto, indexado)
+  - Descritores de arquivo e tabela de arquivos abertos
+  - Ponteiro de posição (offset)
+  - Mapeamento de arquivos em memória
+- **Diretórios e Nomeação**
+  - Estrutura de diretório
+  - Diretório de nível único, dois níveis e em árvore
+  - Grafo acíclico e caminhos
+  - Caminho absoluto e relativo
+  - Hard links e symbolic links
+  - Montagem (mounting) de sistemas de arquivos
+  - Namespaces de montagem
+- **Implementação e Alocação**
+  - Alocação contígua
+  - Alocação encadeada
+  - Alocação indexada
+  - FAT (File Allocation Table)
+  - Inodes e blocos indiretos
+  - Extents
+  - Gerência de espaço livre (bitmap, listas encadeadas)
+  - Tamanho de bloco e clusters
+- **Sistemas de Arquivos Reais**
+  - ext2/ext3/ext4
+  - XFS
+  - Btrfs
+  - ZFS
+  - NTFS
+  - FAT32 / exFAT
+  - APFS / HFS+
+  - F2FS (flash-friendly)
+  - tmpfs e sistemas de arquivos em memória
+  - procfs e sysfs
+- **Journaling e Consistência**
+  - Sistemas de arquivos com journaling
+  - Write-ahead logging
+  - Modos de journaling (writeback, ordered, data)
+  - fsck e verificação de consistência
+  - Semântica de crash consistency
+  - Barreiras de escrita e fsync
+- **Técnicas Avançadas**
+  - Copy-on-write filesystems
+  - Log-structured file systems
+  - Snapshots e clones
+  - Deduplicação e compressão
+  - Checksums e integridade de dados
+  - Sistemas de arquivos B-tree
+  - Alocação atrasada (delayed allocation)
+- **Cache e Desempenho de E/S de Arquivos**
+  - Buffer cache e page cache
+  - Read-ahead
+  - Write-back e write-through
+  - Dirty page flushing
+  - Direct I/O
+  - Unified buffer cache
+- **Camadas de Abstração**
+  - Virtual File System (VFS)
+  - Interface de sistemas de arquivos plugável
+  - FUSE (filesystem in userspace)
+  - Sistemas de arquivos de rede (NFS, SMB/CIFS)
+  - Sistemas de arquivos distribuídos (GFS, HDFS, Ceph, Lustre)
+  - Sistemas de arquivos de objetos
+- **Controle de Acesso a Arquivos**
+  - Permissões UNIX (rwx, owner/group/other)
+  - Bits setuid, setgid e sticky
+  - Access Control Lists (ACLs)
+  - Quotas de disco
+  - Extended attributes
+
+### Entrada/Saída e Dispositivos
+- **Fundamentos de E/S**
+  - Dispositivos de bloco vs de caractere
+  - Controladores de dispositivos
+  - Registradores de dispositivo
+  - Port-mapped I/O vs memory-mapped I/O
+  - Barramentos (PCI, PCIe, USB)
+  - Camadas do subsistema de E/S
+- **Técnicas de Transferência de E/S**
+  - E/S programada (polling)
+  - E/S dirigida por interrupção
+  - Acesso direto à memória (DMA)
+  - Scatter-gather DMA
+  - IOMMU e proteção de DMA
+  - Bounce buffers
+- **Drivers de Dispositivos**
+  - Modelo de driver de dispositivo
+  - Interface uniforme de dispositivos
+  - Módulos de kernel carregáveis
+  - Registro e enumeração de dispositivos
+  - Device tree e ACPI
+  - Hot-plug e gerenciamento dinâmico de dispositivos
+  - Drivers em espaço de usuário
+- **Modelos de E/S de Software**
+  - E/S bloqueante vs não-bloqueante
+  - E/S síncrona vs assíncrona
+  - Multiplexação de E/S (select, poll, epoll, kqueue)
+  - io_uring
+  - AIO (asynchronous I/O)
+  - Buffering (single, double, circular)
+  - Spooling
+- **Armazenamento e Discos**
+  - Geometria de discos (cilindro, trilha, setor)
+  - Algoritmos de escalonamento de disco (FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK)
+  - SSDs e memória flash
+  - Wear leveling e FTL (Flash Translation Layer)
+  - TRIM/discard
+  - NVMe
+  - RAID (níveis 0-6, 10)
+  - Formatação e particionamento (MBR, GPT)
+  - Camada de mapeamento de dispositivos (LVM, device-mapper)
+- **Confiabilidade de E/S e Armazenamento**
+  - Detecção e correção de erros
+  - Recuperação de setores defeituosos
+  - Redundância e tolerância a falhas de disco
+  - Escritas atômicas e ordenação
+  - Timeouts e retry de E/S
+
+### Arquitetura de Kernel e Estruturas de SO
+- **Estruturas de Kernel**
+  - Kernel monolítico
+  - Microkernel
+  - Kernel híbrido
+  - Exokernel
+  - Unikernel
+  - Sistemas em camadas
+  - Máquinas virtuais como estrutura de SO
+  - Modelo cliente-servidor de SO
+- **Componentes do Kernel**
+  - Subsistema de processos e escalonamento
+  - Subsistema de gerência de memória
+  - Subsistema de arquivos (VFS)
+  - Pilha de rede
+  - Camada de dispositivos
+  - Interface de chamadas de sistema
+- **Microkernels e IPC de Kernel**
+  - Mach
+  - L4 e família
+  - seL4 e kernel verificado formalmente
+  - MINIX 3
+  - QNX
+  - Mensagens entre servidores
+  - Custo de IPC em microkernels
+- **Extensibilidade e Modularidade**
+  - Módulos de kernel carregáveis (LKM)
+  - eBPF e programas de kernel seguros
+  - Ganchos (hooks) do kernel
+  - Drivers de terceiros
+  - Isolamento de extensões
+  - Interface binária estável de kernel
+- **Sincronização Interna do Kernel**
+  - Contextos de execução (processo, interrupção, softirq)
+  - Preempção de kernel
+  - Big kernel lock (histórico)
+  - Locks de granularidade fina
+  - Per-CPU data
+  - RCU no kernel
+  - Desabilitação de interrupções e preempção
+- **Depuração e Observabilidade de Kernel**
+  - Kernel panic e oops
+  - Rastreamento (ftrace, tracepoints)
+  - kprobes e uprobes
+  - eBPF para observabilidade
+  - Crash dumps (kdump)
+  - Depuradores de kernel (kgdb)
+  - Logging do kernel (dmesg / printk)
+
+### Virtualização e Containers
+- **Fundamentos de Virtualização**
+  - Máquina virtual (VM)
+  - Hypervisor tipo 1 (bare-metal)
+  - Hypervisor tipo 2 (hosted)
+  - Monitor de máquina virtual (VMM)
+  - Critérios de Popek e Goldberg
+  - Virtualização total (full virtualization)
+  - Paravirtualização
+  - Emulação
+- **Virtualização de CPU**
+  - Trap-and-emulate
+  - Tradução binária (binary translation)
+  - Extensões de virtualização de hardware (Intel VT-x, AMD-V)
+  - Instruções sensíveis e privilegiadas
+  - Ring compression / deprivileging
+  - VMCS e VM exits
+- **Virtualização de Memória**
+  - Shadow page tables
+  - Paginação aninhada (EPT / NPT)
+  - Endereços de máquina, físicos de convidado e virtuais
+  - Memory ballooning
+  - Page sharing entre VMs
+  - Sobrealocação de memória
+- **Virtualização de E/S**
+  - Dispositivos emulados
+  - Drivers paravirtualizados (virtio)
+  - Device passthrough (PCI passthrough)
+  - SR-IOV
+  - IOMMU na virtualização
+  - Virtualização de rede (bridges, TAP, overlay)
+- **Plataformas de Virtualização**
+  - KVM
+  - QEMU
+  - Xen
+  - VMware ESXi
+  - Microsoft Hyper-V
+  - VirtualBox
+  - Firecracker e microVMs
+- **Containers**
+  - Isolamento em nível de SO (OS-level virtualization)
+  - Namespaces do Linux (PID, network, mount, UTS, IPC, user, cgroup)
+  - cgroups (control groups)
+  - capabilities do Linux
+  - seccomp e filtragem de syscalls
+  - OverlayFS e camadas de imagem
+  - Container vs VM (trade-offs)
+  - chroot e jails (FreeBSD jails, Solaris zones)
+- **Runtimes e Orquestração de Containers**
+  - Docker
+  - containerd
+  - runc e OCI runtime spec
+  - CRI-O
+  - Podman
+  - Kubernetes (fundamentos de SO)
+  - Sandboxed runtimes (gVisor, Kata Containers)
+
+### Segurança de Sistemas Operacionais
+- **Fundamentos de Segurança de SO**
+  - Confidencialidade, integridade e disponibilidade (CIA)
+  - Base de computação confiável (TCB)
+  - Superfície de ataque
+  - Modelo de ameaças
+  - Princípio do menor privilégio
+  - Separação de privilégios
+  - Defesa em profundidade
+- **Autenticação e Identidade**
+  - Autenticação de usuários
+  - Senhas e armazenamento (hashing, salting)
+  - PAM (Pluggable Authentication Modules)
+  - Autenticação multifator
+  - Tokens e credenciais
+  - UID, GID e identidade de processo
+- **Controle de Acesso**
+  - Controle de acesso discricionário (DAC)
+  - Controle de acesso obrigatório (MAC)
+  - Controle de acesso baseado em papéis (RBAC)
+  - Matriz de acesso
+  - Listas de controle de acesso (ACLs)
+  - Capabilities
+  - SELinux
+  - AppArmor
+  - Modelos Bell-LaPadula e Biba
+- **Isolamento e Sandboxing**
+  - Sandboxing de processos
+  - seccomp-bpf
+  - Namespaces e cgroups para isolamento
+  - Compartimentalização
+  - Confinamento de aplicações
+  - Isolamento por hardware (SGX, TrustZone, enclaves)
+- **Vulnerabilidades e Exploração**
+  - Buffer overflow (stack e heap)
+  - Estouro de pilha e sobrescrita de retorno
+  - Use-after-free
+  - Escalada de privilégios
+  - Race conditions de segurança (TOCTOU)
+  - Return-oriented programming (ROP)
+  - Rootkits
+  - Ataques de canal lateral (side-channel)
+  - Spectre e Meltdown
+- **Mitigações e Defesas**
+  - ASLR (Address Space Layout Randomization)
+  - Bit NX / DEP (no-execute)
+  - Stack canaries
+  - Control-Flow Integrity (CFI)
+  - W^X (write xor execute)
+  - Kernel page-table isolation (KPTI)
+  - Stack e pointer authentication
+  - Hardening de kernel
+- **Boot Seguro e Confiança**
+  - Secure Boot
+  - Trusted boot e measured boot
+  - TPM (Trusted Platform Module)
+  - Cadeia de confiança (chain of trust)
+  - Atestação remota
+  - Módulos criptográficos
+- **Criptografia em SO**
+  - Criptografia de disco (LUKS, BitLocker, FileVault)
+  - Criptografia de sistema de arquivos
+  - Geração de números aleatórios (/dev/random, /dev/urandom)
+  - Keyrings e gerenciamento de chaves do kernel
+  - Subsistema criptográfico do kernel
+- **Auditoria e Monitoramento**
+  - Logs de auditoria
+  - auditd e frameworks de auditoria
+  - Detecção de intrusão baseada em host (HIDS)
+  - Integridade de arquivos
+  - Forense de sistema
+
+### Sistemas em Tempo Real e Embarcados
+- **Fundamentos de Tempo Real**
+  - Sistemas hard real-time
+  - Sistemas soft real-time
+  - Firm real-time
+  - Restrições temporais e prazos (deadlines)
+  - Determinismo temporal
+  - Jitter e latência
+  - Previsibilidade vs desempenho médio
+- **Escalonamento em Tempo Real**
+  - Modelo de tarefas periódicas, aperiódicas e esporádicas
+  - Rate Monotonic Scheduling
+  - Earliest Deadline First
+  - Análise de utilização e teste de escalonabilidade
+  - Servidores aperiódicos
+  - Reserva de recursos
+  - Análise de tempo de resposta
+- **Sincronização em Tempo Real**
+  - Inversão de prioridade
+  - Herança de prioridade
+  - Priority ceiling protocol
+  - Stack resource policy
+  - Bloqueio limitado
+- **RTOS e Plataformas**
+  - FreeRTOS
+  - VxWorks
+  - RTLinux / Xenomai
+  - PREEMPT_RT no Linux
+  - Zephyr
+  - QNX Neutrino
+  - Micro-controladores e bare-metal
+- **Sistemas Embarcados**
+  - Restrições de recursos (memória, energia, CPU)
+  - Firmware
+  - Sistemas sem MMU
+  - Bootloaders embarcados (U-Boot)
+  - Watchdog timers
+  - Interrupt-driven design
+  - Sistemas de arquivos para flash embarcado
+
+### Fundamentos de Sistemas Operacionais Distribuídos
+- **Conceitos de Sistemas Distribuídos**
+  - Transparência (acesso, localização, migração, replicação, falhas)
+  - Modelos de sistema distribuído
+  - Acoplamento fraco e forte
+  - Escalabilidade
+  - Sistemas de middleware
+  - Falácias da computação distribuída
+- **Comunicação Distribuída**
+  - Chamada de procedimento remoto (RPC)
+  - Invocação de método remoto (RMI)
+  - Marshalling e serialização
+  - Comunicação por passagem de mensagens
+  - Publish-subscribe
+  - gRPC e frameworks de RPC
+- **Tempo e Ordenação**
+  - Relógios físicos e sincronização (NTP, PTP)
+  - Relógios lógicos de Lamport
+  - Relógios vetoriais
+  - Ordenação de eventos (happened-before)
+  - Ordem causal, total e FIFO
+- **Coordenação e Consenso**
+  - Exclusão mútua distribuída
+  - Algoritmos de eleição de líder (bully, ring)
+  - Consenso distribuído
+  - Paxos
+  - Raft
+  - Commit atômico (two-phase commit, three-phase commit)
+  - Detecção de falhas
+  - Problema dos generais bizantinos (BFT)
+- **Consistência e Replicação**
+  - Modelos de consistência (forte, sequencial, causal, eventual)
+  - Teorema CAP
+  - Replicação de máquina de estados
+  - Quóruns
+  - Replicação primária-backup
+  - Consistência PRAM e read-your-writes
+- **Memória e Armazenamento Distribuídos**
+  - Memória compartilhada distribuída (DSM)
+  - Sistemas de arquivos distribuídos
+  - Caching distribuído e coerência
+  - Tabelas hash distribuídas (DHT)
+  - Armazenamento chave-valor distribuído
+- **Tolerância a Falhas Distribuída**
+  - Modelos de falha (crash, omissão, bizantina)
+  - Checkpointing e recuperação
+  - Log-based recovery
+  - Replicação para disponibilidade
+  - Resultado de impossibilidade FLP
+
+### Boot, Inicialização e Gerência de Energia
+- **Processo de Boot**
+  - Firmware BIOS e UEFI
+  - POST (Power-On Self-Test)
+  - Bootloader (GRUB, systemd-boot, U-Boot)
+  - Estágios de boot (primário e secundário)
+  - Carregamento e descompactação do kernel
+  - initrd / initramfs
+  - Montagem do sistema de arquivos raiz
+  - Handoff do bootloader para o kernel
+- **Inicialização do Sistema**
+  - Processo init / PID 1
+  - systemd
+  - SysV init e runlevels
+  - Targets e units
+  - Ordem e dependências de serviços
+  - Gerenciamento de serviços (daemons)
+  - Shutdown e reboot
+- **Gerência de Energia**
+  - ACPI (Advanced Configuration and Power Interface)
+  - Estados de energia do sistema (S-states: S0-S5)
+  - Estados de energia da CPU (C-states)
+  - Estados de desempenho (P-states)
+  - DVFS (Dynamic Voltage and Frequency Scaling)
+  - Governadores de frequência (ondemand, performance, powersave, schedutil)
+  - Suspend-to-RAM e suspend-to-disk (hibernação)
+  - Gerenciamento de energia de dispositivos (runtime PM)
+  - Tickless kernel (dynticks)
+- **Energia em Dispositivos Móveis e Embarcados**
+  - Wakelocks
+  - Modos de baixo consumo (sleep, deep sleep)
+  - Energy-aware scheduling
+  - Gestão térmica (thermal throttling)
+  - Perfis de energia
+  - Otimização de bateria
+
+### Desempenho, Confiabilidade e Programação de Sistemas
+- **Avaliação de Desempenho**
+  - Métricas de desempenho (latência, throughput, utilização)
+  - Lei de Amdahl
+  - Lei de Little
+  - Lei de Gustafson
+  - Gargalos (bottlenecks)
+  - Modelos de fila (queueing theory)
+  - Escalabilidade e USL (Universal Scalability Law)
+- **Medição, Profiling e Tracing**
+  - Benchmarks e microbenchmarks
+  - Profiling (perf, gprof)
+  - Tracing dinâmico (DTrace, eBPF, ftrace)
+  - Contadores de desempenho de hardware (PMU)
+  - Flame graphs
+  - Análise USE (utilization, saturation, errors)
+  - Observabilidade de sistemas
+- **Cache e Localidade**
+  - Localidade temporal e espacial
+  - Hierarquia de caches (L1/L2/L3)
+  - Cache miss (compulsório, capacidade, conflito)
+  - Coerência e consistência de cache
+  - Cache-conscious programming
+  - Prefetching
+  - TLB e desempenho de paginação
+- **Confiabilidade e Tolerância a Falhas**
+  - Modelos de falha (fault, error, failure)
+  - Detecção e recuperação de falhas
+  - Checkpointing e rollback
+  - Redundância
+  - Degradação graciosa
+  - Alta disponibilidade
+  - MTBF e MTTR
+  - Confiabilidade vs disponibilidade
+- **Programação de Sistemas**
+  - Interface de programação POSIX
+  - Programação com chamadas de sistema
+  - Programação de rede (sockets)
+  - Programação concorrente e multithread
+  - Programação de baixo nível e gerência manual de memória
+  - Linguagens de sistemas (C, C++, Rust)
+  - Ligação (linking) estática e dinâmica
+  - Bibliotecas compartilhadas e loaders
+  - Ferramentas de build e toolchain (compilador, assembler, linker)
+- **Contabilidade e Gestão de Recursos**
+  - Limites de recursos (rlimits)
+  - Quotas e contabilização (accounting)
+  - cgroups e controle de recursos
+  - Isolamento de desempenho (QoS)
+  - Controle de admissão
+  - Pressão de memória e OOM killer
+
+## 8. Redes de Computadores e Comunicação
+
+### Fundamentos e Modelos de Referência
+- **Conceitos fundamentais de redes**
+  - Comutação de circuitos
+  - Comutação de pacotes
+  - Comutação de mensagens
+  - Multiplexação (FDM, TDM, WDM, CDM)
+  - Topologias de rede
+  - Largura de banda e throughput
+  - Latência e componentes de atraso (propagação, transmissão, processamento, enfileiramento)
+  - Jitter
+  - Taxa de erro de bit (BER)
+  - Comunicação ponta a ponta vs salto a salto
+  - Simplex, half-duplex e full-duplex
+  - Redes de acesso, núcleo e borda
+- **Modelo de referência OSI**
+  - Camada física
+  - Camada de enlace de dados
+  - Camada de rede
+  - Camada de transporte
+  - Camada de sessão
+  - Camada de apresentação
+  - Camada de aplicação
+  - Encapsulamento e desencapsulamento
+  - PDU e SDU
+  - Serviços e interfaces entre camadas
+- **Modelo TCP/IP**
+  - Camada de acesso à rede
+  - Camada de internet
+  - Camada de transporte
+  - Camada de aplicação
+  - Comparação OSI vs TCP/IP
+  - Pilha de protocolos
+- **Princípios de arquitetura de redes**
+  - Princípio fim-a-fim (end-to-end)
+  - Modelo de ampulheta (hourglass)
+  - Separação em camadas
+  - Protocolos, serviços e primitivas
+  - Padronização (IETF, IEEE, ITU-T, ISO, W3C)
+  - Processo de RFC
+  - Modelos de serviço orientado e não orientado à conexão
+
+### Camada Física
+- **Meios de transmissão**
+  - Par trançado (UTP, STP)
+  - Cabo coaxial
+  - Fibra óptica monomodo
+  - Fibra óptica multimodo
+  - Meios sem fio
+  - Espectro eletromagnético
+  - Comunicação por linha de energia (PLC)
+- **Teoria da transmissão de dados**
+  - Sinais analógicos e digitais
+  - Análise de Fourier
+  - Teorema de Nyquist
+  - Teorema de Shannon-Hartley
+  - Capacidade de canal
+  - Relação sinal-ruído (SNR)
+  - Atenuação, ruído e distorção
+- **Codificação de linha**
+  - NRZ e NRZI
+  - Manchester e Manchester diferencial
+  - Codificação 4B/5B e 8B/10B
+  - Codificação bipolar (AMI)
+  - Scrambling
+- **Modulação digital**
+  - ASK (Amplitude Shift Keying)
+  - FSK (Frequency Shift Keying)
+  - PSK e QPSK
+  - QAM (Quadrature Amplitude Modulation)
+  - OFDM
+  - Modulação por código de pulso (PCM)
+  - Constelações de sinais
+- **Espalhamento espectral**
+  - FHSS (Frequency Hopping)
+  - DSSS (Direct Sequence)
+  - CDMA
+  - Códigos de espalhamento
+
+### Camada de Enlace de Dados
+- **Enquadramento (framing)**
+  - Contagem de bytes
+  - Byte stuffing
+  - Bit stuffing
+  - Delimitadores e violação de codificação
+- **Detecção e correção de erros**
+  - Bit de paridade
+  - Checksum
+  - CRC (Cyclic Redundancy Check)
+  - Código de Hamming
+  - FEC (Forward Error Correction)
+  - Códigos de bloco e convolucionais
+  - Distância de Hamming
+- **Controle de fluxo e de erros**
+  - Stop-and-wait
+  - Janela deslizante (sliding window)
+  - Go-Back-N
+  - Repetição seletiva (selective repeat)
+  - ARQ (Automatic Repeat reQuest)
+  - Piggybacking
+- **Controle de acesso ao meio (MAC)**
+  - ALOHA puro
+  - ALOHA slotted
+  - CSMA (1-persistente, não persistente, p-persistente)
+  - CSMA/CD
+  - CSMA/CA
+  - Passagem de ficha (token passing)
+  - Protocolos livres de colisão
+  - Reserva, polling e bitmap
+  - Backoff exponencial binário
+- **Ethernet**
+  - IEEE 802.3
+  - Endereçamento MAC
+  - Formato do quadro Ethernet
+  - Fast Ethernet
+  - Gigabit Ethernet
+  - 10/40/100/400 Gigabit Ethernet
+  - Domínios de colisão e broadcast
+  - Ethernet comutada full-duplex
+- **Comutação de camada 2**
+  - Switches e bridges
+  - Tabela de encaminhamento MAC
+  - Aprendizado de endereços
+  - VLANs (IEEE 802.1Q)
+  - Spanning Tree Protocol (STP, RSTP, MSTP)
+  - Link aggregation (IEEE 802.3ad / LACP)
+  - Trunking
+  - Controle de fluxo (802.3x PAUSE)
+- **Protocolos de enlace ponto a ponto**
+  - PPP
+  - HDLC
+  - PPPoE
+  - Frame Relay
+  - ATM
+
+### Camada de Rede — Endereçamento
+- **Protocolo IP**
+  - IPv4
+  - Formato do datagrama IPv4
+  - Fragmentação e remontagem
+  - Campo TTL
+  - IPv6
+  - Formato do datagrama IPv6
+  - Cabeçalhos de extensão IPv6
+  - Transição IPv4-IPv6 (dual stack, tunneling, NAT64/DNS64)
+- **Endereçamento IP**
+  - Endereçamento com classes (classful)
+  - CIDR
+  - Máscaras de sub-rede
+  - Sub-redes (subnetting)
+  - Super-redes (supernetting)
+  - VLSM
+  - Endereços privados e públicos
+  - Endereços especiais e reservados
+  - Autoconfiguração SLAAC
+  - Endereços link-local
+- **Protocolos auxiliares de rede**
+  - ARP
+  - RARP
+  - ICMP
+  - ICMPv6
+  - NDP (Neighbor Discovery Protocol)
+  - DHCP
+  - DHCPv6
+  - IGMP
+  - MLD
+- **Tradução de endereços**
+  - NAT
+  - PAT (NAT overload)
+  - NAT traversal
+  - STUN
+  - TURN
+  - ICE
+  - Carrier-grade NAT (CGN)
+
+### Camada de Rede — Comutação e Roteamento
+- **Encaminhamento e roteamento**
+  - Encaminhamento (forwarding) vs roteamento
+  - Tabelas de roteamento e FIB
+  - Roteamento estático
+  - Roteamento dinâmico
+  - Longest prefix match
+  - Rota padrão
+- **Algoritmos de roteamento**
+  - Vetor de distância (Bellman-Ford)
+  - Estado de enlace (Dijkstra)
+  - Contagem ao infinito e split horizon
+  - Roteamento hierárquico
+  - Roteamento por difusão (broadcast)
+  - Roteamento por multidifusão (multicast)
+  - Roteamento anycast
+  - Árvores de espalhamento e RPF
+- **Protocolos de roteamento interno (IGP)**
+  - RIP (v1/v2/RIPng)
+  - OSPF
+  - IS-IS
+  - EIGRP
+  - Sistemas autônomos
+  - Áreas OSPF
+- **Protocolos de roteamento externo (EGP)**
+  - BGP
+  - Roteamento inter-domínio
+  - Atributos de caminho BGP
+  - Políticas de roteamento
+  - Peering e trânsito
+  - Seleção de melhor rota BGP
+- **Comutação por rótulos**
+  - MPLS
+  - Rótulos e LSP
+  - LDP e RSVP-TE
+  - MPLS VPN (L2VPN, L3VPN)
+  - Segment Routing (SR-MPLS, SRv6)
+- **Roteamento multicast**
+  - Grupos multicast
+  - PIM (dense e sparse mode)
+  - DVMRP
+  - MOSPF
+  - Árvores compartilhadas e por fonte
+
+### Camada de Transporte
+- **Serviços de transporte**
+  - Multiplexação e demultiplexação
+  - Portas e sockets
+  - Serviço orientado à conexão
+  - Serviço não orientado à conexão
+  - Confiabilidade fim-a-fim
+- **UDP**
+  - Formato do segmento UDP
+  - Checksum UDP
+  - Aplicações do UDP
+  - UDP-Lite
+- **TCP**
+  - Formato do segmento TCP
+  - Estabelecimento de conexão (three-way handshake)
+  - Encerramento de conexão
+  - Números de sequência e confirmação
+  - Máquina de estados TCP
+  - Timers e retransmissão
+  - Estimativa de RTT e RTO (Karn, Jacobson)
+  - Half-open e TIME_WAIT
+- **Controle de fluxo TCP**
+  - Janela de recepção
+  - Controle de fluxo por janela deslizante
+  - Síndrome da janela boba (Nagle, Clark)
+  - Window scaling
+- **Controle de congestionamento TCP**
+  - Slow start
+  - Congestion avoidance
+  - Fast retransmit
+  - Fast recovery
+  - AIMD
+  - TCP Tahoe / Reno / NewReno
+  - TCP CUBIC
+  - TCP BBR
+  - SACK
+  - ECN
+  - Bufferbloat
+- **Protocolos de transporte modernos**
+  - QUIC
+  - SCTP
+  - DCCP
+  - MPTCP (Multipath TCP)
+  - TLS sobre transporte
+  - 0-RTT e migração de conexão
+
+### Camada de Aplicação
+- **Paradigmas de aplicação em rede**
+  - Cliente-servidor
+  - Peer-to-peer (P2P)
+  - API de sockets
+  - RPC
+  - Arquitetura REST
+  - Middleware de mensageria
+  - Modelo publish-subscribe
+- **Sistema de nomes de domínio (DNS)**
+  - Espaço de nomes hierárquico
+  - Servidores raiz
+  - TLDs e domínios de segundo nível
+  - Servidores autoritativos
+  - Resolvedores recursivos
+  - Registros de recursos (A, AAAA, MX, CNAME, NS, TXT, SOA, PTR, SRV)
+  - Resolução iterativa e recursiva
+  - Cache e TTL de DNS
+  - DNSSEC
+  - DNS over HTTPS (DoH)
+  - DNS over TLS (DoT)
+- **Web e HTTP**
+  - HTTP/1.0 e HTTP/1.1
+  - HTTP/2
+  - HTTP/3
+  - Métodos HTTP
+  - Códigos de status
+  - Cabeçalhos HTTP
+  - Cookies e sessões
+  - Conexões persistentes e pipelining
+  - URI, URL e URN
+  - HTTPS
+  - Cache web e proxies
+  - Content negotiation
+- **Correio eletrônico**
+  - SMTP
+  - POP3
+  - IMAP
+  - MIME
+  - Formato de mensagens de e-mail
+  - Webmail
+  - Autenticação de e-mail (SPF, DKIM, DMARC)
+  - Filtragem de spam
+- **Transferência de arquivos e acesso remoto**
+  - FTP e FTPS
+  - SFTP
+  - TFTP
+  - SSH
+  - Telnet
+  - SCP
+  - rsync
+- **Distribuição de conteúdo**
+  - CDN (Content Delivery Networks)
+  - Caching hierárquico
+  - Redirecionamento de requisições
+  - BitTorrent
+  - DHT (Distributed Hash Tables)
+  - Streaming P2P
+- **Outros protocolos de aplicação**
+  - SNMP
+  - NTP
+  - LDAP
+  - SIP
+  - WebSocket
+  - gRPC
+  - MQTT
+  - CoAP
+  - XMPP
+
+### Redes Sem Fio e Móveis
+- **Fundamentos de comunicação sem fio**
+  - Propagação de rádio
+  - Atenuação e desvanecimento (fading)
+  - Interferência e ruído
+  - Multipercurso (multipath)
+  - Modelos de propagação
+  - Reuso de frequência e celularização
+  - MIMO e beamforming
+- **Redes locais sem fio (WLAN)**
+  - IEEE 802.11 (Wi-Fi)
+  - 802.11a/b/g/n/ac
+  - 802.11ax (Wi-Fi 6)
+  - 802.11be (Wi-Fi 7)
+  - DCF e PCF
+  - Problema do terminal oculto e exposto
+  - RTS/CTS
+  - Modos infraestrutura e ad hoc
+  - SSID e BSSID
+  - Roaming entre APs
+- **Redes pessoais sem fio (WPAN)**
+  - Bluetooth
+  - Bluetooth Low Energy (BLE)
+  - Zigbee (IEEE 802.15.4)
+  - NFC
+  - Ultra-wideband (UWB)
+- **Redes celulares**
+  - GSM (2G)
+  - GPRS e EDGE
+  - UMTS (3G)
+  - LTE (4G)
+  - 5G NR
+  - 6G
+  - Arquitetura de rede celular (RAN e core)
+  - Handover
+  - Roaming
+  - Gerenciamento de espectro
+- **Redes móveis e ad hoc**
+  - Mobile IP
+  - Gerenciamento de mobilidade
+  - Redes ad hoc móveis (MANET)
+  - Redes veiculares (VANET)
+  - Roteamento ad hoc (AODV, DSR, OLSR)
+  - Redes em malha (mesh)
+- **Outras tecnologias sem fio**
+  - WiMAX (IEEE 802.16)
+  - LPWAN
+  - LoRa e LoRaWAN
+  - Sigfox
+  - NB-IoT
+  - Comunicação por satélite
+  - Constelações LEO
+  - Comunicações ópticas em espaço livre
+
+### Redes Definidas por Software (SDN) e Virtualização de Redes
+- **Arquitetura SDN**
+  - Plano de dados
+  - Plano de controle
+  - Plano de gerenciamento
+  - Separação de planos
+  - Controlador SDN (ONOS, OpenDaylight, Ryu)
+  - Visão centralizada da rede
+  - Controle distribuído e escalabilidade
+- **Protocolos e interfaces SDN**
+  - OpenFlow
+  - Interface southbound
+  - Interface northbound
+  - P4 (programação do plano de dados)
+  - NETCONF
+  - RESTCONF
+  - YANG
+  - gNMI/gRPC
+- **Virtualização de funções de rede (NFV)**
+  - VNF (Virtual Network Functions)
+  - MANO (Management and Orchestration)
+  - Encadeamento de funções de serviço (SFC)
+  - Middleboxes virtualizados
+  - CNF (Cloud-native Network Functions)
+- **Virtualização de redes**
+  - VLAN
+  - VXLAN
+  - NVGRE
+  - GENEVE
+  - Redes sobrepostas (overlay)
+  - Tunneling
+  - Network slicing
+  - Multi-tenancy
+- **Programabilidade e automação de redes**
+  - Intent-based networking
+  - Telemetria de rede (INT)
+  - Automação de configuração
+  - NetDevOps
+  - Infraestrutura como código para redes
+
+### Qualidade de Serviço (QoS)
+- **Parâmetros e métricas de QoS**
+  - Vazão (throughput)
+  - Atraso (delay)
+  - Jitter
+  - Perda de pacotes
+  - Disponibilidade e confiabilidade
+- **Mecanismos de condicionamento de tráfego**
+  - Classificação de tráfego
+  - Marcação de pacotes
+  - Policiamento (policing)
+  - Modelagem de tráfego (traffic shaping)
+  - Balde de fichas (token bucket)
+  - Balde furado (leaky bucket)
+- **Escalonamento e gerenciamento de filas**
+  - FIFO
+  - Priority queuing
+  - Fair queuing
+  - Weighted Fair Queuing (WFQ)
+  - Round robin e deficit round robin
+  - RED (Random Early Detection)
+  - Active Queue Management (AQM)
+  - CoDel e FQ-CoDel
+- **Arquiteturas de QoS**
+  - IntServ (Integrated Services)
+  - RSVP
+  - DiffServ (Differentiated Services)
+  - DSCP
+  - Traffic Engineering
+  - Per-Hop Behavior (PHB)
+- **Controle de admissão e acordos de serviço**
+  - Reserva de recursos
+  - Controle de admissão
+  - SLA (Service Level Agreement)
+  - SLO e SLI
+
+### Segurança de Redes
+- **Fundamentos de segurança**
+  - Confidencialidade
+  - Integridade
+  - Disponibilidade
+  - Autenticação
+  - Não-repúdio
+  - Controle de acesso
+  - Modelagem de ameaças
+  - Superfície de ataque
+- **Criptografia aplicada a redes**
+  - Criptografia simétrica
+  - Criptografia assimétrica
+  - Funções de hash
+  - Assinaturas digitais
+  - Certificados digitais X.509
+  - PKI
+  - Troca de chaves Diffie-Hellman
+  - Autoridades certificadoras
+- **Protocolos de segurança**
+  - TLS/SSL
+  - IPsec (AH, ESP, IKE)
+  - SSH
+  - HTTPS
+  - WPA/WPA2/WPA3
+  - IEEE 802.1X
+  - Kerberos
+  - RADIUS e Diameter
+  - DTLS
+  - MACsec
+- **Ataques a redes**
+  - Sniffing e eavesdropping
+  - Spoofing (IP, ARP, DNS)
+  - Man-in-the-middle
+  - Negação de serviço (DoS)
+  - DDoS
+  - Ataques de amplificação e reflexão
+  - Sequestro de sessão (session hijacking)
+  - Envenenamento de cache
+  - Port scanning
+  - Botnets
+- **Defesas de rede**
+  - Firewalls (stateless, stateful, de aplicação)
+  - IDS e IPS
+  - Redes privadas virtuais (VPN)
+  - DMZ
+  - NAC (Network Access Control)
+  - Honeypots e honeynets
+  - Segmentação e microsegmentação
+  - Arquitetura Zero Trust
+  - SIEM
+- **Segurança em camadas e domínios específicos**
+  - Segurança de enlace
+  - Segurança de roteamento (RPKI, BGPsec)
+  - Segurança de DNS (DNSSEC)
+  - Segurança em redes sem fio
+  - Segurança em SDN/NFV
+
+### Redes de Datacenter e Nuvem
+- **Topologias de datacenter**
+  - Topologia hierárquica (three-tier)
+  - Fat-tree e Clos
+  - Leaf-spine
+  - Topologias recursivas (DCell, BCube)
+  - Oversubscription
+- **Comutação e roteamento em datacenter**
+  - ECMP
+  - Roteamento multipath
+  - TRILL e SPB
+  - Ethernet fabric
+  - Controle de congestionamento (DCTCP, DCQCN, TIMELY)
+  - Problema de incast
+  - Load balancing de fluxos
+- **Interconexão de alto desempenho**
+  - RDMA
+  - RoCE (v1/v2)
+  - InfiniBand
+  - Lossless Ethernet (PFC, ETS)
+  - Redes de baixa latência
+  - Interconexões para HPC/IA
+- **Redes em nuvem**
+  - Virtual Private Cloud (VPC)
+  - Balanceamento de carga
+  - Grupos de segurança e ACLs
+  - Redes sobrepostas em nuvem
+  - Interconexão híbrida e multi-cloud
+  - Edge computing
+  - Fog computing
+
+### Arquiteturas de Internet e Gerência de Redes
+- **Arquitetura global da Internet**
+  - Sistemas autônomos
+  - Pontos de troca de tráfego (IXP)
+  - Hierarquia de provedores (Tier 1/2/3)
+  - Peering e trânsito
+  - Ecossistema de roteamento global
+  - Governança da Internet (ICANN, RIRs)
+- **Redes de sobreposição (overlay)**
+  - P2P estruturado e não estruturado
+  - DHT (Chord, Kademlia, Pastry, CAN)
+  - Multicast em nível de aplicação
+  - Resilient Overlay Networks
+  - Redes anônimas (Tor)
+- **Arquiteturas emergentes de rede**
+  - Information-Centric Networking (ICN)
+  - Named Data Networking (NDN)
+  - Delay-Tolerant Networking (DTN)
+  - Redes programáveis
+  - Segment Routing (SRv6)
+  - Internet do futuro (clean-slate)
+- **Gerência de redes**
+  - Modelo FCAPS
+  - SNMP e MIB
+  - RMON
+  - NetFlow / IPFIX
+  - sFlow
+  - Telemetria e observabilidade
+  - Análise e caracterização de tráfego
+  - Configuração e provisionamento
+
+### Multimídia, Tempo Real e Streaming
+- **Aplicações multimídia em rede**
+  - Voz sobre IP (VoIP)
+  - Videoconferência
+  - Streaming de áudio e vídeo
+  - Jogos em rede
+  - Realidade virtual e aumentada em rede
+  - Telepresença
+- **Protocolos de tempo real**
+  - RTP
+  - RTCP
+  - SRTP
+  - RTSP
+  - SIP
+  - H.323
+  - WebRTC
+  - SDP
+- **Streaming de mídia**
+  - Streaming ao vivo vs sob demanda
+  - HTTP Adaptive Streaming
+  - MPEG-DASH
+  - HLS
+  - Buffering e playout
+  - Codecs e compressão
+  - Controle de taxa adaptativo (ABR)
+- **Requisitos de tráfego de tempo real**
+  - Sensibilidade a atraso
+  - Tolerância a perdas
+  - Recuperação e concealment de erros
+  - Sincronização de mídia
+  - Controle de congestionamento para mídia
+
+### Internet das Coisas (IoT) e Redes de Sensores
+- **Arquiteturas de IoT**
+  - Camadas de arquitetura IoT
+  - Dispositivos de borda (edge)
+  - Gateways IoT
+  - Plataformas IoT
+  - IoT industrial (IIoT)
+  - Digital twins em rede
+- **Redes de sensores sem fio (WSN)**
+  - Nós sensores
+  - Roteamento em WSN
+  - Agregação e fusão de dados
+  - Eficiência energética
+  - Cobertura e conectividade
+  - Localização e sincronização
+  - Duty cycling
+- **Protocolos para IoT**
+  - 6LoWPAN
+  - RPL
+  - MQTT
+  - CoAP
+  - AMQP
+  - LwM2M
+  - Thread
+  - Matter
+- **Desafios em IoT e sensores**
+  - Restrições de energia e processamento
+  - Escalabilidade e densidade
+  - Segurança e privacidade em IoT
+  - Gerenciamento de dispositivos
+  - Interoperabilidade
+
+### Modelagem de Desempenho e Teoria de Filas
+- **Teoria de filas**
+  - Processos de chegada (Poisson)
+  - Distribuições de tempo de serviço
+  - Notação de Kendall
+  - Fila M/M/1
+  - Fila M/M/c
+  - Fila M/G/1
+  - Fila M/M/1/K
+  - Lei de Little
+  - Redes de filas de Jackson
+  - Fórmula de Erlang B e C
+- **Métricas de desempenho de rede**
+  - Vazão (throughput)
+  - Utilização
+  - Tempo de resposta
+  - Atraso médio
+  - Comprimento de fila
+  - Probabilidade de bloqueio
+  - Goodput
+- **Avaliação de desempenho**
+  - Modelagem analítica
+  - Simulação de redes (ns-3, OMNeT++, Mininet)
+  - Emulação de redes
+  - Medição e experimentação
+  - Benchmarking
+  - Testbeds
+  - Análise de escalabilidade
+- **Modelagem e caracterização de tráfego**
+  - Tráfego autossimilar
+  - Processos de longa dependência
+  - Tráfego em rajadas (bursty)
+  - Caracterização e classificação de tráfego
+  - Modelos de tráfego de rede
+  - Previsão de tráfego
+
+## 9. Computação Paralela e Distribuída e Concorrência
+
+### Fundamentos de Concorrência e Paralelismo
+- **Conceitos Basicos**
+  - Concorrencia vs paralelismo
+  - Paralelismo de tarefas
+  - Paralelismo de dados
+  - Paralelismo de instrucoes (ILP)
+  - Paralelismo em nivel de thread (TLP)
+  - Processos e threads
+  - Multithreading
+  - Interleaving e nao-determinismo
+  - Estado compartilhado vs isolado
+  - Latencia vs vazao (throughput)
+  - Granularidade (fina, grossa)
+- **Taxonomias e Classificacoes**
+  - Taxonomia de Flynn (SISD, SIMD, MISD, MIMD)
+  - SPMD
+  - MPMD
+  - SIMT
+  - Memoria compartilhada vs distribuida
+  - Sistemas fortemente vs fracamente acoplados
+- **Leis e Metricas de Desempenho**
+  - Lei de Amdahl
+  - Lei de Gustafson
+  - Speedup
+  - Eficiencia
+  - Escalabilidade forte e fraca
+  - Metrica de Karp-Flatt
+  - Iso-eficiencia
+  - Overhead de paralelizacao
+  - Balanceamento de carga
+  - Custo e trabalho (work-span)
+  - Modelo work-depth
+- **Modelos Teoricos de Computacao Paralela**
+  - PRAM (EREW, CREW, CRCW)
+  - Modelo BSP (Bulk Synchronous Parallel)
+  - Modelo LogP
+  - Redes de interconexao teoricas
+  - Circuitos e profundidade
+  - Classe de complexidade NC
+  - P-completude
+- **Correcao de Programas Concorrentes**
+  - Seguranca (safety) e vivacidade (liveness)
+  - Linearizabilidade
+  - Serializabilidade
+  - Sequential consistency
+  - Progresso: wait-free, lock-free, obstruction-free
+  - Ausencia de inanicao (starvation-freedom)
+  - Justica (fairness)
+
+### Modelos de Programacao Paralela
+- **Programacao em Memoria Compartilhada**
+  - Threads POSIX (Pthreads)
+  - Fork-join
+  - Regioes paralelas
+  - Variaveis privadas e compartilhadas
+  - Reducoes
+  - Modelo de tarefas (task-based)
+  - Work stealing
+  - Espaco de enderecamento compartilhado
+- **OpenMP**
+  - Diretivas pragma
+  - parallel for e scheduling (static, dynamic, guided)
+  - Clausulas de compartilhamento de dados
+  - Secoes criticas e atomic
+  - Barreiras e nowait
+  - Tarefas OpenMP (task, taskloop)
+  - Reducoes em OpenMP
+  - Offloading para dispositivos (target)
+  - SIMD directives
+- **Passagem de Mensagens**
+  - Modelo de troca de mensagens
+  - Comunicacao ponto a ponto
+  - Comunicacao coletiva
+  - Send/receive bloqueante e nao-bloqueante
+  - Rendezvous
+  - Buffering de mensagens
+  - Deadlock em comunicacao
+- **MPI (Message Passing Interface)**
+  - Comunicadores e grupos
+  - MPI_Send / MPI_Recv
+  - Comunicacao coletiva (Bcast, Scatter, Gather, Reduce, Allreduce)
+  - Comunicacao nao-bloqueante (Isend, Irecv)
+  - Topologias virtuais (cartesianas, grafos)
+  - Tipos de dados derivados
+  - Comunicacao unilateral (one-sided, RMA)
+  - MPI-IO
+  - Modelos hibridos MPI+OpenMP
+  - MPI dinamico e spawn de processos
+- **PGAS (Partitioned Global Address Space)**
+  - UPC (Unified Parallel C)
+  - Coarray Fortran
+  - Chapel
+  - X10
+  - OpenSHMEM
+  - GASNet
+- **Programacao em GPU e Aceleradores**
+  - CUDA
+  - Modelo de threads (grid, block, warp)
+  - Hierarquia de memoria GPU (global, compartilhada, registradores, constante)
+  - Coalescencia de acessos
+  - Kernels e lancamento
+  - Streams e concorrencia em GPU
+  - OpenCL
+  - OpenACC
+  - SYCL / oneAPI
+  - HIP / ROCm
+  - Divergencia de warps
+  - Occupancy e ocupacao de recursos
+  - Memoria unificada
+- **Modelos e Frameworks de Alto Nivel**
+  - Intel TBB (Threading Building Blocks)
+  - Cilk / Cilk Plus
+  - Kokkos
+  - RAJA
+  - Skeletons algoritmicos
+  - Parallel patterns (map, reduce, scan, stencil, pipeline)
+  - Dataflow e grafos de tarefas
+  - Actors (modelo de atores)
+  - Futures e promises
+  - Async/await paralelo
+- **Modelos de Concorrencia em Linguagens**
+  - Goroutines e channels (Go)
+  - CSP (Communicating Sequential Processes)
+  - Calculo pi (pi-calculus)
+  - Modelo de atores (Erlang, Akka)
+  - Software Transactional Memory (STM)
+  - Async/await (linguagens gerenciadas)
+  - Corrotinas
+  - Reactive programming
+
+### Algoritmos Paralelos
+- **Primitivas Paralelas**
+  - Reduce (reducao)
+  - Scan / prefix sum (exclusivo e inclusivo)
+  - Map paralelo
+  - Gather e scatter
+  - Segmented scan
+  - Compactacao (stream compaction)
+  - Pack e split
+- **Ordenacao e Busca Paralela**
+  - Bitonic sort
+  - Sample sort
+  - Radix sort paralelo
+  - Merge sort paralelo
+  - Busca paralela
+  - Redes de ordenacao
+- **Algoritmos em Grafos Paralelos**
+  - BFS paralelo
+  - Caminho minimo paralelo (SSSP)
+  - Componentes conexos
+  - PageRank
+  - Coloracao de grafos paralela
+  - Arvore geradora minima paralela
+  - Particionamento de grafos
+- **Algebra Linear e Numerica Paralela**
+  - Multiplicacao de matrizes paralela
+  - Algoritmo de Cannon
+  - SUMMA
+  - Decomposicoes (LU, QR, Cholesky)
+  - Metodos iterativos paralelos
+  - Produto matriz-vetor esparso (SpMV)
+  - FFT paralela
+  - Solvers lineares densos e esparsos
+- **Metodos de Decomposicao e Particionamento**
+  - Decomposicao de dominio
+  - Decomposicao funcional
+  - Particionamento de dados
+  - Stencils e computacao estruturada
+  - Ghost cells / halo exchange
+  - Balanceamento estatico e dinamico de carga
+- **Estruturas de Dados Concorrentes**
+  - Filas lock-free
+  - Pilhas concorrentes
+  - Listas ligadas concorrentes
+  - Hash maps concorrentes
+  - Skip lists concorrentes
+  - Arvores concorrentes
+  - Reclamacao de memoria (hazard pointers, epoch-based, RCU)
+  - Problema ABA
+
+### Sincronizacao e Modelos de Consistencia de Memoria
+- **Primitivas de Sincronizacao**
+  - Exclusao mutua (mutex)
+  - Locks (spinlock, ticket lock, MCS lock)
+  - Read-write locks
+  - Semaforos
+  - Monitores
+  - Variaveis de condicao
+  - Barreiras
+  - Latches e countdown
+  - Reentrant locks
+- **Sincronizacao Atomica e Sem Locks**
+  - Operacoes atomicas
+  - Compare-and-swap (CAS)
+  - Load-linked/store-conditional (LL/SC)
+  - Fetch-and-add
+  - Test-and-set
+  - Algoritmos lock-free e wait-free
+  - Consensus number e hierarquia de Herlihy
+  - Transactional memory (HTM/STM)
+- **Problemas Classicos de Concorrencia**
+  - Produtor-consumidor
+  - Leitores-escritores
+  - Jantar dos filosofos
+  - Barbeiro dorminhoco
+  - Algoritmo de Dekker
+  - Algoritmo de Peterson
+  - Algoritmo da padaria de Lamport
+- **Condicoes de Erro em Concorrencia**
+  - Condicoes de corrida (race conditions)
+  - Data races
+  - Deadlock
+  - Livelock
+  - Starvation (inanicao)
+  - Inversao de prioridade
+  - Convoy effect
+  - Deteccao, prevencao e evitamento de deadlock
+  - Algoritmo do banqueiro
+- **Modelos de Consistencia de Memoria**
+  - Consistencia sequencial
+  - Consistencia relaxada
+  - Total Store Order (TSO)
+  - Partial Store Order (PSO)
+  - Release consistency
+  - Weak consistency
+  - Memory barriers / fences
+  - Modelo de memoria de linguagens (C++11, Java)
+  - Happens-before
+  - Reordenacao de memoria
+- **Coerencia de Cache**
+  - Protocolo MESI
+  - Protocolo MOESI
+  - Protocolo MSI
+  - Snooping
+  - Coerencia baseada em diretorio
+  - False sharing
+  - Invalidacao vs atualizacao
+  - NUMA e coerencia (ccNUMA)
+- **Deteccao e Verificacao de Concorrencia**
+  - Deteccao dinamica de data races
+  - Vector clocks para deteccao
+  - Model checking de concorrencia
+  - Verificacao de linearizabilidade
+  - Analise estatica de concorrencia
+  - Ferramentas (ThreadSanitizer, Helgrind)
+
+### Arquiteturas Paralelas
+- **Arquiteturas de Processadores**
+  - Multicore
+  - Manycore
+  - Simultaneous Multithreading (SMT / Hyper-Threading)
+  - Processadores vetoriais e SIMD (AVX, SVE)
+  - Superescalares e VLIW
+  - GPGPU
+  - Aceleradores (FPGA, TPU, ASIC)
+  - Processadores heterogeneos (big.LITTLE)
+- **Organizacao de Memoria**
+  - UMA (Uniform Memory Access)
+  - NUMA (Non-Uniform Memory Access)
+  - Memoria distribuida
+  - Distributed Shared Memory (DSM)
+  - Hierarquia de cache multinivel
+  - High Bandwidth Memory (HBM)
+  - Afinidade de memoria e first-touch
+- **Redes de Interconexao**
+  - Topologias (malha, toro, hipercubo, fat-tree, dragonfly)
+  - Crossbar e barramentos
+  - Roteamento em redes de interconexao
+  - Network-on-Chip (NoC)
+  - InfiniBand
+  - RDMA
+  - Diametro, bisseccao e latencia de rede
+
+### Fundamentos de Sistemas Distribuidos
+- **Modelos de Sistema**
+  - Modelo sincrono vs assincrono
+  - Modelo parcialmente sincrono
+  - Modelos de falha (crash, omissao, bizantino, fail-stop)
+  - Modelo de estado compartilhado vs troca de mensagens
+  - Modelo cliente-servidor
+  - Modelo peer-to-peer (P2P)
+  - Transparencia (acesso, localizacao, replicacao, falha)
+  - Modelo de sistema autonomo
+- **Tempo, Relogios e Ordenacao**
+  - Sincronizacao de relogios fisicos
+  - Algoritmo de Cristian
+  - Algoritmo de Berkeley
+  - NTP (Network Time Protocol)
+  - Relogios logicos de Lamport
+  - Relogios vetoriais
+  - Relogios matriciais
+  - Ordenacao causal
+  - Ordenacao total
+  - Relogios hibridos (HLC)
+  - TrueTime (Spanner)
+- **Estado Global e Snapshots**
+  - Corte consistente
+  - Algoritmo de Chandy-Lamport
+  - Deteccao de terminacao distribuida
+  - Deteccao de deadlock distribuido
+  - Coleta de lixo distribuida
+  - Predicados estaveis
+- **Exclusao Mutua e Eleicao**
+  - Exclusao mutua distribuida
+  - Algoritmo de Ricart-Agrawala
+  - Algoritmo de Lamport (exclusao mutua)
+  - Algoritmo baseado em token ring
+  - Algoritmo de Maekawa
+  - Eleicao de lider
+  - Algoritmo do valentao (bully)
+  - Algoritmo em anel
+- **Comunicacao em Grupo**
+  - Multicast confiavel
+  - Multicast atomico
+  - Broadcast confiavel
+  - Ordenacao FIFO, causal e total de mensagens
+  - Membership de grupo
+  - View synchrony
+  - Gossip / epidemic protocols
+
+### Consenso, Coordenacao e Teorema CAP
+- **Consenso Distribuido**
+  - Problema do consenso
+  - Resultado de impossibilidade FLP
+  - Generais bizantinos
+  - Paxos
+  - Multi-Paxos
+  - Fast Paxos
+  - Raft
+  - Viewstamped Replication
+  - Zab (ZooKeeper Atomic Broadcast)
+  - Detectores de falha
+  - Acordo bizantino (BFT)
+  - PBFT (Practical Byzantine Fault Tolerance)
+  - Quorums e intersecao de quoruns
+- **Transacoes Distribuidas e Commit**
+  - Two-Phase Commit (2PC)
+  - Three-Phase Commit (3PC)
+  - Controle de concorrencia distribuido
+  - Controle de concorrencia otimista e pessimista
+  - Locking distribuido em duas fases
+  - Timestamp ordering distribuido
+  - Padrao Saga
+  - Transacoes ACID vs BASE
+- **Teorema CAP e Consistencia**
+  - Teorema CAP
+  - Trade-off PACELC
+  - Consistencia forte
+  - Consistencia eventual
+  - Consistencia causal
+  - Read-your-writes e session consistency
+  - Consistencia monotonica
+  - Consistencia ajustavel (tunable)
+  - Nivel de quorum (R + W > N)
+- **Servicos de Coordenacao**
+  - Apache ZooKeeper
+  - etcd
+  - Chubby
+  - Locks distribuidos
+  - Barreiras distribuidas
+  - Descoberta de servicos
+  - Gerenciamento de configuracao distribuida
+  - Leader lease
+
+### Replicacao e Tolerancia a Falhas
+- **Replicacao**
+  - Replicacao primaria-backup
+  - Replicacao de maquina de estados
+  - Replicacao multi-master / ativa-ativa
+  - Replicacao em cadeia (chain replication)
+  - Replicacao sincrona vs assincrona
+  - Quorum-based replication
+  - Anti-entropy
+  - Read repair e hinted handoff
+- **Estruturas de Dados Replicadas**
+  - CRDTs (Conflict-free Replicated Data Types)
+  - CRDTs baseados em estado e em operacoes
+  - Vetores de versao
+  - Version vectors / dotted version vectors
+  - Resolucao de conflitos (last-write-wins)
+  - Merkle trees
+- **Tolerancia a Falhas**
+  - Redundancia (hardware, software, informacao, temporal)
+  - Checkpointing e rollback recovery
+  - Checkpointing coordenado e nao-coordenado
+  - Message logging
+  - Efeito domino
+  - Failover e failback
+  - Deteccao de falhas (heartbeat, timeout)
+  - Graceful degradation
+  - Tolerancia a falhas bizantinas
+- **Confiabilidade e Disponibilidade**
+  - MTBF, MTTR, MTTF
+  - Disponibilidade (nines)
+  - Correcao de erros (ECC, codigos)
+  - Erasure coding
+  - Replicacao vs codificacao para durabilidade
+  - Engenharia do caos (chaos engineering)
+  - Circuit breakers e bulkheads
+
+### Computacao de Alto Desempenho (HPC)
+- **Sistemas e Arquiteturas HPC**
+  - Supercomputadores
+  - Clusters de computacao
+  - Sistemas exascale
+  - Computacao heterogenea (CPU+GPU)
+  - Lista Top500 e benchmarks (LINPACK, HPCG)
+  - Eficiencia energetica (Green500)
+  - Beowulf clusters
+- **Programacao e Bibliotecas HPC**
+  - BLAS e LAPACK
+  - ScaLAPACK
+  - PETSc
+  - Trilinos
+  - FFTW
+  - Bibliotecas de comunicacao coletiva otimizadas
+  - Modelos hibridos (MPI+X)
+- **E/S e Armazenamento em HPC**
+  - Sistemas de arquivos paralelos (Lustre, GPFS)
+  - Burst buffers
+  - MPI-IO
+  - HDF5 e NetCDF
+  - In-situ e in-transit processing
+  - Checkpoint/restart em escala
+- **Aplicacoes e Simulacao**
+  - Simulacao numerica cientifica
+  - Dinamica molecular
+  - CFD (dinamica de fluidos computacional)
+  - Metodo de elementos finitos paralelo
+  - Metodos de Monte Carlo paralelos
+  - Workflows cientificos
+  - N-body simulations
+- **Ferramentas de Desempenho**
+  - Profiling paralelo
+  - Tracing (Score-P, TAU, Vampir)
+  - Roofline model
+  - Analise de escalabilidade
+  - Deteccao de gargalos de comunicacao
+  - Otimizacao de afinidade e binding
+
+### Computacao em Grade (Grid) e Voluntaria
+- **Fundamentos de Grid**
+  - Organizacoes virtuais
+  - Compartilhamento de recursos distribuidos
+  - Arquitetura Open Grid Services (OGSA)
+  - Globus Toolkit
+  - Gerenciamento de recursos em grid
+  - Meta-escalonamento (metascheduling)
+- **Computacao Voluntaria e Oportunistica**
+  - BOINC
+  - Modelo mestre-trabalhador em larga escala
+  - Desktop grids
+  - Ciclos ociosos (cycle scavenging)
+  - Bag-of-tasks
+- **Data Grids e Workflows**
+  - Gerenciamento de dados distribuidos
+  - Replicacao de dados em grid
+  - Sistemas de gerenciamento de workflow
+  - Escalonamento de workflows (DAGMan, Pegasus)
+
+### Computacao em Nuvem
+- **Modelos de Servico e Implantacao**
+  - IaaS (Infraestrutura como Servico)
+  - PaaS (Plataforma como Servico)
+  - SaaS (Software como Servico)
+  - FaaS (Funcao como Servico)
+  - Nuvem publica, privada, hibrida e comunitaria
+  - Multi-cloud
+  - Modelo de responsabilidade compartilhada
+  - Caracteristicas essenciais (NIST)
+- **Virtualizacao**
+  - Maquinas virtuais
+  - Hypervisors (tipo 1 e tipo 2)
+  - Paravirtualizacao
+  - Containers
+  - Docker
+  - Isolamento (namespaces, cgroups)
+  - Virtualizacao de rede e armazenamento
+  - Live migration
+  - MicroVMs (Firecracker, gVisor)
+- **Orquestracao e Gerenciamento**
+  - Kubernetes
+  - Orquestracao de containers
+  - Auto-scaling (horizontal e vertical)
+  - Service mesh
+  - Balanceamento de carga na nuvem
+  - Infraestrutura como codigo (IaC)
+  - Elasticidade e provisionamento
+  - Gerenciamento de recursos multi-tenant
+- **Serverless e Arquiteturas Nativas de Nuvem**
+  - Computacao serverless
+  - Functions-as-a-Service
+  - Cold start
+  - Microservicos
+  - Arquiteturas event-driven
+  - Padroes cloud-native
+  - Backend-as-a-Service
+- **Armazenamento e Bancos de Dados na Nuvem**
+  - Object storage (S3-like)
+  - Block e file storage na nuvem
+  - Bancos NoSQL distribuidos
+  - Bancos NewSQL
+  - Data warehouses na nuvem
+  - Caching distribuido
+  - Content Delivery Networks (CDN)
+- **Economia e Operacao da Nuvem**
+  - Modelo pay-as-you-go
+  - SLAs e QoS
+  - FinOps e otimizacao de custos
+  - Eficiencia energetica em data centers
+  - PUE (Power Usage Effectiveness)
+  - Green cloud computing
+
+### MapReduce e Processamento de Big Data
+- **Modelo MapReduce**
+  - Paradigma map-shuffle-reduce
+  - Funcoes map e reduce
+  - Combiners e partitioners
+  - Tolerancia a falhas em MapReduce
+  - Localidade de dados
+  - Speculative execution
+  - Padroes MapReduce (join, inversao de indice)
+- **Ecossistema Hadoop**
+  - HDFS (Hadoop Distributed File System)
+  - YARN
+  - Apache Hadoop MapReduce
+  - Apache Hive
+  - Apache Pig
+  - Apache HBase
+  - Sqoop e Flume
+- **Processamento em Memoria e Grafos de Execucao**
+  - Apache Spark
+  - RDDs (Resilient Distributed Datasets)
+  - DataFrames e Datasets distribuidos
+  - DAG de execucao
+  - Lazy evaluation
+  - Apache Flink
+  - Apache Beam
+  - Dask
+  - Ray
+- **Processamento de Streams**
+  - Stream processing
+  - Processamento em tempo real
+  - Janelas (tumbling, sliding, session)
+  - Watermarks e event time
+  - Exactly-once e at-least-once semantics
+  - Apache Kafka
+  - Apache Storm
+  - Kafka Streams
+  - Arquitetura Lambda e Kappa
+- **Processamento Distribuido de Grafos**
+  - Modelo Pregel
+  - Think-like-a-vertex (BSP em grafos)
+  - Apache Giraph
+  - GraphX
+  - Particionamento de grafos distribuidos
+- **Armazenamento e Consulta em Escala**
+  - Bancos de dados distribuidos (Bigtable, Cassandra, DynamoDB)
+  - Sharding e particionamento
+  - Consistent hashing
+  - Data lakes
+  - Formatos colunares (Parquet, ORC)
+  - Consultas SQL distribuidas (Presto, Trino)
+  - OLAP distribuido
+
+### Blockchain e Sistemas Descentralizados
+- **Fundamentos de Blockchain**
+  - Ledger distribuido (DLT)
+  - Estrutura de blocos e encadeamento
+  - Hashing criptografico
+  - Merkle trees em blockchain
+  - Assinaturas digitais
+  - Blockchain publico, privado e permissionado
+  - Forks (soft e hard)
+- **Mecanismos de Consenso Descentralizado**
+  - Proof of Work (PoW)
+  - Proof of Stake (PoS)
+  - Delegated Proof of Stake (DPoS)
+  - Proof of Authority
+  - Nakamoto consensus
+  - Consenso bizantino em blockchain
+  - Problema dos gastos duplos (double-spending)
+  - Sybil resistance
+  - Finalidade (finality)
+- **Plataformas e Contratos**
+  - Bitcoin
+  - Ethereum
+  - Smart contracts
+  - Maquina Virtual Ethereum (EVM)
+  - Solidity
+  - Hyperledger Fabric
+  - Tokens e padroes (ERC-20, ERC-721)
+  - Oraculos (oracles)
+- **Escalabilidade e Interoperabilidade**
+  - Solucoes layer 2
+  - Rollups (optimistic, zk)
+  - State channels
+  - Sharding em blockchain
+  - Sidechains
+  - Cross-chain e pontes (bridges)
+  - Trilema da escalabilidade
+- **Aplicacoes Descentralizadas**
+  - DApps (aplicacoes descentralizadas)
+  - DeFi (financas descentralizadas)
+  - DAOs (organizacoes autonomas descentralizadas)
+  - Armazenamento descentralizado (IPFS, Filecoin)
+  - Identidade descentralizada
+  - Web3
+- **Sistemas P2P e DHTs**
+  - Redes peer-to-peer estruturadas e nao-estruturadas
+  - Tabelas hash distribuidas (DHT)
+  - Chord
+  - Kademlia
+  - Pastry e Tapestry
+  - CAN (Content Addressable Network)
+  - BitTorrent
+  - Roteamento em overlays
+
+### Edge e Fog Computing
+- **Fundamentos de Edge/Fog**
+  - Computacao na borda (edge computing)
+  - Fog computing
+  - Continuum cloud-edge
+  - Mobile Edge Computing (MEC)
+  - Cloudlets
+  - Offloading computacional
+  - Latencia e proximidade de dados
+- **IoT e Sistemas Ciberfisicos Distribuidos**
+  - Internet das Coisas (IoT)
+  - Redes de sensores distribuidas
+  - Agregacao de dados na borda
+  - Protocolos leves (MQTT, CoAP)
+  - Gateways de borda
+  - Digital twins distribuidos
+- **Processamento e Aprendizado na Borda**
+  - Analytics na borda
+  - Inferencia de IA na borda
+  - Aprendizado federado (federated learning)
+  - Aprendizado distribuido preservando privacidade
+  - Particionamento de modelos (model partitioning)
+  - Escalonamento edge-cloud
+
+### Escalonamento Paralelo e Distribuido
+- **Fundamentos de Escalonamento**
+  - Escalonamento de tarefas
+  - Escalonamento de jobs
+  - Escalonamento estatico vs dinamico
+  - Escalonamento preemptivo e nao-preemptivo
+  - Grafos de precedencia (DAG scheduling)
+  - Escalonamento de gang (gang scheduling)
+  - Escalonamento em tempo real distribuido
+  - Complexidade e NP-dificuldade do escalonamento
+- **Balanceamento de Carga**
+  - Balanceamento estatico e dinamico
+  - Work stealing
+  - Work sharing
+  - Diffusion load balancing
+  - Balanceamento centralizado vs descentralizado
+  - Migracao de tarefas e processos
+- **Gerenciamento de Recursos em Larga Escala**
+  - Gerenciadores de recursos (Slurm, PBS, LSF)
+  - Apache Mesos
+  - Kubernetes scheduler
+  - Borg / Omega
+  - Escalonamento em data centers
+  - Escalonamento com restricoes de energia
+  - Fair scheduling e Dominant Resource Fairness (DRF)
+  - Backfilling
+- **Algoritmos de Escalonamento**
+  - List scheduling
+  - HEFT (Heterogeneous Earliest Finish Time)
+  - Min-min e max-min
+  - Escalonamento de workflows
+  - Escalonamento com deadline e QoS
+  - Escalonamento consciente de energia (energy-aware)
+
+### Middleware, Comunicacao e Servicos Distribuidos
+- **Middleware e Modelos de Invocacao**
+  - Remote Procedure Call (RPC)
+  - gRPC
+  - Remote Method Invocation (RMI)
+  - Message-Oriented Middleware (MOM)
+  - CORBA
+  - Object request brokers
+  - Marshalling e serializacao
+  - Interface Definition Language (IDL)
+  - Publicar-assinar (pub/sub)
+  - Filas de mensagens (message queues)
+- **Arquiteturas e Estilos de Comunicacao**
+  - Arquitetura orientada a servicos (SOA)
+  - Microservicos
+  - APIs REST
+  - Streaming e comunicacao bidirecional
+  - Event sourcing
+  - CQRS
+  - Barramento de eventos (event bus)
+  - Backpressure e controle de fluxo
+- **Nomeacao e Descoberta**
+  - Servicos de nomeacao
+  - DNS distribuido
+  - Descoberta de servicos dinamica
+  - Registro de servicos
+  - Localizacao de recursos distribuidos
+- **Sistemas de Arquivos e Armazenamento Distribuido**
+  - Sistemas de arquivos distribuidos (NFS, AFS)
+  - Google File System (GFS)
+  - HDFS
+  - Caching e consistencia em sistemas de arquivos
+  - Object stores distribuidos
+  - Ceph e GlusterFS
+  - Semantica de sessao e leases
+- **Seguranca em Sistemas Distribuidos**
+  - Autenticacao distribuida (Kerberos)
+  - Autorizacao e controle de acesso distribuido
+  - Comunicacao segura (TLS)
+  - Confianca em sistemas descentralizados
+  - Ataques bizantinos e maliciosos
+  - Privacidade em computacao distribuida
+
+### Depuracao, Teste e Observabilidade
+- **Depuracao de Sistemas Concorrentes e Distribuidos**
+  - Reproducao de execucoes nao-deterministas
+  - Record and replay
+  - Deteccao de heisenbugs
+  - Depuracao de deadlocks e races
+  - Deterministic replay distribuido
+- **Teste e Verificacao**
+  - Teste de sistemas distribuidos
+  - Fault injection
+  - Jepsen e teste de consistencia
+  - Model checking distribuido (TLA+)
+  - Verificacao formal de protocolos
+  - Property-based testing
+- **Observabilidade e Monitoramento**
+  - Rastreamento distribuido (distributed tracing)
+  - Logs distribuidos e correlacao
+  - Metricas e telemetria
+  - OpenTelemetry
+  - Monitoramento de SLA/SLO
+  - Analise de causa raiz distribuida
+
+## 10. Gerenciamento de Dados, Bancos de Dados e Sistemas de Informacao
+
+### Fundamentos de Bancos de Dados e Sistemas de Informacao
+- **Conceitos Fundamentais**
+  - Dado, informacao e conhecimento
+  - Sistema de banco de dados (SGBD/DBMS)
+  - Independencia de dados (fisica e logica)
+  - Arquitetura de tres esquemas (ANSI/SPARC)
+  - Niveis de abstracao (externo, conceitual, interno)
+  - Modelos de dados (visao geral)
+  - Esquema versus instancia
+  - Catalogo de sistema e metadados
+  - Dicionario de dados
+  - Linguagens de banco de dados (DDL, DML, DCL, TCL, DQL)
+  - Usuarios e papeis (DBA, projetista, desenvolvedor, usuario final)
+  - Componentes de um SGBD
+  - Abordagem de arquivos versus abordagem de banco de dados
+  - Vantagens e limitacoes de SGBDs
+- **Sistemas de Informacao**
+  - Definicao e componentes de sistemas de informacao
+  - Tipos de sistemas de informacao (SPT/TPS, SIG/MIS, SAD/DSS, ESS)
+  - Sistemas de processamento de transacoes
+  - Sistemas de apoio a decisao
+  - Sistemas de informacao gerencial
+  - Sistemas de informacoes executivas
+  - Sistemas de planejamento de recursos empresariais (ERP)
+  - Gestao de relacionamento com clientes (CRM)
+  - Gestao da cadeia de suprimentos (SCM)
+  - Sistemas de automacao de escritorio
+  - Sistemas colaborativos e groupware
+  - Ciclo de vida de sistemas de informacao
+  - Alinhamento estrategico de TI e negocio
+- **Arquitetura de SGBD**
+  - Arquitetura centralizada
+  - Arquitetura cliente-servidor
+  - Arquitetura de duas camadas e tres camadas
+  - Arquitetura n-camadas
+  - Processador de consultas
+  - Gerenciador de armazenamento
+  - Gerenciador de buffer
+  - Gerenciador de transacoes
+  - Motor de execucao (query engine)
+  - Servidores de banco de dados e middleware
+
+### Modelagem de Dados
+- **Modelo Entidade-Relacionamento (ER)**
+  - Entidades e conjuntos de entidades
+  - Atributos (simples, compostos, multivalorados, derivados)
+  - Atributo chave e identificadores
+  - Relacionamentos e conjuntos de relacionamentos
+  - Grau de relacionamento (unario, binario, ternario, n-ario)
+  - Cardinalidade e razao de cardinalidade (1:1, 1:N, N:M)
+  - Participacao total e parcial (restricoes de participacao)
+  - Entidades fracas e chaves parciais
+  - Notacao de Chen
+  - Notacao pe-de-galinha (crow's foot)
+  - Notacao UML para modelagem de dados
+  - Diagrama entidade-relacionamento (DER)
+- **Modelo Entidade-Relacionamento Estendido (EER)**
+  - Especializacao e generalizacao
+  - Heranca de atributos
+  - Restricoes de disjuncao (disjoint/overlapping)
+  - Restricoes de completude (total/parcial)
+  - Hierarquias e reticulados de tipos
+  - Categorias (tipos uniao)
+  - Agregacao
+  - Composicao
+  - Subclasses e superclasses
+- **Modelo Relacional**
+  - Relacoes, tuplas e atributos
+  - Dominios
+  - Esquema de relacao e esquema de banco de dados relacional
+  - Grau e cardinalidade de uma relacao
+  - Chaves candidatas, primarias, alternativas e estrangeiras
+  - Superchave
+  - Restricoes de integridade de entidade
+  - Restricoes de integridade referencial
+  - Restricoes de dominio
+  - Valores nulos (NULL) e semantica
+  - Acoes referenciais (CASCADE, SET NULL, RESTRICT, NO ACTION)
+- **Mapeamento Conceitual para Logico**
+  - Mapeamento de entidades para tabelas
+  - Mapeamento de relacionamentos 1:1, 1:N, N:M
+  - Mapeamento de entidades fracas
+  - Mapeamento de atributos multivalorados
+  - Mapeamento de especializacao/generalizacao
+  - Mapeamento de relacionamentos n-arios
+  - Mapeamento de agregacao
+- **Outros Modelos de Dados**
+  - Modelo hierarquico
+  - Modelo de rede (CODASYL)
+  - Modelo orientado a objetos
+  - Modelo objeto-relacional
+  - Modelo semiestruturado
+  - Modelo de documentos
+  - Modelo de grafos
+  - Modelo chave-valor
+  - Modelo de familia de colunas
+  - Modelagem dimensional (fato e dimensao)
+
+### Algebra Relacional e Calculo Relacional
+- **Algebra Relacional**
+  - Selecao (sigma)
+  - Projecao (pi)
+  - Uniao
+  - Intersecao
+  - Diferenca de conjuntos
+  - Produto cartesiano
+  - Renomeacao (rho)
+  - Juncao natural (natural join)
+  - Theta-juncao e equijuncao
+  - Juncao externa (left, right, full outer join)
+  - Semijuncao e antijuncao
+  - Divisao relacional
+  - Operacoes de agregacao e agrupamento
+  - Atribuicao e expressoes encadeadas
+  - Completude relacional
+  - Equivalencia de expressoes algebricas
+- **Calculo Relacional**
+  - Calculo relacional de tuplas
+  - Calculo relacional de dominios
+  - Quantificadores existencial e universal
+  - Formulas bem formadas
+  - Seguranca de expressoes
+  - Equivalencia entre algebra e calculo relacional
+  - Query-by-Example (QBE)
+
+### SQL (Linguagem de Consulta Estruturada)
+- **DDL - Linguagem de Definicao de Dados**
+  - CREATE TABLE e tipos de dados
+  - ALTER TABLE
+  - DROP e TRUNCATE
+  - Definicao de restricoes (PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, NOT NULL, DEFAULT)
+  - CREATE INDEX
+  - CREATE VIEW
+  - CREATE SCHEMA
+  - Sequencias e auto incremento (SERIAL, IDENTITY)
+  - Tipos definidos pelo usuario (domains, UDT)
+- **DML - Manipulacao de Dados**
+  - INSERT
+  - UPDATE
+  - DELETE
+  - MERGE / UPSERT
+  - INSERT com subconsulta
+- **Consultas (SELECT)**
+  - Clausula SELECT e projecao
+  - Clausula FROM
+  - Clausula WHERE e predicados
+  - Operadores de comparacao e logicos
+  - Operadores BETWEEN, IN, LIKE, IS NULL
+  - DISTINCT
+  - ORDER BY
+  - Aliases de colunas e tabelas
+  - Expressoes e funcoes escalares
+  - Tratamento de NULL na logica de tres valores
+- **Juncoes em SQL**
+  - INNER JOIN
+  - LEFT/RIGHT/FULL OUTER JOIN
+  - CROSS JOIN
+  - SELF JOIN
+  - NATURAL JOIN
+  - Juncoes com USING e ON
+  - Juncoes de multiplas tabelas
+- **Agregacao e Agrupamento**
+  - Funcoes agregadas (COUNT, SUM, AVG, MIN, MAX)
+  - GROUP BY
+  - HAVING
+  - GROUPING SETS, ROLLUP, CUBE
+  - Funcoes de janela (window functions)
+  - OVER, PARTITION BY, ORDER BY em janelas
+  - Funcoes de ranking (RANK, DENSE_RANK, ROW_NUMBER, NTILE)
+  - Funcoes analiticas (LAG, LEAD, FIRST_VALUE, LAST_VALUE)
+- **Subconsultas**
+  - Subconsultas escalares
+  - Subconsultas de linha e de tabela
+  - Subconsultas correlacionadas
+  - Operadores EXISTS e NOT EXISTS
+  - Operadores ANY, ALL, SOME
+  - Common Table Expressions (CTE / WITH)
+  - CTEs recursivas
+  - Subconsultas na clausula FROM (tabelas derivadas)
+- **Operacoes de Conjunto**
+  - UNION e UNION ALL
+  - INTERSECT
+  - EXCEPT / MINUS
+- **Recursos Avancados de SQL**
+  - Visoes (views) e visoes materializadas
+  - Atualizacao atraves de visoes
+  - Procedimentos armazenados (stored procedures)
+  - Funcoes definidas pelo usuario
+  - Gatilhos (triggers)
+  - Cursores
+  - SQL/PSM e linguagens procedurais (PL/SQL, T-SQL, PL/pgSQL)
+  - SQL dinamico
+  - SQL embutido (embedded SQL)
+  - Interfaces de programacao (JDBC, ODBC, ADO.NET)
+  - SQL injection e defesa
+  - Suporte a JSON e XML em SQL
+  - Expressoes CASE
+  - Tipos temporais e SQL temporal
+- **Controle e Seguranca em SQL**
+  - GRANT e REVOKE (DCL)
+  - Privilegios e papeis (roles)
+  - COMMIT, ROLLBACK, SAVEPOINT (TCL)
+  - Niveis de isolamento em SQL
+
+### Projeto de Banco de Dados e Normalizacao
+- **Processo de Projeto**
+  - Projeto conceitual
+  - Projeto logico
+  - Projeto fisico
+  - Levantamento e analise de requisitos
+  - Abordagens top-down e bottom-up
+  - Ciclo de vida do projeto de banco de dados
+- **Dependencias Funcionais**
+  - Definicao de dependencia funcional
+  - Axiomas de Armstrong
+  - Fecho de dependencias funcionais
+  - Fecho de atributos
+  - Cobertura minima (canonica)
+  - Dependencias funcionais parciais e transitivas
+  - Equivalencia de conjuntos de dependencias
+- **Formas Normais**
+  - Primeira forma normal (1FN)
+  - Segunda forma normal (2FN)
+  - Terceira forma normal (3FN)
+  - Forma normal de Boyce-Codd (FNBC/BCNF)
+  - Dependencias multivaloradas
+  - Quarta forma normal (4FN)
+  - Dependencias de juncao
+  - Quinta forma normal (5FN/PJNF)
+  - Forma normal de dominio-chave (DKNF)
+  - Sexta forma normal (6FN)
+- **Decomposicao e Sintese**
+  - Decomposicao sem perda de juncao (lossless join)
+  - Preservacao de dependencias
+  - Algoritmo de sintese para 3FN
+  - Algoritmo de decomposicao para BCNF
+  - Anomalias de insercao, atualizacao e exclusao
+  - Redundancia de dados
+- **Desnormalizacao**
+  - Motivacoes para desnormalizacao
+  - Trade-offs desempenho versus integridade
+  - Tabelas de agregacao pre-calculada
+  - Redundancia controlada
+
+### Processamento e Otimizacao de Consultas
+- **Processamento de Consultas**
+  - Etapas do processamento de consultas
+  - Analise sintatica e traducao
+  - Arvore de consulta e grafo de consulta
+  - Plano de execucao
+  - Avaliacao de expressoes (materializacao versus pipelining)
+- **Algoritmos de Operacoes**
+  - Selecao (busca linear, busca binaria, uso de indices)
+  - Ordenacao externa (external merge sort)
+  - Juncao por laco aninhado (nested loop join)
+  - Juncao por laco aninhado em blocos
+  - Juncao por ordenacao-fusao (sort-merge join)
+  - Juncao por hash (hash join)
+  - Juncao por indice
+  - Operacoes de projecao e eliminacao de duplicatas
+  - Operacoes de conjunto e agregacao
+  - Algoritmos para outer join
+- **Otimizacao de Consultas**
+  - Otimizacao heuristica (baseada em regras)
+  - Otimizacao baseada em custo (cost-based)
+  - Transformacao e equivalencia de expressoes
+  - Reordenacao de juncoes
+  - Enumeracao de planos e programacao dinamica (System R)
+  - Estimativa de cardinalidade e seletividade
+  - Estatisticas e histogramas
+  - Pushdown de selecao e projecao
+  - Otimizacao de subconsultas
+  - Otimizacao semantica
+  - Otimizacao adaptativa
+  - Query hints e dicas de otimizacao
+  - Materialized view rewriting
+
+### Transacoes e Controle de Concorrencia
+- **Conceitos de Transacao**
+  - Definicao de transacao
+  - Propriedades ACID (atomicidade, consistencia, isolamento, durabilidade)
+  - Estados de uma transacao
+  - Operacoes read e write
+  - Escalonamentos (schedules)
+  - Escalonamento serial e nao serial
+- **Serializabilidade**
+  - Serializabilidade por conflito
+  - Serializabilidade por visao
+  - Grafo de precedencia (grafo de serializacao)
+  - Escalonamentos recuperaveis
+  - Escalonamentos sem cascata (cascadeless)
+  - Escalonamentos estritos
+- **Controle de Concorrencia Baseado em Bloqueio**
+  - Bloqueios compartilhados e exclusivos
+  - Protocolo de bloqueio em duas fases (2PL)
+  - 2PL estrito e rigoroso
+  - Granularidade de bloqueio
+  - Bloqueio de granularidade multipla
+  - Bloqueios de intencao
+  - Deadlock (impasse)
+  - Deteccao de deadlock (grafo wait-for)
+  - Prevencao de deadlock (wait-die, wound-wait)
+  - Timeout e resolucao de deadlock
+  - Starvation (inanicao)
+- **Outros Metodos de Controle de Concorrencia**
+  - Protocolos baseados em timestamp
+  - Ordenacao por timestamp (Thomas write rule)
+  - Controle de concorrencia multiversao (MVCC)
+  - Snapshot isolation
+  - Controle de concorrencia otimista (validacao)
+  - Protocolos baseados em grafo (arvore)
+  - Anomalias de concorrencia (dirty read, non-repeatable read, phantom read, lost update, write skew)
+- **Niveis de Isolamento**
+  - Read Uncommitted
+  - Read Committed
+  - Repeatable Read
+  - Serializable
+  - Serializable Snapshot Isolation (SSI)
+  - Trade-offs entre isolamento e desempenho
+- **Recuperacao de Falhas**
+  - Tipos de falha (transacao, sistema, midia)
+  - Log de transacoes (write-ahead logging)
+  - Recuperacao baseada em log
+  - Undo e redo
+  - Checkpoints
+  - Recuperacao ARIES
+  - Paginacao sombra (shadow paging)
+  - Backup e restauracao
+  - Recuperacao de falha de midia
+
+### Armazenamento, Indexacao e Estruturas de Acesso
+- **Armazenamento Fisico**
+  - Hierarquia de memoria
+  - Discos magneticos e SSDs
+  - Blocos e paginas de disco
+  - RAID e armazenamento redundante
+  - Organizacao de registros (fixo e variavel)
+  - Organizacao de arquivos (heap, sequencial, hash)
+  - Fatores de bloco (blocking factor)
+  - Gerenciamento de espaco e slotted pages
+  - Armazenamento orientado a linhas versus colunas
+  - Compressao de dados
+  - Armazenamento em memoria versus disco
+- **Indexacao**
+  - Indices primarios, de agrupamento e secundarios
+  - Indices densos e esparsos
+  - Indices de multiplos niveis
+  - Arvores B
+  - Arvores B+
+  - Insercao, delecao e busca em arvore B+
+  - Indices de hash
+  - Hashing estatico
+  - Hashing dinamico (extensivel e linear)
+  - Funcoes de hash e tratamento de colisoes
+  - Indices bitmap
+  - Indices de junta (join index)
+  - Indices baseados em funcao
+  - Indices parciais
+  - Indices de cobertura (covering index)
+  - Indices invertidos
+  - Indices espaciais (R-tree, quadtree, k-d tree)
+  - Indices para texto completo (full-text)
+  - Log-Structured Merge Tree (LSM-Tree)
+  - Skip lists
+  - Filtros de Bloom
+
+### Bancos de Dados NoSQL
+- **Fundamentos NoSQL**
+  - Motivacoes e caracteristicas do NoSQL
+  - Teorema CAP
+  - Trade-off consistencia-disponibilidade-particionamento
+  - Propriedades BASE
+  - Consistencia eventual
+  - Modelos de consistencia (forte, causal, monotonica)
+  - Esquema flexivel (schemaless)
+  - Escalabilidade horizontal
+  - Sharding e particionamento
+  - Replicacao em NoSQL
+  - Modelos de quorum (leitura/escrita)
+- **Bancos Chave-Valor**
+  - Modelo de dados chave-valor
+  - Operacoes basicas (put, get, delete)
+  - Redis
+  - Amazon DynamoDB
+  - Riak
+  - Memcached
+  - Casos de uso (cache, sessoes, filas)
+- **Bancos de Documentos**
+  - Modelo de documentos (JSON, BSON, XML)
+  - Colecoes e documentos
+  - Documentos aninhados e embutidos
+  - Consultas em bancos de documentos
+  - MongoDB
+  - CouchDB
+  - Amazon DocumentDB
+  - Aggregation pipeline
+- **Bancos de Familia de Colunas**
+  - Modelo de armazenamento em colunas largas (wide-column)
+  - Column families e super columns
+  - Apache Cassandra
+  - Apache HBase
+  - Google Bigtable
+  - ScyllaDB
+  - Modelagem orientada a consultas
+- **Bancos de Grafos**
+  - Modelo de grafos de propriedade (property graph)
+  - Nos, arestas e propriedades
+  - Modelo RDF e triplas
+  - Neo4j
+  - Amazon Neptune
+  - JanusGraph
+  - Linguagens de consulta de grafos (Cypher, Gremlin, SPARQL, GQL)
+  - Travessia de grafos
+  - Algoritmos de grafos em banco de dados
+- **Bancos Multimodelo**
+  - Conceito de banco multimodelo
+  - ArangoDB
+  - OrientDB
+  - Azure Cosmos DB
+  - Combinacao de paradigmas de armazenamento
+
+### Bancos de Dados Distribuidos, NewSQL e Escalabilidade
+- **Bancos de Dados Distribuidos**
+  - Arquiteturas de banco de dados distribuido
+  - Fragmentacao (horizontal, vertical, hibrida)
+  - Alocacao e replicacao de dados
+  - Transparencia de distribuicao
+  - Processamento de consultas distribuidas
+  - Otimizacao de consultas distribuidas (semijoin)
+  - Transacoes distribuidas
+  - Commit em duas fases (2PC)
+  - Commit em tres fases (3PC)
+  - Controle de concorrencia distribuido
+  - Relogios logicos e vetoriais
+  - Sistemas federados e multibanco de dados
+- **Replicacao e Consenso**
+  - Replicacao sincrona e assincrona
+  - Replicacao mestre-escravo (primary-replica)
+  - Replicacao multi-mestre
+  - Log shipping e streaming replication
+  - Algoritmos de consenso (Paxos, Raft, Zab)
+  - Quorum e leader election
+  - Conflict-free Replicated Data Types (CRDTs)
+  - Anti-entropy e gossip protocols
+  - Vector clocks e reconciliacao de conflitos
+- **NewSQL**
+  - Conceito e motivacao do NewSQL
+  - Bancos distribuidos com garantias ACID
+  - Google Spanner
+  - CockroachDB
+  - VoltDB / H-Store
+  - TiDB
+  - YugabyteDB
+  - TrueTime e sincronizacao de relogios
+  - Consistencia externa
+- **Particionamento e Escalabilidade**
+  - Particionamento horizontal (sharding)
+  - Particionamento por hash, intervalo e lista
+  - Consistent hashing
+  - Rebalanceamento de particoes
+  - Escalabilidade vertical versus horizontal
+  - Roteamento de consultas
+  - Escalabilidade de leitura e escrita
+- **Bancos de Dados em Nuvem**
+  - Database as a Service (DBaaS)
+  - Bancos de dados serverless
+  - Amazon Aurora
+  - Google Cloud SQL / AlloyDB
+  - Azure SQL Database
+  - Multi-tenancy
+  - Separacao de computacao e armazenamento
+  - Auto-scaling e elasticidade
+
+### Data Warehousing, OLAP e Business Intelligence
+- **Data Warehousing**
+  - Conceito de data warehouse
+  - OLTP versus OLAP
+  - Arquitetura de data warehouse
+  - Data marts
+  - Abordagem Inmon (top-down)
+  - Abordagem Kimball (bottom-up)
+  - Operational data store (ODS)
+  - Data lake e data lakehouse
+  - Staging area
+- **Modelagem Multidimensional**
+  - Fatos e medidas
+  - Dimensoes e atributos de dimensao
+  - Esquema estrela (star schema)
+  - Esquema floco de neve (snowflake schema)
+  - Esquema constelacao de fatos (galaxy)
+  - Dimensoes que mudam lentamente (SCD tipos 1-6)
+  - Granularidade dos fatos
+  - Tabelas fato (transacional, snapshot, acumulativa)
+  - Dimensoes degeneradas e conformadas
+  - Hierarquias dimensionais
+- **OLAP**
+  - Cubo de dados (data cube)
+  - Operacoes OLAP (roll-up, drill-down, slice, dice, pivot)
+  - ROLAP (OLAP relacional)
+  - MOLAP (OLAP multidimensional)
+  - HOLAP (OLAP hibrido)
+  - Agregacao e pre-computacao de cubos
+  - Vistas materializadas para OLAP
+  - MDX (Multidimensional Expressions)
+- **Business Intelligence e Analytics**
+  - Conceitos de business intelligence
+  - Dashboards e relatorios
+  - Indicadores-chave de desempenho (KPIs)
+  - Ferramentas de BI (Power BI, Tableau, Qlik, Looker)
+  - Visualizacao de dados
+  - Analytics descritiva, preditiva e prescritiva
+  - Self-service BI
+  - Scorecards e balanced scorecard
+
+### ETL e Integracao de Dados
+- **ETL e ELT**
+  - Extracao de dados
+  - Transformacao de dados
+  - Carga de dados (load)
+  - ETL versus ELT
+  - Change Data Capture (CDC)
+  - Processamento em lote (batch)
+  - Ferramentas de ETL (Informatica, Talend, SSIS, Pentaho, dbt)
+  - Orquestracao de pipelines (Apache Airflow, Luigi, Dagster, Prefect)
+  - Data pipelines e workflows
+  - Ingestao de dados em streaming
+- **Integracao de Dados**
+  - Integracao esquema-a-esquema (schema matching)
+  - Mediacao e wrappers
+  - Sistemas de mediacao (mediator-wrapper)
+  - Integracao virtual versus materializada
+  - Data federation e virtualizacao de dados
+  - Enterprise Application Integration (EAI)
+  - Enterprise Service Bus (ESB)
+  - APIs e integracao via servicos
+  - Master Data Management (MDM)
+  - Resolucao de entidades (entity resolution/record linkage)
+  - Deduplicacao de dados
+  - Reconciliacao de dados
+  - Data mapping e transformacao semantica
+- **Formatos e Intercambio de Dados**
+  - XML e XML Schema
+  - JSON e JSON Schema
+  - Avro
+  - Parquet
+  - ORC
+  - Protocol Buffers
+  - CSV e formatos delimitados
+  - Serializacao e desserializacao
+
+### Big Data e Processamento de Dados em Larga Escala
+- **Fundamentos de Big Data**
+  - Os V's do big data (volume, velocidade, variedade, veracidade, valor)
+  - Dados estruturados, semiestruturados e nao estruturados
+  - Desafios de escala e distribuicao
+  - Data lake versus data warehouse
+  - Arquitetura Lambda
+  - Arquitetura Kappa
+  - Data mesh
+  - Data fabric
+- **Ecossistema Hadoop**
+  - Hadoop Distributed File System (HDFS)
+  - MapReduce (modelo de programacao)
+  - YARN (gerenciamento de recursos)
+  - Apache Hive
+  - Apache Pig
+  - Apache HBase
+  - Apache Sqoop
+  - Apache Flume
+  - Apache Oozie
+  - Apache ZooKeeper
+- **Apache Spark e Processamento em Memoria**
+  - Resilient Distributed Datasets (RDDs)
+  - DataFrames e Datasets
+  - Spark SQL
+  - Transformacoes e acoes
+  - Lazy evaluation e DAG de execucao
+  - Spark Streaming e Structured Streaming
+  - MLlib (aprendizado de maquina)
+  - GraphX
+  - Particionamento e shuffle
+  - Otimizador Catalyst
+  - Tungsten e execucao otimizada
+- **Processamento de Fluxos (Streaming)**
+  - Processamento de fluxo em tempo real
+  - Apache Kafka
+  - Apache Flink
+  - Apache Storm
+  - Apache Samza
+  - Amazon Kinesis
+  - Janelas de tempo (tumbling, sliding, session)
+  - Event time versus processing time
+  - Watermarks
+  - Garantias de entrega (at-least-once, at-most-once, exactly-once)
+  - Stateful stream processing
+- **Formatos de Tabela e Lakehouse**
+  - Apache Iceberg
+  - Delta Lake
+  - Apache Hudi
+  - Time travel e versionamento de dados
+  - Transacoes ACID em data lakes
+  - Schema evolution
+
+### Bancos de Dados em Memoria e Especializados
+- **Bancos de Dados em Memoria (In-Memory)**
+  - Arquitetura in-memory database (IMDB)
+  - Estruturas de dados otimizadas para memoria
+  - Durabilidade em bancos em memoria
+  - SAP HANA
+  - Redis como banco em memoria
+  - MemSQL / SingleStore
+  - VoltDB
+  - Persistencia e snapshots
+  - Memoria persistente (NVRAM)
+- **Bancos de Dados Colunares**
+  - Armazenamento orientado a colunas
+  - Compressao colunar
+  - Vectorized execution
+  - Apache Parquet como formato colunar
+  - Amazon Redshift
+  - Google BigQuery
+  - Snowflake
+  - ClickHouse
+  - Apache Druid
+  - Vertica
+  - MonetDB
+- **Bancos de Series Temporais**
+  - Modelo de dados de series temporais
+  - Ingestao de alta cardinalidade
+  - Downsampling e retencao
+  - Agregacao temporal e rollups
+  - InfluxDB
+  - TimescaleDB
+  - Prometheus
+  - OpenTSDB
+  - Amazon Timestream
+  - Casos de uso (IoT, monitoramento, metricas)
+- **Bancos de Dados Espaciais e Geograficos**
+  - Tipos de dados espaciais (ponto, linha, poligono)
+  - Sistemas de informacao geografica (SIG/GIS)
+  - Indexacao espacial (R-tree, quadtree, geohash)
+  - Consultas espaciais (contem, intersecta, proximidade)
+  - Operacoes topologicas
+  - PostGIS
+  - Oracle Spatial
+  - Padroes OGC (Simple Features)
+  - Dados geoespaciais e trajetorias
+- **Bancos de Dados Vetoriais**
+  - Embeddings e representacao vetorial
+  - Busca por similaridade (nearest neighbor)
+  - Approximate Nearest Neighbor (ANN)
+  - Indices HNSW e IVF
+  - Pinecone
+  - Weaviate
+  - Milvus
+  - Qdrant
+  - FAISS
+  - pgvector
+  - Aplicacoes em IA e RAG (retrieval augmented generation)
+- **Outros Bancos Especializados**
+  - Bancos orientados a objetos (db4o, ObjectDB)
+  - Bancos objeto-relacionais
+  - Bancos XML nativos
+  - Bancos ledger e blockchain (QLDB)
+  - Bancos temporais e bitemporais
+  - Bancos embarcados (SQLite, Berkeley DB, RocksDB, LevelDB)
+
+### Mineracao de Dados e Descoberta de Conhecimento
+- **Fundamentos de Mineracao de Dados**
+  - Processo KDD (Knowledge Discovery in Databases)
+  - Metodologia CRISP-DM
+  - Pre-processamento de dados
+  - Limpeza de dados
+  - Reducao de dimensionalidade
+  - Selecao e engenharia de atributos (features)
+  - Discretizacao e binning
+  - Amostragem de dados
+  - Data mining versus machine learning
+- **Tarefas de Mineracao**
+  - Classificacao
+  - Regressao
+  - Agrupamento (clustering)
+  - Regras de associacao
+  - Deteccao de anomalias e outliers
+  - Analise de sequencias e padroes temporais
+  - Sumarizacao
+- **Regras de Associacao**
+  - Suporte, confianca e lift
+  - Algoritmo Apriori
+  - Algoritmo FP-Growth
+  - Itemsets frequentes
+  - Analise de cesta de compras (market basket)
+  - Mineracao de padroes sequenciais
+- **Classificacao e Agrupamento**
+  - Arvores de decisao (ID3, C4.5, CART)
+  - Classificador Naive Bayes
+  - K-vizinhos mais proximos (KNN)
+  - K-means
+  - Agrupamento hierarquico
+  - DBSCAN
+  - Metricas de avaliacao (acuracia, precisao, revocacao, F1)
+  - Validacao cruzada
+  - Overfitting e underfitting
+- **Mineracao Avancada**
+  - Mineracao de texto (text mining)
+  - Mineracao na web (web mining)
+  - Mineracao de fluxos de dados (stream mining)
+  - Mineracao de grafos
+  - Mineracao de dados espaciais e temporais
+  - Mineracao de processos (process mining)
+
+### Recuperacao de Informacao
+- **Modelos de Recuperacao**
+  - Modelo booleano
+  - Modelo de espaco vetorial
+  - Modelo probabilistico
+  - Modelo de linguagem (language models)
+  - BM25 e Okapi
+  - Latent Semantic Indexing (LSI)
+  - Modelos neurais de recuperacao (dense retrieval)
+- **Indexacao e Estruturas de RI**
+  - Indice invertido
+  - Listas de postagem (posting lists)
+  - Ponderacao TF-IDF
+  - Compressao de indices
+  - Tokenizacao e analise lexica
+  - Stemming e lematizacao
+  - Remocao de stopwords
+  - N-gramas
+- **Avaliacao e Ranqueamento**
+  - Precisao e revocacao
+  - F-measure
+  - Precisao media (MAP)
+  - NDCG (Normalized Discounted Cumulative Gain)
+  - Curvas precisao-revocacao
+  - Learning to Rank
+  - Relevance feedback
+  - Expansao de consulta (query expansion)
+- **Sistemas de Busca**
+  - Motores de busca web
+  - Crawling e rastreamento web
+  - PageRank e analise de links
+  - HITS algorithm
+  - Apache Lucene / Solr
+  - Elasticsearch / OpenSearch
+  - Busca semantica
+  - Busca facetada
+  - Sistemas de recomendacao (filtragem colaborativa e por conteudo)
+
+### Governanca, Qualidade e Seguranca de Dados
+- **Governanca de Dados**
+  - Framework de governanca de dados (DAMA-DMBOK)
+  - Politicas e padroes de dados
+  - Papeis (data owner, data steward, data custodian)
+  - Gestao de metadados
+  - Catalogo de dados (data catalog)
+  - Linhagem de dados (data lineage)
+  - Ciclo de vida de dados
+  - Classificacao de dados
+  - Data governance councils e comites
+- **Qualidade de Dados**
+  - Dimensoes de qualidade (completude, acuracia, consistencia, atualidade, unicidade, validade)
+  - Perfilamento de dados (data profiling)
+  - Limpeza e correcao de dados (data cleansing)
+  - Padronizacao e enriquecimento
+  - Deteccao de duplicatas
+  - Metricas e monitoramento de qualidade
+  - Regras de validacao de dados
+  - Data observability
+- **Seguranca de Banco de Dados**
+  - Controle de acesso discricionario (DAC)
+  - Controle de acesso obrigatorio (MAC)
+  - Controle de acesso baseado em papeis (RBAC)
+  - Autenticacao e autorizacao
+  - Criptografia de dados (em repouso e em transito)
+  - Mascaramento e anonimizacao de dados
+  - Tokenizacao
+  - Auditoria e trilhas de auditoria
+  - Seguranca em nivel de linha (row-level security)
+  - Defesa contra SQL injection
+  - Bancos de dados estatisticos e inferencia
+  - Privacidade diferencial
+- **Privacidade e Conformidade**
+  - LGPD (Lei Geral de Protecao de Dados)
+  - GDPR (Regulamento Geral de Protecao de Dados)
+  - Direito ao esquecimento
+  - Consentimento e finalidade
+  - Retencao e descarte de dados
+  - Anonimizacao versus pseudonimizacao
+  - Privacy by design
+  - Conformidade regulatoria (HIPAA, SOX, PCI-DSS)
+
+### Administracao e Operacao de Bancos de Dados
+- **Administracao de Banco de Dados (DBA)**
+  - Instalacao e configuracao de SGBD
+  - Gerenciamento de usuarios e permissoes
+  - Tuning e ajuste de desempenho
+  - Gerenciamento de armazenamento e tablespaces
+  - Gerenciamento de conexoes e pool de conexoes
+  - Monitoramento e observabilidade
+  - Planejamento de capacidade
+  - Manutencao de indices e estatisticas
+- **Backup, Recuperacao e Alta Disponibilidade**
+  - Estrategias de backup (completo, incremental, diferencial)
+  - Point-in-time recovery (PITR)
+  - Recovery Time Objective (RTO) e Recovery Point Objective (RPO)
+  - Alta disponibilidade e failover
+  - Clusters de banco de dados
+  - Disaster recovery
+  - Replicacao para alta disponibilidade
+- **DevOps de Dados e Operacoes**
+  - DataOps
+  - Versionamento de esquema (schema migration)
+  - Ferramentas de migracao (Flyway, Liquibase, Alembic)
+  - CI/CD para banco de dados
+  - Infrastructure as Code para dados
+  - Database reliability engineering
+  - Observabilidade de dados e SLAs
+
+### Topicos Avancados e de Pesquisa
+- **Bancos de Dados e Inteligencia Artificial**
+  - AI-powered query optimization (learned optimizers)
+  - Indices aprendidos (learned indexes)
+  - Autonomous / self-driving databases
+  - Text-to-SQL e interfaces em linguagem natural
+  - Integracao de LLMs com bancos de dados
+  - Retrieval-Augmented Generation (RAG)
+  - In-database machine learning
+  - Feature stores
+- **Novos Paradigmas de Processamento**
+  - Processamento de consultas aproximadas (AQP)
+  - Processamento poliglota (polyglot persistence)
+  - HTAP (Hybrid Transactional/Analytical Processing)
+  - Processamento de dados em GPU
+  - Processamento near-data e in-storage computing
+  - Bancos de dados serverless e desagregados
+  - Query federation e data virtualization
+- **Modelos e Dados Emergentes**
+  - Dados incertos e probabilisticos
+  - Dados de proveniencia (data provenance)
+  - Web semantica e Linked Data
+  - RDF, OWL e ontologias
+  - Knowledge graphs (grafos de conhecimento)
+  - SPARQL
+  - Crowdsourcing de dados
+  - Bancos de dados temporais e streaming
+  - Gestao de dados cientificos (scientific data management)
+- **Blockchain e Bancos Descentralizados**
+  - Ledgers distribuidos
+  - Bancos de dados imutaveis
+  - Smart contracts e dados on-chain
+  - Consenso em ambientes descentralizados
+  - Bancos de dados descentralizados (BigchainDB)
+
+## 11. Inteligência Artificial e Aprendizado de Máquina
+
+### Busca e Resolução de Problemas
+- **Formulação de Problemas**
+  - Espaço de estados
+  - Estado inicial e estados objetivo
+  - Funções de sucessão e ações
+  - Função de custo de caminho
+  - Grafo de estados vs árvore de busca
+  - Agentes de resolução de problemas
+- **Busca Não-Informada (Cega)**
+  - Busca em largura (BFS)
+  - Busca de custo uniforme
+  - Busca em profundidade (DFS)
+  - Busca em profundidade limitada
+  - Aprofundamento iterativo (IDDFS)
+  - Busca bidirecional
+- **Busca Informada (Heurística)**
+  - Busca gulosa pela melhor escolha
+  - Algoritmo A*
+  - IDA*
+  - RBFS e SMA* (memória limitada)
+  - Funções heurísticas
+  - Admissibilidade e consistência
+  - Bancos de dados de padrões (pattern databases)
+  - Heurísticas relaxadas
+- **Busca Local e Otimização**
+  - Subida de encosta (hill climbing)
+  - Têmpera simulada (simulated annealing)
+  - Busca em feixe local (beam search)
+  - Algoritmos genéticos
+  - Busca tabu
+  - Otimização por enxame de partículas (PSO)
+  - Otimização por colônia de formigas (ACO)
+- **Busca em Ambientes Complexos**
+  - Ações não-determinísticas (grafos E-OU)
+  - Observações parciais e estados de crença
+  - Busca online
+  - Busca em espaços contínuos
+- **Busca Adversarial e Jogos**
+  - Minimax
+  - Poda alfa-beta
+  - Corte de horizonte e funções de avaliação
+  - Busca em árvore Monte Carlo (MCTS)
+  - Expectiminimax e jogos estocásticos
+  - Jogos de soma zero
+  - Jogos de informação imperfeita
+- **Satisfação de Restrições (CSP)**
+  - Consistência de nó, arco e caminho
+  - Algoritmo AC-3
+  - Propagação de restrições
+  - Backtracking com forward checking
+  - Heurísticas de ordenação de variáveis e valores (MRV, grau)
+  - Decomposição em árvore
+  - Busca local para CSP (min-conflicts)
+
+### Representação do Conhecimento e Raciocínio
+- **Lógica Proposicional**
+  - Sintaxe e semântica
+  - Tabelas-verdade
+  - Formas normais (CNF, DNF)
+  - Resolução
+  - Verificação de modelos (model checking)
+  - Satisfatibilidade (SAT) e solucionadores SAT
+  - Encadeamento para frente e para trás
+- **Lógica de Primeira Ordem**
+  - Quantificadores universal e existencial
+  - Predicados, termos e funções
+  - Unificação
+  - Resolução em FOL
+  - Skolemização
+  - Forma normal de cláusulas
+  - Encadeamento generalizado
+- **Ontologias e Web Semântica**
+  - RDF e RDFS
+  - OWL
+  - Consultas SPARQL
+  - Grafos de conhecimento (knowledge graphs)
+  - Taxonomias e vocabulários controlados
+  - Linked Data
+  - Lógicas de descrição (description logics)
+- **Representações Estruturadas**
+  - Redes semânticas
+  - Frames e slots
+  - Scripts
+  - Regras de produção
+  - Herança e categorias
+- **Raciocínio sob Incerteza**
+  - Redes bayesianas
+  - Fatores de certeza
+  - Teoria de Dempster-Shafer
+  - Lógica fuzzy e conjuntos nebulosos
+  - Inferência probabilística
+- **Raciocínio Temporal, Espacial e Causal**
+  - Cálculo de situações
+  - Cálculo de eventos
+  - Álgebra de intervalos de Allen
+  - Raciocínio espacial qualitativo
+  - Modelos causais e do-calculus
+- **Raciocínio Não-Monotônico**
+  - Lógica default
+  - Circunscrição
+  - Suposição do mundo fechado
+  - Revisão e atualização de crenças
+  - Teoria da argumentação
+- **Raciocínio de Senso Comum**
+  - Bases de conhecimento de senso comum
+  - Raciocínio qualitativo
+  - Fundamentação de símbolos (symbol grounding)
+
+### Planejamento Automatizado
+- **Representação de Planejamento**
+  - STRIPS
+  - PDDL
+  - ADL
+  - Estados, ações, pré-condições e efeitos
+  - Predicados de fluência
+- **Planejamento Clássico**
+  - Planejamento no espaço de estados (progressão e regressão)
+  - Planejamento no espaço de planos (POP)
+  - Grafos de planejamento (GraphPlan)
+  - Planejamento baseado em SAT
+  - Heurísticas de planejamento (relaxamento, landmarks)
+- **Planejamento Hierárquico**
+  - Redes de tarefas hierárquicas (HTN)
+  - Decomposição de tarefas
+  - Métodos e tarefas abstratas
+- **Planejamento sob Incerteza**
+  - Planejamento condicional
+  - Planejamento conforme (conformant)
+  - Replanejamento e monitoramento de execução
+  - MDP e POMDP para planejamento
+  - Planejamento probabilístico
+- **Escalonamento (Scheduling)**
+  - Restrições temporais
+  - Restrições de recursos
+  - Planejamento temporal
+  - Redes de restrições temporais simples (STN)
+- **Planejamento e Aprendizado**
+  - Aprendizado de modelos de ação
+  - Planejamento reativo
+  - Planejamento com deep learning
+
+### Lógica, Sistemas Especialistas e IA Simbólica
+- **Sistemas Baseados em Regras**
+  - Motores de inferência
+  - Encadeamento para frente e para trás
+  - Algoritmo Rete
+  - Sistemas de produção
+  - Resolução de conflitos de regras
+- **Sistemas Especialistas**
+  - Base de conhecimento
+  - Aquisição de conhecimento
+  - Motor de inferência
+  - Módulo de explicação
+  - Shells de sistemas especialistas
+  - Sistemas históricos (MYCIN, DENDRAL, XCON)
+- **Programação em Lógica**
+  - Prolog
+  - Datalog
+  - Answer Set Programming (ASP)
+  - Programação em lógica indutiva (ILP)
+  - Resolução SLD
+- **Raciocínio Baseado em Casos (CBR)**
+  - Recuperação de casos
+  - Reutilização
+  - Revisão
+  - Retenção
+  - Bases de casos e similaridade
+- **Simbólico vs Conexionista**
+  - IA simbólica clássica (GOFAI)
+  - Conexionismo
+  - IA neuro-simbólica
+  - Integração de conhecimento e aprendizado
+
+### Fundamentos de Aprendizado de Máquina
+- **Conceitos Fundamentais**
+  - Aprendizado indutivo
+  - Espaço de hipóteses
+  - Viés indutivo
+  - Generalização
+  - Sobreajuste (overfitting) e subajuste (underfitting)
+  - Compromisso viés-variância
+  - Navalha de Occam
+  - Maldição da dimensionalidade
+- **Paradigmas de Aprendizado**
+  - Supervisionado
+  - Não-supervisionado
+  - Semissupervisionado
+  - Auto-supervisionado
+  - Por reforço
+  - Aprendizado ativo
+  - Aprendizado por transferência
+  - Aprendizado contínuo (continual learning)
+- **Preparação e Engenharia de Dados**
+  - Limpeza de dados
+  - Engenharia de atributos (feature engineering)
+  - Seleção de atributos
+  - Extração de atributos
+  - Normalização e padronização
+  - Codificação de variáveis categóricas
+  - Tratamento de dados faltantes
+  - Balanceamento de classes (SMOTE)
+- **Avaliação de Modelos**
+  - Divisão treino-validação-teste
+  - Validação cruzada (k-fold)
+  - Matriz de confusão
+  - Acurácia, precisão, revocação e F1
+  - Curva ROC e AUC
+  - Curva precisão-revocação
+  - Métricas de regressão (MSE, MAE, R²)
+  - Bootstrapping
+  - Vazamento de dados (data leakage)
+- **Teoria do Aprendizado**
+  - Teoria PAC
+  - Dimensão VC
+  - Complexidade de Rademacher
+  - Limites de generalização
+  - Teorema No Free Lunch
+  - Minimização do risco empírico
+- **Regularização**
+  - Regularização L1 (Lasso)
+  - Regularização L2 (Ridge)
+  - Elastic Net
+  - Dropout
+  - Parada antecipada (early stopping)
+  - Aumento de dados (data augmentation)
+
+### Aprendizado Supervisionado
+- **Regressão**
+  - Regressão linear
+  - Regressão polinomial
+  - Regressão logística
+  - Regressão Ridge e Lasso
+  - Mínimos quadrados ordinários
+  - Regressão robusta
+- **Classificadores Lineares e de Margem**
+  - Perceptron
+  - Máquinas de vetores de suporte (SVM)
+  - Truque do kernel
+  - Análise discriminante linear (LDA)
+  - Margem máxima
+- **Métodos Baseados em Instância**
+  - k-vizinhos mais próximos (k-NN)
+  - Aprendizado preguiçoso (lazy learning)
+  - Métricas de distância
+  - Aprendizado de métrica
+- **Árvores de Decisão**
+  - ID3
+  - C4.5
+  - CART
+  - Critérios de divisão (entropia, índice Gini)
+  - Poda de árvores
+  - Ganho de informação
+- **Métodos de Ensemble**
+  - Bagging
+  - Random Forest
+  - Boosting
+  - AdaBoost
+  - Gradient Boosting
+  - XGBoost
+  - LightGBM
+  - CatBoost
+  - Stacking
+  - Voting
+- **Classificadores Probabilísticos**
+  - Naive Bayes
+  - Modelos de máxima entropia
+  - Análise discriminante quadrática
+- **Classificação Multiclasse e Multirrótulo**
+  - Um-contra-todos
+  - Um-contra-um
+  - Classificação hierárquica
+  - Classificação multirrótulo
+
+### Aprendizado Não-Supervisionado
+- **Agrupamento (Clustering)**
+  - k-means
+  - k-medoids
+  - Agrupamento hierárquico aglomerativo
+  - DBSCAN
+  - OPTICS
+  - Mean-shift
+  - Agrupamento espectral
+  - Modelos de mistura gaussiana (GMM)
+  - Fuzzy c-means
+  - Métricas de validação de clusters (silhueta)
+- **Redução de Dimensionalidade**
+  - Análise de componentes principais (PCA)
+  - Kernel PCA
+  - Análise de componentes independentes (ICA)
+  - t-SNE
+  - UMAP
+  - Decomposição em valores singulares (SVD)
+  - Fatoração de matrizes não-negativas (NMF)
+  - Aprendizado de variedades (manifold learning)
+- **Regras de Associação**
+  - Algoritmo Apriori
+  - FP-Growth
+  - Suporte, confiança e lift
+  - Mineração de padrões frequentes
+  - Mineração de padrões sequenciais
+- **Detecção de Anomalias**
+  - Isolation Forest
+  - One-Class SVM
+  - Local Outlier Factor (LOF)
+  - Detecção baseada em densidade
+  - Detecção baseada em reconstrução
+- **Aprendizado de Representação**
+  - Aprendizado auto-supervisionado
+  - Aprendizado contrastivo (SimCLR, MoCo)
+  - Embeddings
+  - Aprendizado de dicionário
+
+### Aprendizado por Reforço
+- **Fundamentos**
+  - Processos de decisão de Markov (MDP)
+  - Recompensas e retornos
+  - Política
+  - Função valor de estado
+  - Função valor-ação (Q)
+  - Equações de Bellman
+  - Fator de desconto
+  - Exploração vs explotação (epsilon-greedy, UCB)
+- **Métodos Tabulares**
+  - Programação dinâmica
+  - Iteração de valor
+  - Iteração de política
+  - Métodos de Monte Carlo
+  - Diferença temporal (TD)
+  - SARSA
+  - Q-learning
+  - TD(λ) e traços de elegibilidade
+- **Aprendizado por Reforço Profundo**
+  - Deep Q-Network (DQN)
+  - Double DQN
+  - Dueling DQN
+  - Replay de experiência priorizado
+  - Redes-alvo
+  - Rainbow
+- **Métodos de Gradiente de Política**
+  - REINFORCE
+  - Actor-Critic
+  - A2C e A3C
+  - Proximal Policy Optimization (PPO)
+  - Trust Region Policy Optimization (TRPO)
+  - Deep Deterministic Policy Gradient (DDPG)
+  - Soft Actor-Critic (SAC)
+  - Vantagem generalizada (GAE)
+- **Tópicos Avançados**
+  - Aprendizado por reforço multiagente
+  - Aprendizado por reforço hierárquico
+  - Aprendizado por reforço inverso
+  - Aprendizado por imitação
+  - Aprendizado por reforço baseado em modelo
+  - Aprendizado por reforço offline
+  - Modelagem de recompensa (reward shaping)
+  - RLHF (feedback humano)
+
+### Aprendizado Probabilístico e Bayesiano
+- **Fundamentos Probabilísticos**
+  - Probabilidade condicional
+  - Teorema de Bayes
+  - Função de verossimilhança
+  - Distribuições a priori e a posteriori
+  - Estimação de máxima verossimilhança (MLE)
+  - Estimação a posteriori máxima (MAP)
+  - Distribuições conjugadas
+- **Modelos Gráficos Probabilísticos**
+  - Redes bayesianas
+  - Campos aleatórios de Markov (redes de Markov)
+  - Fatores e potenciais
+  - Inferência exata (eliminação de variáveis)
+  - Árvore de junção
+  - Propagação de crença (belief propagation)
+- **Modelos de Variáveis Latentes**
+  - Algoritmo EM (Expectation-Maximization)
+  - Modelos de mistura
+  - Análise fatorial
+  - Alocação latente de Dirichlet (LDA)
+- **Métodos de Amostragem**
+  - Monte Carlo
+  - Amostragem por importância
+  - MCMC
+  - Metropolis-Hastings
+  - Amostragem de Gibbs
+  - Monte Carlo Hamiltoniano (HMC)
+- **Inferência Bayesiana Aproximada**
+  - Inferência variacional
+  - Aproximação de Laplace
+  - Propagação de expectativas (EP)
+  - Autoencoders variacionais
+- **Modelos Sequenciais Probabilísticos**
+  - Modelos ocultos de Markov (HMM)
+  - Algoritmo de Viterbi
+  - Algoritmo forward-backward
+  - Filtros de Kalman
+  - Filtros de partículas
+- **Métodos Bayesianos Não-Paramétricos**
+  - Processos gaussianos
+  - Processos de Dirichlet
+  - Processos de restaurante chinês
+  - Redes neurais bayesianas
+
+### Redes Neurais e Fundamentos de Deep Learning
+- **Neurônios e Arquiteturas Básicas**
+  - Perceptron
+  - Perceptron multicamadas (MLP)
+  - Funções de ativação (sigmoid, tanh, ReLU, Leaky ReLU, GELU, softmax)
+  - Camadas totalmente conectadas
+  - Teorema da aproximação universal
+- **Treinamento**
+  - Retropropagação (backpropagation)
+  - Regra da cadeia e diferenciação automática
+  - Descida de gradiente
+  - Descida de gradiente estocástica (SGD)
+  - Treinamento em mini-lotes
+  - Funções de perda (entropia cruzada, MSE, hinge)
+- **Otimizadores**
+  - Momentum
+  - Nesterov
+  - AdaGrad
+  - RMSProp
+  - Adam
+  - AdamW
+  - Escalonamento de taxa de aprendizado (learning rate schedules)
+- **Regularização e Estabilização**
+  - Dropout
+  - Normalização em lote (batch normalization)
+  - Layer normalization
+  - Inicialização de pesos (Xavier, He)
+  - Gradientes que desaparecem e explodem
+  - Clipping de gradiente
+  - Conexões residuais
+- **Deep Learning Geométrico e em Grafos**
+  - Redes neurais em grafos (GNN)
+  - Graph Convolutional Networks (GCN)
+  - Passagem de mensagens (message passing)
+  - Graph Attention Networks (GAT)
+  - Equivariância e invariância
+
+### Arquiteturas de Deep Learning
+- **Redes Neurais Convolucionais (CNN)**
+  - Convolução
+  - Pooling (max, average)
+  - Filtros e kernels
+  - Stride e padding
+  - Mapas de características
+  - Arquiteturas clássicas (LeNet, AlexNet, VGG, Inception, ResNet, DenseNet, EfficientNet)
+  - Convoluções separáveis em profundidade
+  - Convoluções dilatadas
+- **Redes Neurais Recorrentes (RNN)**
+  - RNN simples
+  - Long Short-Term Memory (LSTM)
+  - Gated Recurrent Unit (GRU)
+  - RNN bidirecionais
+  - Modelos sequência-a-sequência (seq2seq)
+  - Backpropagation through time (BPTT)
+- **Mecanismos de Atenção**
+  - Atenção
+  - Auto-atenção (self-attention)
+  - Atenção multi-cabeça
+  - Atenção cruzada
+  - Codificação posicional
+- **Transformers**
+  - Arquitetura Transformer
+  - Codificador-decodificador
+  - BERT
+  - GPT
+  - T5
+  - Vision Transformer (ViT)
+  - Transformers eficientes (sparse, linear)
+  - Modelos de espaço de estados (Mamba, S4)
+- **Autoencoders**
+  - Autoencoders
+  - Autoencoders esparsos
+  - Autoencoders de remoção de ruído (denoising)
+  - Autoencoders variacionais (VAE)
+  - Autoencoders contrativos
+- **Redes Adversariais Generativas (GAN)**
+  - Gerador e discriminador
+  - DCGAN
+  - Conditional GAN
+  - Wasserstein GAN
+  - StyleGAN
+  - CycleGAN
+  - Colapso de modo (mode collapse)
+
+### Modelos Generativos e Grandes Modelos de Linguagem (LLMs)
+- **Modelos de Linguagem**
+  - Modelos de linguagem n-grama
+  - Modelos de linguagem neurais
+  - Grandes modelos de linguagem (LLMs)
+  - Leis de escala (scaling laws)
+  - Tokenização (BPE, WordPiece, SentencePiece)
+  - Embeddings de palavras e subpalavras
+- **Pré-treinamento e Ajuste Fino**
+  - Pré-treinamento auto-supervisionado
+  - Modelagem de linguagem mascarada
+  - Modelagem de linguagem causal
+  - Ajuste fino (fine-tuning)
+  - Ajuste fino eficiente em parâmetros (LoRA, QLoRA, adapters, prefix tuning)
+  - Ajuste por instrução (instruction tuning)
+- **Alinhamento de Modelos**
+  - RLHF
+  - Direct Preference Optimization (DPO)
+  - Constitutional AI
+  - Modelos de recompensa
+  - Red teaming
+- **Engenharia de Prompt**
+  - Prompting zero-shot
+  - Prompting few-shot
+  - Cadeia de pensamento (chain-of-thought)
+  - Aprendizado em contexto (in-context learning)
+  - Árvore de pensamentos (tree-of-thoughts)
+  - Autoconsistência
+- **Modelos Generativos Modernos**
+  - Modelos de difusão
+  - Denoising diffusion probabilistic models (DDPM)
+  - Fluxos normalizadores (normalizing flows)
+  - Modelos autorregressivos
+  - Modelos multimodais (CLIP, DALL-E, texto-para-imagem)
+  - Modelos de linguagem-visão (VLM)
+- **Aumento e Agentes de LLM**
+  - Geração aumentada por recuperação (RAG)
+  - Uso de ferramentas (tool use / function calling)
+  - Agentes baseados em LLM
+  - Sistemas multiagentes com LLM
+  - Memória e planejamento em agentes
+- **Limitações e Eficiência**
+  - Alucinações
+  - Janela de contexto
+  - Vieses em LLMs
+  - Quantização
+  - Destilação de conhecimento
+  - Poda (pruning)
+
+### Processamento de Linguagem Natural (PLN)
+- **Pré-processamento de Texto**
+  - Tokenização
+  - Stemming
+  - Lematização
+  - Remoção de stopwords
+  - Normalização de texto
+  - Segmentação de sentenças
+- **Análise Sintática**
+  - Etiquetagem morfossintática (POS tagging)
+  - Análise de constituintes
+  - Análise de dependências
+  - Gramáticas livres de contexto
+  - Parsing estatístico
+- **Semântica**
+  - Desambiguação do sentido das palavras (WSD)
+  - Rotulação de papéis semânticos
+  - Semântica distribucional
+  - Word embeddings (Word2Vec, GloVe, FastText)
+  - Embeddings contextuais (ELMo, BERT)
+- **Tarefas de PLN**
+  - Reconhecimento de entidades nomeadas (NER)
+  - Extração de relações
+  - Análise de sentimentos
+  - Classificação de texto
+  - Resposta a perguntas (QA)
+  - Sumarização automática
+  - Tradução automática neural
+  - Geração de linguagem natural
+  - Resolução de correferência
+  - Modelagem de tópicos
+- **Recuperação de Informação**
+  - Modelo de espaço vetorial
+  - TF-IDF
+  - BM25
+  - Indexação invertida
+  - Busca semântica
+  - Bancos de dados vetoriais
+  - Reranking
+- **Processamento de Fala**
+  - Reconhecimento automático de fala (ASR)
+  - Síntese de fala (TTS)
+  - Diarização de locutores
+  - Modelos acústicos e de linguagem
+- **Avaliação em PLN**
+  - BLEU
+  - ROUGE
+  - METEOR
+  - Perplexidade
+  - BERTScore
+
+### Visão Computacional
+- **Processamento de Imagens**
+  - Filtragem e convolução de imagens
+  - Detecção de bordas (Canny, Sobel)
+  - Detecção de cantos (Harris)
+  - Espaços de cor
+  - Histogramas e equalização
+  - Transformações morfológicas
+  - Pirâmides de imagem
+- **Características e Correspondência**
+  - SIFT
+  - SURF
+  - ORB
+  - HOG
+  - Descritores de características
+  - Correspondência de características
+  - RANSAC
+- **Classificação e Detecção de Objetos**
+  - Classificação de imagens
+  - Detecção de objetos
+  - R-CNN e Fast/Faster R-CNN
+  - YOLO
+  - SSD
+  - Caixas âncora
+  - DETR
+- **Segmentação**
+  - Segmentação semântica
+  - Segmentação de instâncias
+  - Segmentação panóptica
+  - U-Net
+  - Mask R-CNN
+  - Fully Convolutional Networks (FCN)
+- **Visão 3D e Geometria**
+  - Visão estéreo
+  - Estrutura a partir do movimento (SfM)
+  - Odometria visual
+  - SLAM visual
+  - Nuvens de pontos
+  - Campos de radiância neural (NeRF)
+  - Calibração de câmera
+- **Movimento e Vídeo**
+  - Fluxo óptico
+  - Rastreamento de objetos
+  - Reconhecimento de ações
+  - Análise de vídeo
+- **Aplicações**
+  - Reconhecimento facial
+  - Reconhecimento óptico de caracteres (OCR)
+  - Estimativa de pose
+  - Análise de imagens médicas
+  - Superresolução e restauração de imagem
+
+### Robótica (IA)
+- **Percepção Robótica**
+  - Fusão de sensores
+  - Percepção visual
+  - Mapeamento
+  - SLAM (localização e mapeamento simultâneos)
+- **Planejamento de Movimento**
+  - Espaço de configuração
+  - Grafos de visibilidade
+  - Campos potenciais
+  - RRT (rapidly-exploring random trees)
+  - PRM (probabilistic roadmaps)
+  - Planejamento de trajetória
+- **Controle**
+  - Cinemática direta e inversa
+  - Dinâmica de manipuladores
+  - Controle PID
+  - Controle ótimo
+  - Controle preditivo por modelo (MPC)
+- **Localização e Estimação de Estado**
+  - Filtros de Kalman
+  - Filtros de Kalman estendido e unscented
+  - Filtros de partículas
+  - Localização de Monte Carlo
+  - Odometria
+- **Aprendizado em Robótica**
+  - Aprendizado por reforço para controle
+  - Aprendizado por imitação
+  - Transferência sim-to-real
+  - Manipulação e preensão (grasping)
+  - Aprendizado de habilidades motoras
+- **Robôs Autônomos**
+  - Navegação autônoma
+  - Veículos autônomos
+  - Arquiteturas de controle (deliberativa, reativa, híbrida)
+  - Arquitetura de subsunção
+  - Enxames de robôs
+
+### Sistemas Multiagentes
+- **Fundamentos de Agentes**
+  - Agentes racionais
+  - Arquiteturas de agentes (reativa, deliberativa, BDI)
+  - Ambientes de agentes
+  - Agência autônoma
+  - Medidas de desempenho
+- **Coordenação e Cooperação**
+  - Coordenação de agentes
+  - Alocação de tarefas
+  - Formação de coalizões
+  - Planejamento distribuído
+  - Resolução distribuída de restrições (DCOP)
+- **Comunicação entre Agentes**
+  - Linguagens de comunicação de agentes (KQML, FIPA-ACL)
+  - Atos de fala
+  - Protocolos de interação
+  - Ontologias compartilhadas
+- **Teoria dos Jogos**
+  - Equilíbrio de Nash
+  - Jogos cooperativos e não-cooperativos
+  - Estratégias dominantes
+  - Dilema do prisioneiro
+  - Projeto de mecanismos
+  - Leilões e teoria de leilões
+- **Negociação**
+  - Protocolos de negociação
+  - Barganha
+  - Rede de contratos (contract net)
+  - Mediação
+- **Sistemas Emergentes**
+  - Inteligência de enxame
+  - Comportamento emergente
+  - Auto-organização
+  - Simulação baseada em agentes
+- **Aprendizado Multiagente**
+  - Aprendizado por reforço multiagente
+  - Aprendizado cooperativo e competitivo
+  - Jogos estocásticos
+
+### Otimização para Aprendizado de Máquina
+- **Otimização Convexa**
+  - Convexidade
+  - Descida de gradiente
+  - Gradiente conjugado
+  - Método de Newton
+  - Métodos quase-Newton (BFGS, L-BFGS)
+  - Condições KKT
+  - Dualidade de Lagrange
+- **Otimização Estocástica**
+  - Descida de gradiente estocástica (SGD)
+  - Métodos de variância reduzida (SVRG, SAG)
+  - Treinamento em mini-lotes
+  - Otimização distribuída
+- **Otimização Não-Convexa**
+  - Pontos de sela
+  - Mínimos locais e globais
+  - Paisagens de perda (loss landscapes)
+  - Recozimento e reinicializações
+- **Otimização de Hiperparâmetros**
+  - Busca em grade
+  - Busca aleatória
+  - Otimização bayesiana
+  - Hyperband
+  - Otimização baseada em população (PBT)
+- **Otimização Metaheurística**
+  - Algoritmos evolutivos
+  - Estratégias evolutivas (CMA-ES)
+  - Programação genética
+  - Otimização por enxame
+- **Otimização Restrita e Multiobjetivo**
+  - Programação linear
+  - Programação inteira
+  - Fronteira de Pareto
+  - Métodos de penalidade
+
+### IA Explicável e Interpretável (XAI)
+- **Interpretabilidade Intrínseca**
+  - Modelos interpretáveis (árvores, lineares)
+  - Modelos aditivos generalizados (GAM)
+  - Sistemas baseados em regras
+  - Modelos esparsos
+- **Métodos Pós-hoc Agnósticos**
+  - LIME
+  - SHAP
+  - Valores de Shapley
+  - Importância de atributos por permutação
+  - Gráficos de dependência parcial (PDP)
+  - ICE plots
+- **Explicações para Deep Learning**
+  - Mapas de saliência
+  - Grad-CAM
+  - Propagação de relevância por camada (LRP)
+  - Gradientes integrados
+  - Visualização de características
+  - Sondagem de ativações (probing)
+- **Explicações Baseadas em Exemplos**
+  - Explicações contrafactuais
+  - Exemplos e protótipos
+  - Funções de influência
+  - Casos representativos
+- **Transparência e Documentação**
+  - Fichas de modelo (model cards)
+  - Fichas de dados (datasheets)
+  - Auditoria de modelos
+  - Rastreabilidade de decisões
+
+### Ética, Segurança e Governança de IA
+- **Viés e Justiça (Fairness)**
+  - Viés algorítmico
+  - Métricas de justiça (paridade demográfica, igualdade de oportunidades, equalized odds)
+  - Mitigação de viés (pré, in e pós-processamento)
+  - Discriminação e proxies
+  - Representatividade de dados
+- **Privacidade**
+  - Privacidade diferencial
+  - Aprendizado federado
+  - Aprendizado que preserva a privacidade
+  - Anonimização e pseudonimização
+  - Ataques de inferência de associação (membership inference)
+  - Computação segura multipartes
+- **Segurança de IA (AI Safety)**
+  - Alinhamento de valores
+  - Robustez e confiabilidade
+  - Problema de controle
+  - Especificação de objetivos
+  - Comportamento emergente e enganoso
+  - Risco de sistemas avançados
+- **Segurança Adversarial**
+  - Exemplos adversariais
+  - Ataques de evasão
+  - Envenenamento de dados
+  - Ataques de extração e inversão de modelo
+  - Defesas adversariais
+  - Robustez certificada
+  - Injeção de prompt
+- **Governança e Regulação**
+  - Regulação de IA (AI Act, marcos legais)
+  - Responsabilização (accountability)
+  - Auditoria algorítmica
+  - Princípios éticos de IA
+  - IA responsável
+  - Direito à explicação
+- **Impacto Social**
+  - Deslocamento de trabalho
+  - Desinformação
+  - Deepfakes
+  - Uso dual
+  - Sustentabilidade e pegada de carbono
+  - Acessibilidade e inclusão
+- **Confiabilidade e Incerteza**
+  - Robustez a mudança de distribuição
+  - Calibração de incerteza
+  - Detecção fora da distribuição (OOD)
+  - Quantificação de incerteza
+
+### Aprendizado de Máquina Automatizado (AutoML)
+- **Automação de Pipeline**
+  - Engenharia automática de atributos
+  - Seleção automática de modelos
+  - Otimização de pipeline (TPOT, Auto-sklearn)
+  - Pré-processamento automatizado
+- **Busca de Arquitetura Neural (NAS)**
+  - Busca por reforço
+  - Busca evolutiva
+  - NAS diferenciável (DARTS)
+  - Estimativas de desempenho (weight sharing, proxies)
+  - Espaços de busca
+- **Otimização de Hiperparâmetros Automatizada**
+  - Otimização bayesiana
+  - Successive halving
+  - Meta-aprendizado para inicialização
+- **Meta-aprendizado**
+  - Aprender a aprender
+  - Few-shot learning
+  - MAML (model-agnostic meta-learning)
+  - Redes prototípicas
+  - Transferência entre tarefas
+- **Ferramentas e Plataformas**
+  - Auto-Keras
+  - H2O AutoML
+  - Auto-PyTorch
+  - Plataformas de AutoML em nuvem
+
+### MLOps e Engenharia de Aprendizado de Máquina
+- **Ciclo de Vida de ML**
+  - Coleta e rotulação de dados
+  - Versionamento de dados
+  - Versionamento de modelos
+  - Rastreamento de experimentos
+  - Reprodutibilidade
+- **Implantação de Modelos**
+  - Servir modelos (model serving)
+  - Inferência em lote e online
+  - APIs de modelo
+  - Implantação em edge
+  - Estratégias de lançamento (canary, shadow)
+- **Monitoramento**
+  - Desvio de dados (data drift)
+  - Desvio de conceito (concept drift)
+  - Monitoramento de desempenho
+  - Detecção de degradação
+  - Observabilidade de modelos
+- **Infraestrutura de ML**
+  - Pipelines de ML
+  - Feature stores
+  - Orquestração (Kubeflow, MLflow, Airflow)
+  - Conteinerização
+  - Escalabilidade e computação distribuída
+- **Integração e Entrega Contínuas**
+  - CI/CD para ML
+  - Testes de dados e modelos
+  - Retreinamento automatizado
+  - Gestão de artefatos
+- **Otimização de Modelos para Produção**
+  - Quantização
+  - Poda (pruning)
+  - Destilação de conhecimento
+  - Compilação de modelos (ONNX, TensorRT)
+  - Aceleração por hardware (GPU, TPU)
+- **Governança de Dados e Modelos**
+  - Linhagem de dados
+  - Catálogos e registros de modelos
+  - Conformidade regulatória
+  - Gestão de acesso
+
+## 12. Computacao Grafica, Visualizacao, Multimidia e Interacao Humano-Computador
+
+### Fundamentos de Computacao Grafica
+- **Matematica para Computacao Grafica**
+  - Algebra linear (vetores e matrizes)
+  - Transformacoes geometricas (translacao, rotacao, escala, cisalhamento)
+  - Coordenadas homogeneas
+  - Quaternions
+  - Geometria projetiva
+  - Calculo vetorial e produtos (escalar, vetorial)
+  - Interpolacao (linear, bilinear, slerp)
+  - Bases e mudanca de base
+- **Sistemas de Coordenadas e Espacos**
+  - Espaco de objeto/modelo
+  - Espaco de mundo
+  - Espaco de camera/visao
+  - Espaco de recorte (clip space)
+  - Coordenadas normalizadas de dispositivo (NDC)
+  - Espaco de tela e viewport
+- **Camera Virtual e Projecoes**
+  - Modelo de camera pinhole
+  - Projecao perspectiva
+  - Projecao ortografica
+  - Frustum de visao
+  - Field of view
+  - Planos de recorte (near/far)
+- **Representacao e Percepcao de Cor**
+  - Modelos de cor (RGB, CMYK, HSV, HSL)
+  - Espacos de cor (CIE XYZ, CIELAB, sRGB)
+  - Colorimetria
+  - Gamut e gerenciamento de cor
+  - Correcao gama
+  - Tone mapping
+  - Percepcao visual de cor
+- **Primitivas Graficas**
+  - Pontos e vertices
+  - Linhas e segmentos
+  - Poligonos e triangulos
+  - Malhas (meshes)
+  - Curvas
+  - Atributos de primitivas
+
+### Rasterizacao e Pipeline de Rendering
+- **Pipeline Grafico**
+  - Estagios do pipeline
+  - Processamento de vertices
+  - Montagem de primitivas
+  - Rasterizacao
+  - Processamento de fragmentos
+  - Output merger / composicao final
+- **Algoritmos de Rasterizacao**
+  - Rasterizacao de linhas (Bresenham, DDA)
+  - Rasterizacao de triangulos
+  - Preenchimento por scanline
+  - Flood fill
+  - Interpolacao baricentrica
+  - Perspective-correct interpolation
+- **Remocao de Superficies Ocultas**
+  - Z-buffer (depth buffer)
+  - Algoritmo do pintor
+  - Back-face culling
+  - Frustum culling
+  - Occlusion culling
+  - BSP trees
+  - Z-fighting
+- **Clipping (Recorte)**
+  - Cohen-Sutherland
+  - Liang-Barsky
+  - Sutherland-Hodgman
+  - Weiler-Atherton
+  - Recorte contra frustum
+  - Guard-band clipping
+- **Antialiasing**
+  - Supersampling (SSAA)
+  - Multisampling (MSAA)
+  - FXAA
+  - TAA (temporal antialiasing)
+  - Aliasing espacial e temporal
+  - Amostragem de area
+- **Texturas e Mapeamento**
+  - Mapeamento de texturas
+  - Coordenadas UV
+  - Filtragem (nearest, bilinear, trilinear, anisotropica)
+  - Mipmapping
+  - Wrapping modes
+  - Bump mapping
+  - Normal mapping
+  - Displacement mapping
+  - Parallax mapping
+  - Environment mapping
+- **Buffers e Framebuffers**
+  - Color buffer
+  - Depth buffer
+  - Stencil buffer
+  - Accumulation buffer
+  - Framebuffer objects (FBO)
+  - Multiple render targets (MRT)
+  - Double/triple buffering
+- **Sombras (Shadows)**
+  - Shadow mapping
+  - Shadow volumes
+  - Soft shadows
+  - Percentage-closer filtering (PCF)
+  - Cascaded shadow maps
+  - Ambient occlusion (SSAO, HBAO)
+
+### Modelos de Iluminacao e Sombreamento
+- **Modelos de Iluminacao Local**
+  - Modelo difuso de Lambert
+  - Modelo de Phong
+  - Modelo de Blinn-Phong
+  - Componentes ambiente, difuso e especular
+  - Modelo de Cook-Torrance
+  - Modelos de fontes de luz (pontual, direcional, spot, area)
+- **Tecnicas de Sombreamento**
+  - Flat shading
+  - Gouraud shading
+  - Phong shading
+  - Forward shading
+  - Deferred shading
+  - Forward+ rendering
+  - Tiled/clustered shading
+- **Renderizacao Baseada em Fisica (PBR)**
+  - BRDF / BSDF / BTDF
+  - Modelos de microfacetas
+  - Termo de Fresnel
+  - Conservacao de energia
+  - Fluxo metallic-roughness
+  - Fluxo specular-glossiness
+  - Image-based lighting (IBL)
+- **Materiais e Aparencia**
+  - Modelos de materiais
+  - Subsurface scattering (BSSRDF)
+  - Materiais anisotropicos
+  - Materiais translucidos
+  - Reflexao e refracao
+  - Materiais em camadas
+
+### Ray Tracing e Iluminacao Global
+- **Ray Casting e Ray Tracing**
+  - Ray casting
+  - Whitted ray tracing
+  - Intersecao raio-objeto
+  - Ray-triangle intersection
+  - Reflexao e refracao recursiva
+  - Ray marching / sphere tracing
+- **Estruturas de Aceleracao**
+  - Bounding volume hierarchies (BVH)
+  - Kd-trees
+  - Grids uniformes
+  - Octrees
+  - Bounding volumes (AABB, esferas)
+- **Iluminacao Global**
+  - Equacao de renderizacao
+  - Radiosidade (radiosity)
+  - Path tracing
+  - Bidirectional path tracing
+  - Metropolis light transport
+  - Photon mapping
+  - Integracao Monte Carlo
+  - Importance sampling
+- **Efeitos Avancados de Renderizacao**
+  - Causticas
+  - Meios participativos (volumetric rendering)
+  - Motion blur
+  - Depth of field
+  - Ambient occlusion
+- **Ray Tracing em Tempo Real**
+  - Ray tracing por hardware (RTX)
+  - DXR / Vulkan Ray Tracing
+  - Renderizacao hibrida
+  - Denoising (reducao de ruido)
+  - Path tracing em tempo real
+
+### Modelagem Geometrica e Representacao 3D
+- **Representacoes de Superficie**
+  - Malhas poligonais e triangulares
+  - Estruturas half-edge / winged-edge
+  - Nuvens de pontos (point clouds)
+  - Voxels
+  - Grafos de cena (scene graph)
+- **Curvas e Superficies Parametricas**
+  - Curvas de Bezier
+  - B-splines
+  - NURBS
+  - Curvas de Hermite
+  - Splines de Catmull-Rom
+  - Superficies de Bezier
+  - Superficies de subdivisao (Catmull-Clark, Loop, Doo-Sabin)
+- **Modelagem Solida**
+  - Geometria solida construtiva (CSG)
+  - Boundary representation (B-rep)
+  - Operacoes booleanas
+  - Sweep e loft
+  - Enumeracao espacial
+- **Geometria Implicita**
+  - Funcoes implicitas
+  - Metaballs
+  - Signed distance functions (SDF)
+  - Marching cubes
+  - Isosuperficies
+- **Processamento de Malhas**
+  - Simplificacao / decimacao de malhas
+  - Suavizacao (smoothing)
+  - Remeshing
+  - Level of detail (LOD)
+  - Parametrizacao de malhas
+  - Reparo de malhas
+  - Subdivisao
+- **Geometria Computacional**
+  - Triangulacao de Delaunay
+  - Diagramas de Voronoi
+  - Fecho convexo (convex hull)
+  - Particionamento espacial
+  - Testes de intersecao
+  - Deteccao de colisao geometrica
+- **Digitalizacao 3D e Reconstrucao**
+  - Reconstrucao de superficie
+  - 3D scanning
+  - Registro de nuvens de pontos (ICP)
+  - Fotogrametria
+  - Reconstrucao de Poisson
+
+### Animacao por Computador
+- **Fundamentos de Animacao**
+  - Keyframing (quadros-chave)
+  - Interpolacao / tweening
+  - Curvas de animacao
+  - Easing e timing
+  - Principios de animacao
+- **Animacao de Personagens**
+  - Rigging
+  - Animacao esqueletal
+  - Skinning (linear blend, dual quaternion)
+  - Cinematica direta (forward kinematics)
+  - Cinematica inversa (inverse kinematics)
+  - Blend shapes / morph targets
+  - Animacao facial
+- **Captura de Movimento**
+  - Motion capture (mocap)
+  - Mocap com e sem marcadores
+  - Motion retargeting
+  - Motion graphs
+  - Blending de movimento
+- **Animacao Procedural**
+  - Animacao baseada em fisica
+  - Sistemas de particulas
+  - Boids / flocking
+  - Simulacao de multidoes (crowds)
+  - Ciclos de caminhada procedurais
+- **Deformacao**
+  - Free-form deformation (FFD)
+  - Deformacao baseada em cage
+  - Deformacao esqueletal
+  - Blend shapes
+
+### Simulacao Fisica
+- **Dinamica de Corpos Rigidos**
+  - Rigid body dynamics
+  - Constraints e joints
+  - Resposta a colisao
+  - Integracao numerica (Euler, Verlet, Runge-Kutta)
+  - Atrito e restituicao
+- **Dinamica de Corpos Deformaveis**
+  - Sistemas massa-mola
+  - Metodo dos elementos finitos (FEM)
+  - Position-based dynamics (PBD)
+  - Simulacao de tecidos (cloth)
+  - Soft body simulation
+- **Simulacao de Fluidos**
+  - Smoothed particle hydrodynamics (SPH)
+  - Metodos Eulerianos em grade
+  - Equacoes de Navier-Stokes
+  - Simulacao de fumaca e fogo
+  - Simulacao de agua e oceano
+  - Metodos FLIP/PIC
+- **Sistemas de Particulas**
+  - Emissores de particulas
+  - Forcas e campos
+  - Fenomenos naturais (chuva, neve, fogo)
+  - Renderizacao de particulas
+- **Deteccao e Resposta de Colisao**
+  - Broad phase e narrow phase
+  - Bounding volumes
+  - Algoritmo GJK
+  - Continuous collision detection
+  - Resolucao de contatos
+
+### Hardware Grafico, GPUs e Programacao Grafica
+- **Arquitetura de GPU**
+  - Processadores de fluxo (stream processors)
+  - SIMD / SIMT
+  - Warps / wavefronts
+  - Hierarquia de memoria de GPU
+  - Unidades de textura
+  - Rasterizadores e ROPs
+- **Pipeline Programavel e Shaders**
+  - Vertex shaders
+  - Fragment / pixel shaders
+  - Geometry shaders
+  - Tessellation shaders
+  - Compute shaders
+  - Mesh shaders
+  - Linguagens de shader (GLSL, HLSL, SPIR-V)
+- **APIs Graficas**
+  - OpenGL
+  - Direct3D / DirectX
+  - Vulkan
+  - Metal
+  - WebGL
+  - WebGPU
+- **Computacao de Proposito Geral em GPU (GPGPU)**
+  - CUDA
+  - OpenCL
+  - Compute shaders
+  - Paralelismo de dados
+  - Memoria compartilhada e sincronizacao
+- **Otimizacao de Desempenho Grafico**
+  - Batching
+  - Instancing
+  - Reducao de draw calls
+  - Culling
+  - Level of detail
+  - Profiling grafico
+
+### Computacao Grafica Procedural
+- **Geracao Procedural de Conteudo**
+  - Procedural content generation (PCG)
+  - Geracao de terrenos
+  - Geracao de cidades e ambientes
+  - Geracao de niveis / dungeons
+  - Wave function collapse
+- **Ruido e Funcoes Procedurais**
+  - Perlin noise
+  - Simplex noise
+  - Value noise
+  - Worley noise
+  - Fractal Brownian motion (fBm)
+- **Sistemas Gramaticais**
+  - L-systems (Lindenmayer)
+  - Shape grammars
+  - Modelagem de plantas e arvores
+  - Gramaticas de fachadas e edificios
+- **Texturas e Materiais Procedurais**
+  - Texturas baseadas em ruido
+  - Padroes procedurais
+  - Grafos de materiais
+- **Fractais**
+  - Conjuntos de Mandelbrot e Julia
+  - Sistemas de funcoes iteradas (IFS)
+  - Geometria fractal
+  - Dimensao fractal
+
+### Processamento Digital de Imagem
+- **Fundamentos de Processamento de Imagem**
+  - Representacao digital de imagens
+  - Amostragem e quantizacao
+  - Resolucao espacial e de intensidade
+  - Histograma de imagem
+- **Melhoramento de Imagem**
+  - Ajuste de brilho e contraste
+  - Equalizacao de histograma
+  - Operacoes pontuais
+  - Correcao gama
+- **Filtragem**
+  - Convolucao espacial
+  - Suavizacao (media, gaussiano)
+  - Realce de bordas (sharpening)
+  - Filtro de mediana
+  - Filtro bilateral
+  - Filtragem no dominio da frequencia
+- **Transformadas de Imagem**
+  - Transformada de Fourier (DFT, FFT)
+  - Transformada do cosseno (DCT)
+  - Transformada wavelet
+  - Transformada de Hough
+- **Deteccao de Caracteristicas e Segmentacao**
+  - Deteccao de bordas (Sobel, Canny, Prewitt)
+  - Deteccao de cantos (Harris)
+  - Thresholding
+  - Segmentacao de imagem
+  - Deteccao de blobs
+- **Morfologia Matematica**
+  - Erosao
+  - Dilatacao
+  - Abertura e fechamento
+  - Elementos estruturantes
+  - Esqueletizacao
+- **Restauracao e Reconstrucao**
+  - Remocao de ruido (denoising)
+  - Deblurring
+  - Inpainting
+  - Super-resolucao
+- **Compressao de Imagem**
+  - JPEG
+  - PNG
+  - Compressao com e sem perdas
+  - Codificacao por entropia
+  - Formatos modernos (WebP, AVIF)
+- **Processamento de Imagem Baseado em Aprendizado**
+  - Redes neurais convolucionais (CNN)
+  - Style transfer
+  - Modelos generativos (GANs, difusao)
+  - Restauracao neural
+
+### Processamento e Codificacao de Video
+- **Fundamentos de Video Digital**
+  - Taxa de quadros (frame rate)
+  - Resolucao e formatos
+  - Entrelacamento e progressivo
+  - Chroma subsampling
+- **Compressao de Video**
+  - Codecs (H.264/AVC, H.265/HEVC, AV1, VP9)
+  - Estimativa e compensacao de movimento
+  - Quadros I/P/B
+  - Grupo de imagens (GOP)
+  - Codificacao preditiva
+- **Analise de Video**
+  - Fluxo optico (optical flow)
+  - Rastreamento de objetos
+  - Deteccao de cenas
+  - Estabilizacao de video
+- **Processamento e Composicao de Video**
+  - Interpolacao de quadros
+  - Conversao de taxa de quadros
+  - Compositing
+  - Chroma key (matting)
+
+### Realidade Virtual, Aumentada e Mista
+- **Realidade Virtual (VR)**
+  - Head-mounted displays (HMD)
+  - Renderizacao estereoscopica
+  - Tracking de cabeca e maos
+  - Locomocao em VR
+  - Presenca e imersao
+  - Cybersickness / motion sickness
+- **Realidade Aumentada (AR)**
+  - AR baseada em marcadores
+  - AR sem marcadores
+  - SLAM (localizacao e mapeamento simultaneos)
+  - Registro e rastreamento
+  - AR movel
+  - Oclusao em AR
+- **Realidade Mista (MR)**
+  - Continuum realidade-virtualidade
+  - Passthrough
+  - Interacao com objetos virtuais e reais
+  - Ancoragem espacial
+- **Displays e Hardware Imersivo**
+  - Displays estereoscopicos
+  - Light field displays
+  - Displays holograficos
+  - Displays retinianos
+  - Controladores e trackers
+- **Interacao em Ambientes Imersivos**
+  - Interacao 3D
+  - Selecao e manipulacao 3D
+  - Navegacao e wayfinding
+  - Interfaces gestuais em VR/AR
+  - Interfaces hapticas em VR
+- **Audio Espacial em VR/AR**
+  - Som 3D
+  - HRTF
+  - Ambisonics
+  - Audio binaural
+
+### Visualizacao de Dados e de Informacao
+- **Fundamentos de Visualizacao**
+  - Pipeline de visualizacao
+  - Mapeamento visual (visual encoding)
+  - Canais visuais (posicao, cor, tamanho, forma)
+  - Teoria da percepcao visual
+  - Principios de design visual (Tufte)
+- **Visualizacao Multidimensional**
+  - Scatter plots e SPLOM
+  - Coordenadas paralelas
+  - Reducao de dimensionalidade (PCA, t-SNE, UMAP)
+  - Glyphs
+  - Radar / star plots
+- **Visualizacao de Dados Hierarquicos**
+  - Treemaps
+  - Dendrogramas
+  - Sunburst
+  - Icicle plots
+  - Diagramas node-link
+- **Visualizacao de Redes e Grafos**
+  - Layouts force-directed
+  - Matrizes de adjacencia
+  - Visualizacao de grafos grandes
+  - Edge bundling
+- **Visualizacao Temporal**
+  - Series temporais
+  - Streamgraphs
+  - Horizon graphs
+  - Linhas do tempo (timelines)
+- **Visualizacao Geoespacial**
+  - Mapas tematicos
+  - Choropleth maps
+  - Cartogramas
+  - Mapas de calor (heatmaps)
+  - Visualizacao de fluxos geograficos
+- **Interacao em Visualizacao**
+  - Brushing and linking
+  - Zoom semantico
+  - Overview + detail
+  - Focus + context
+  - Filtragem dinamica
+  - Details-on-demand
+- **Visualizacao de Texto e Documentos**
+  - Nuvens de palavras (word clouds)
+  - Visualizacao de colecoes de documentos
+  - Analise visual de texto
+- **Analise Visual (Visual Analytics)**
+  - Integracao de mineracao e visualizacao
+  - Dashboards
+  - Sensemaking
+  - Exploracao visual de dados
+  - Provenance analitico
+
+### Visualizacao Cientifica
+- **Visualizacao de Campos Escalares**
+  - Isosuperficies
+  - Marching cubes
+  - Mapeamento de cor
+  - Cortes (slicing)
+  - Curvas de nivel
+- **Renderizacao Volumetrica**
+  - Ray casting volumetrico
+  - Splatting
+  - Volume rendering baseado em texturas
+  - Funcoes de transferencia
+  - Renderizacao direta de volume
+- **Visualizacao de Campos Vetoriais**
+  - Linhas de fluxo (streamlines)
+  - Glyphs vetoriais
+  - Line integral convolution (LIC)
+  - Pathlines e streaklines
+- **Visualizacao de Campos Tensoriais**
+  - Elipsoides tensoriais
+  - Tractografia (DTI)
+  - Hyperstreamlines
+- **Visualizacao Medica**
+  - Reconstrucao de imagens medicas (TC, RM)
+  - Visualizacao de dados DICOM
+  - Planejamento cirurgico
+  - Renderizacao de superficie e volume medico
+- **Visualizacao de Simulacoes**
+  - Dinamica de fluidos computacional (CFD)
+  - Visualizacao molecular
+  - Grandes conjuntos de dados cientificos (big data viz)
+
+### Jogos Digitais e Game Engines
+- **Arquitetura de Game Engines**
+  - Game loop
+  - Entity-component-system (ECS)
+  - Scene graph
+  - Gerenciamento de recursos (asset management)
+  - Sistemas de eventos e mensagens
+- **Renderizacao em Jogos**
+  - Renderizacao em tempo real
+  - Level of detail
+  - Occlusion culling
+  - Pipelines de renderizacao para jogos
+  - Efeitos de pos-processamento
+- **Fisica em Jogos**
+  - Motores de fisica
+  - Deteccao de colisao em jogos
+  - Ragdoll physics
+  - Dinamica de veiculos
+- **Inteligencia Artificial em Jogos**
+  - Pathfinding (A*, navmesh)
+  - Maquinas de estado finito
+  - Behavior trees
+  - Goal-oriented action planning (GOAP)
+  - Steering behaviors
+  - IA de NPCs
+- **Audio em Jogos**
+  - Audio dinamico e adaptativo
+  - Middleware de audio (FMOD, Wwise)
+  - Musica interativa
+  - Espacializacao sonora
+- **Design de Jogos**
+  - Mecanicas de jogo
+  - Level design
+  - Balanceamento
+  - Gamificacao
+  - Narrativa interativa
+  - Loops de jogabilidade
+- **Networking em Jogos**
+  - Multiplayer
+  - Sincronizacao de estado
+  - Client-side prediction
+  - Lag compensation
+  - Netcode e arquiteturas cliente-servidor
+- **Motores e Ferramentas**
+  - Unity
+  - Unreal Engine
+  - Godot
+  - Ferramentas de autoria e editores de nivel
+
+### Fundamentos de Interacao Humano-Computador (HCI)
+- **Conceitos e Teorias de HCI**
+  - Modelos de interacao
+  - Affordances e signifiers
+  - Modelo conceitual e modelo mental
+  - Cognicao distribuida
+  - Teoria da atividade
+  - Ciclo de acao de Norman (golfos de execucao e avaliacao)
+- **Modelos Preditivos de Desempenho**
+  - Lei de Fitts
+  - Lei de Hick-Hyman
+  - Modelo GOMS
+  - Keystroke-level model (KLM)
+  - Modelo do processador humano
+- **Fatores Humanos e Cognicao**
+  - Percepcao humana
+  - Memoria e atencao
+  - Carga cognitiva
+  - Ergonomia fisica e cognitiva
+  - Capacidades e limitacoes motoras
+
+### Design de Interacao e Experiencia do Usuario (UX)
+- **Processo de Design**
+  - Design centrado no usuario (UCD)
+  - Design thinking
+  - Design iterativo
+  - Design participativo
+  - Design contextual
+- **Prototipagem**
+  - Prototipos de baixa fidelidade
+  - Prototipos de alta fidelidade
+  - Wireframes
+  - Mockups
+  - Wizard of Oz
+- **Design de Interface do Usuario (UI)**
+  - Padroes de design de interface
+  - Design systems e guias de estilo
+  - Layout e composicao visual
+  - Tipografia
+  - Design responsivo
+  - Micro-interacoes
+- **Experiencia do Usuario (UX)**
+  - Arquitetura da informacao
+  - Jornada do usuario
+  - Personas
+  - Cenarios e casos de uso
+  - User flows
+  - Design emocional
+- **Estilos de Interacao**
+  - Interfaces de linha de comando
+  - Interfaces graficas (WIMP)
+  - Manipulacao direta
+  - Interfaces baseadas em menus e formularios
+  - Interfaces em linguagem natural
+
+### Usabilidade e Metodos de Avaliacao
+- **Principios de Usabilidade**
+  - Heuristicas de Nielsen
+  - Regras de ouro de Shneiderman
+  - Aprendizibilidade
+  - Eficiencia
+  - Memorabilidade
+  - Prevencao de erros
+- **Metodos de Inspecao**
+  - Avaliacao heuristica
+  - Percurso cognitivo (cognitive walkthrough)
+  - Inspecao de padroes
+  - Analise de acoes
+- **Testes com Usuarios**
+  - Testes de usabilidade
+  - Think-aloud protocol
+  - Testes remotos
+  - Testes moderados e nao moderados
+- **Pesquisa com Usuarios**
+  - Entrevistas
+  - Questionarios e surveys
+  - Grupos focais
+  - Observacao e estudos etnograficos
+  - Diarios de uso
+  - Card sorting
+- **Metricas e Analise**
+  - Metricas de usabilidade
+  - Taxa de sucesso e erro
+  - Tempo de tarefa
+  - Escalas de satisfacao (SUS)
+  - Analytics de uso
+  - A/B testing
+  - Eye tracking
+- **Metodos Empiricos e Experimentais**
+  - Estudos controlados
+  - Design experimental
+  - Analise estatistica de resultados
+  - Estudos longitudinais
+  - Estudos de campo
+
+### Acessibilidade e Design Inclusivo
+- **Acessibilidade Digital**
+  - WCAG (diretrizes de acessibilidade)
+  - ARIA
+  - Leitores de tela (screen readers)
+  - Navegacao por teclado
+  - Contraste e legibilidade
+- **Tecnologias Assistivas**
+  - Ampliadores de tela
+  - Reconhecimento de voz
+  - Dispositivos de entrada alternativos
+  - Braille e displays tateis
+  - Switch access
+- **Design Inclusivo e Universal**
+  - Design universal
+  - Design para deficiencias (visual, auditiva, motora, cognitiva)
+  - Design para idosos
+  - Diversidade e equidade de usuarios
+
+### Interfaces Multimodais e Naturais
+- **Interfaces por Toque e Tangiveis**
+  - Touchscreens e multi-touch
+  - Gestos de toque
+  - Interfaces tangiveis (TUI)
+  - Superficies interativas e tabletops
+- **Interfaces Gestuais**
+  - Reconhecimento de gestos
+  - Gestos no ar (mid-air)
+  - Interfaces baseadas em camera
+  - Rastreamento de maos e corpo
+- **Interfaces de Voz e Fala**
+  - Reconhecimento de fala
+  - Interfaces de voz (VUI)
+  - Assistentes conversacionais
+  - Sintese de fala (TTS)
+- **Interfaces Baseadas em Olhar**
+  - Eye tracking como entrada
+  - Gaze interaction
+  - Interfaces atentivas
+- **Interfaces Hapticas**
+  - Feedback tatil e vibrotatil
+  - Force feedback
+  - Dispositivos hapticos
+  - Haptics em superficies e no ar
+- **Interfaces Cerebro-Computador (BCI)**
+  - EEG como entrada
+  - Sinais neurais
+  - Neurofeedback
+  - BCI para acessibilidade
+- **Fusao Multimodal**
+  - Integracao de modalidades
+  - Reconhecimento multimodal
+  - Interfaces multimodais adaptativas
+
+### Computacao Ubiqua, Pervasiva e Fisica
+- **Computacao Ubiqua e Pervasiva**
+  - Ubiquitous / pervasive computing
+  - Ambientes inteligentes (smart environments)
+  - Computacao sensivel ao contexto (context-aware)
+  - Ambientes assistivos
+- **Computacao Vestivel (Wearable)**
+  - Wearables e smartwatches
+  - Roupas e texteis inteligentes
+  - Interfaces on-body
+  - Sensores vestiveis
+- **Interacao com Internet das Coisas (IoT)**
+  - Interfaces para IoT
+  - Ambient displays
+  - Interacao com dispositivos conectados
+- **Interacao Movel**
+  - Interfaces moveis
+  - Interacao em telas pequenas
+  - Interacao sensivel a localizacao
+  - Interacao em movimento
+- **Interacao Tangivel e Incorporada**
+  - Tangible bits
+  - Embodied interaction
+  - Interfaces fisico-digitais
+- **Fabricacao Digital e Interacao**
+  - Impressao 3D
+  - Prototipagem fisica
+  - Interfaces personalizadas fabricadas
+  - Materiais interativos
+
+### Computacao Colaborativa e Social
+- **Trabalho Cooperativo Apoiado por Computador (CSCW)**
+  - Groupware
+  - Colaboracao sincrona e assincrona
+  - Awareness (consciencia de grupo)
+  - Edicao colaborativa
+  - Espacos de trabalho compartilhados
+- **Computacao Social**
+  - Midias sociais
+  - Redes sociais online
+  - Crowdsourcing
+  - Computacao humana
+  - Reputacao e moderacao
+- **Comunicacao Mediada por Computador**
+  - Videoconferencia
+  - Telepresenca
+  - Comunicacao mediada (CMC)
+  - Colaboracao remota
+
+### Som, Audio e Computacao Musical
+- **Processamento Digital de Sinais de Audio**
+  - Amostragem e quantizacao de audio
+  - Filtros de audio
+  - Transformada de Fourier para audio
+  - Espectrogramas
+  - Analise tempo-frequencia
+- **Sintese Sonora**
+  - Sintese aditiva
+  - Sintese subtrativa
+  - Sintese FM
+  - Sintese granular
+  - Modelagem fisica
+  - Wavetable synthesis
+- **Computacao Musical**
+  - Representacao musical (MIDI)
+  - Recuperacao de informacao musical (MIR)
+  - Composicao algoritmica
+  - Geracao de musica
+  - Analise de partituras
+- **Audio Espacial e 3D**
+  - Audio binaural
+  - Ambisonics
+  - HRTF
+  - Espacializacao sonora
+  - Acustica de salas
+- **Analise de Audio**
+  - Reconhecimento de fala
+  - Classificacao de sons
+  - Deteccao de pitch
+  - Separacao de fontes
+  - Beat tracking
+- **Compressao de Audio**
+  - MP3
+  - AAC
+  - Codificacao perceptual
+  - Codecs de audio
+
+### Sistemas Multimidia
+- **Fundamentos de Multimidia**
+  - Midias continuas e discretas
+  - Sincronizacao multimidia
+  - Qualidade de servico (QoS)
+  - Formatos e containers de midia
+- **Streaming e Distribuicao de Midia**
+  - Streaming de audio e video
+  - Adaptive bitrate streaming
+  - Protocolos de streaming (RTP, HLS, DASH)
+  - Content delivery networks (CDN)
+- **Recuperacao de Informacao Multimidia**
+  - Indexacao de conteudo
+  - Recuperacao baseada em conteudo (CBIR)
+  - Anotacao e metadados
+  - Busca multimidia
+- **Analise de Conteudo Multimidia**
+  - Compreensao de video
+  - Sumarizacao de video
+  - Reconhecimento multimodal
+  - Deteccao de eventos
+
+## 13. Seguranca, Privacidade e Criptografia
+
+### Fundamentos de Seguranca e Criptografia
+- **Principios de Seguranca da Informacao**
+  - Confidencialidade
+  - Integridade
+  - Disponibilidade (triade CIA)
+  - Autenticidade
+  - Nao-repudio
+  - Responsabilizacao (accountability)
+  - Defesa em profundidade
+  - Privilegio minimo
+  - Segregacao de funcoes
+  - Fail-safe defaults
+  - Mediacao completa
+  - Seguranca por design e por padrao
+  - Principio de Kerckhoffs
+  - Economia de mecanismo
+  - Elo mais fraco
+- **Modelos de Ameaca e Adversario**
+  - Modelo de adversario
+  - Capacidades do atacante
+  - Adversario passivo vs ativo
+  - Superficie de ataque
+  - Vetores de ataque
+  - Ativos e vulnerabilidades
+  - Confianca e trust boundaries
+- **Fundamentos Matematicos da Criptografia**
+  - Teoria dos numeros
+  - Aritmetica modular
+  - Grupos, aneis e corpos
+  - Corpos finitos (Galois GF(2^n))
+  - Problema do logaritmo discreto
+  - Fatoracao de inteiros
+  - Curvas elipticas
+  - Reticulados (lattices)
+  - Teoria da complexidade computacional
+  - Funcoes de mao unica
+  - Permutacoes com alcapao (trapdoor)
+  - Probabilidade e entropia
+- **Teoria da Informacao e Seguranca**
+  - Entropia de Shannon
+  - Sigilo perfeito (one-time pad)
+  - Seguranca incondicional vs computacional
+  - Distancia de unicidade
+  - Indistinguibilidade (IND-CPA, IND-CCA)
+  - Provas de seguranca por reducao
+- **Geracao de Aleatoriedade**
+  - Geradores de numeros aleatorios (RNG)
+  - PRNG
+  - CSPRNG
+  - TRNG
+  - Fontes de entropia
+  - Testes de aleatoriedade (NIST SP 800-22)
+  - Seeding e reseeding
+- **Historia e Criptografia Classica**
+  - Cifra de Cesar
+  - Cifra de substituicao
+  - Cifra de Vigenere
+  - Cifra de transposicao
+  - Maquina Enigma
+  - Criptoanalise classica
+  - Analise de frequencia
+
+### Criptografia Simetrica
+- **Cifras de Bloco**
+  - DES
+  - 3DES
+  - AES (Rijndael)
+  - Blowfish
+  - Twofish
+  - Serpent
+  - Camellia
+  - Estrutura de Feistel
+  - Rede de substituicao-permutacao (SPN)
+  - Escalonamento de chaves (key schedule)
+  - S-boxes
+- **Modos de Operacao**
+  - ECB
+  - CBC
+  - CFB
+  - OFB
+  - CTR
+  - XTS
+  - Vetor de inicializacao (IV/nonce)
+  - Padding (PKCS#7)
+  - Padding oracle attack
+- **Cifras de Fluxo (Stream)**
+  - RC4
+  - Salsa20
+  - ChaCha20
+  - A5/1 e A5/2
+  - Registradores de deslocamento (LFSR)
+  - Keystream
+  - Reuso de nonce
+- **Criptografia Autenticada**
+  - AEAD
+  - AES-GCM
+  - AES-CCM
+  - ChaCha20-Poly1305
+  - Encrypt-then-MAC
+  - Dados associados (AAD)
+- **Criptoanalise Simetrica**
+  - Criptoanalise diferencial
+  - Criptoanalise linear
+  - Ataque de forca bruta
+  - Meet-in-the-middle
+  - Ataques de correlacao
+  - Related-key attacks
+  - Slide attacks
+- **Derivacao e Gerenciamento de Chaves Simetricas**
+  - Funcoes de derivacao de chave (KDF)
+  - HKDF
+  - PBKDF2
+  - scrypt
+  - Argon2
+  - Rotacao de chaves
+  - Distribuicao e envelopamento de chaves (key wrapping)
+
+### Criptografia Assimetrica (Chave Publica)
+- **RSA**
+  - Geracao de chaves RSA
+  - Cifracao e decifracao
+  - Assinatura RSA
+  - Padding OAEP
+  - Padding PSS
+  - PKCS#1 v1.5
+  - Ataque de Bleichenbacher
+  - Ataques de fatoracao
+- **Criptografia de Curvas Elipticas (ECC)**
+  - ECDH
+  - ECDSA
+  - EdDSA (Ed25519)
+  - Curve25519
+  - secp256k1
+  - Curvas de Edwards
+  - Multiplicacao escalar
+  - Selecao de curvas seguras
+- **Troca de Chaves Diffie-Hellman**
+  - DH classico
+  - ECDH
+  - Problema do logaritmo discreto
+  - DH efemero (DHE/ECDHE)
+  - Forward secrecy
+  - Ataque man-in-the-middle
+  - Logjam
+- **Criptossistemas de Logaritmo Discreto**
+  - ElGamal
+  - DSA
+  - Cramer-Shoup
+  - Schnorr
+- **Infraestrutura de Chave Publica (PKI)**
+  - Certificados X.509
+  - Autoridades Certificadoras (CA)
+  - Cadeia de confianca
+  - CRL
+  - OCSP
+  - Certificate Transparency
+  - Web of Trust (PGP)
+  - ACME / Let's Encrypt
+  - Certificate pinning
+- **Criptoanalise Assimetrica**
+  - Ataques de fatoracao
+  - Ataques ao logaritmo discreto
+  - Ataques de temporizacao
+  - Ataques de canal lateral
+  - Invalid curve attacks
+
+### Funcoes Hash e Integridade
+- **Funcoes Hash Criptograficas**
+  - MD5
+  - SHA-1
+  - SHA-2
+  - SHA-3 (Keccak)
+  - BLAKE2 e BLAKE3
+  - Resistencia a colisao
+  - Resistencia a pre-imagem e segunda pre-imagem
+  - Efeito avalanche
+  - Construcao Merkle-Damgard
+  - Construcao esponja (sponge)
+- **Ataques a Funcoes Hash**
+  - Ataque de aniversario
+  - Ataques de colisao
+  - Length extension attack
+  - Rainbow tables
+  - Colisoes de prefixo escolhido
+- **Estruturas Baseadas em Hash**
+  - Arvores de Merkle
+  - Cadeias de hash
+  - Provas de inclusao e exclusao
+  - Merkle Mountain Ranges
+- **Hashing de Senhas**
+  - bcrypt
+  - scrypt
+  - Argon2
+  - PBKDF2
+  - Salt
+  - Pepper
+  - Key stretching
+
+### Assinaturas Digitais e Autenticacao de Mensagens
+- **Codigos de Autenticacao de Mensagem (MAC)**
+  - HMAC
+  - CMAC
+  - GMAC
+  - Poly1305
+  - KMAC
+- **Esquemas de Assinatura Digital**
+  - RSA-PSS
+  - DSA
+  - ECDSA
+  - EdDSA
+  - Assinaturas cegas
+  - Assinaturas de grupo
+  - Assinaturas em anel (ring signatures)
+  - Assinaturas de limiar (threshold)
+  - Multiassinaturas (multisig)
+- **Assinaturas Pos-Quanticas Baseadas em Hash**
+  - SPHINCS+
+  - XMSS
+  - LMS
+  - Assinaturas de Lamport (one-time)
+  - Assinaturas de Winternitz
+- **Carimbo de Tempo e Nao-repudio**
+  - Timestamping confiavel
+  - Prova de existencia
+  - Autoridades de carimbo de tempo (TSA)
+
+### Protocolos Criptograficos
+- **Protocolos de Acordo de Chaves**
+  - Station-to-Station (STS)
+  - MQV
+  - Signal Protocol (X3DH e Double Ratchet)
+  - Forward secrecy
+  - Post-compromise security
+- **Protocolos de Transporte Seguro**
+  - TLS/SSL
+  - Handshake TLS 1.3
+  - Cipher suites
+  - mTLS
+  - DTLS
+  - QUIC
+  - IPsec
+  - SSH
+- **Protocolos de Autenticacao**
+  - Kerberos
+  - RADIUS
+  - DIAMETER
+  - EAP
+  - Desafio-resposta
+  - OTP / HOTP / TOTP
+- **Analise Formal de Protocolos**
+  - Verificacao formal
+  - ProVerif
+  - Tamarin
+  - Logica BAN
+  - Modelo simbolico vs computacional
+  - Universal Composability
+- **Compartilhamento de Segredos**
+  - Esquema de Shamir
+  - Compartilhamento verificavel (VSS)
+  - Reconstrucao de segredos
+  - Esquemas de limiar
+
+### Criptografia Avancada
+- **Provas de Conhecimento Zero (Zero-Knowledge)**
+  - Provas interativas
+  - zk-SNARKs
+  - zk-STARKs
+  - Bulletproofs
+  - Sigma protocols
+  - Heuristica de Fiat-Shamir
+  - Provas nao-interativas (NIZK)
+  - Circuitos aritmeticos
+  - Trusted setup
+- **Criptografia Homomorfica**
+  - Parcialmente homomorfica (PHE)
+  - Somewhat homomorfica (SHE)
+  - Totalmente homomorfica (FHE)
+  - Esquemas BGV/BFV
+  - CKKS
+  - TFHE
+  - Bootstrapping
+- **Computacao Multipartidaria Segura (MPC)**
+  - Circuitos embaralhados (garbled circuits)
+  - Protocolo de Yao
+  - Oblivious transfer
+  - Secret sharing (GMW, SPDZ)
+  - Private set intersection (PSI)
+  - Threshold cryptography
+- **Criptografia Baseada em Identidade e Atributos**
+  - Identity-Based Encryption (IBE)
+  - Attribute-Based Encryption (ABE)
+  - Functional encryption
+  - Broadcast encryption
+  - Emparelhamentos bilineares (pairings)
+- **Busca e Acesso Cifrado**
+  - Searchable encryption
+  - Oblivious RAM (ORAM)
+  - Private information retrieval (PIR)
+  - Order-preserving encryption
+  - Deterministic encryption
+- **Compromissos e Primitivas Avancadas**
+  - Compromissos criptograficos (commitments)
+  - Ofuscacao indistinguivel (iO)
+  - Verifiable random functions (VRF)
+  - Verifiable delay functions (VDF)
+  - Accumulators criptograficos
+
+### Criptografia Pos-Quantica
+- **Fundamentos de Ameaca Quantica**
+  - Algoritmo de Shor
+  - Algoritmo de Grover
+  - Harvest-now-decrypt-later
+  - Impacto em criptografia classica
+- **Criptografia Baseada em Reticulados**
+  - Learning With Errors (LWE)
+  - Ring-LWE
+  - Module-LWE
+  - CRYSTALS-Kyber
+  - CRYSTALS-Dilithium
+  - NTRU
+  - FALCON
+  - Short Integer Solution (SIS)
+- **Criptografia Baseada em Codigos**
+  - McEliece
+  - Niederreiter
+  - Codigos de Goppa
+  - BIKE
+  - HQC
+- **Criptografia Baseada em Isogenias e Multivariada**
+  - SIDH / SIKE
+  - CSIDH
+  - Rainbow
+  - Sistemas multivariados quadraticos
+- **Padronizacao e Migracao**
+  - Processo NIST PQC
+  - Criptografia hibrida
+  - Crypto-agility
+  - Estrategias de migracao pos-quantica
+  - Inventario criptografico
+- **Distribuicao Quantica de Chaves (QKD)**
+  - BB84
+  - E91
+  - Redes quanticas
+  - Repetidores quanticos
+
+### Controle de Acesso e Autenticacao
+- **Autenticacao de Usuarios**
+  - Fatores de autenticacao
+  - Autenticacao multifator (MFA)
+  - Senhas e politicas de senha
+  - Biometria
+  - FIDO2 / WebAuthn
+  - Passkeys
+  - Smart cards
+  - Single Sign-On (SSO)
+- **Gerenciamento de Identidade e Federacao**
+  - SAML
+  - OAuth 2.0
+  - OpenID Connect
+  - JWT
+  - Identity providers (IdP)
+  - Provisionamento (SCIM)
+  - IAM
+  - Ciclo de vida de identidade
+- **Modelos de Controle de Acesso**
+  - DAC
+  - MAC
+  - RBAC
+  - ABAC
+  - Bell-LaPadula
+  - Biba
+  - Clark-Wilson
+  - Brewer-Nash (muralha da China)
+  - Matriz de acesso
+  - Capabilities vs ACLs
+- **Autorizacao e Politicas**
+  - Least privilege
+  - Separacao de deveres
+  - Zero Trust
+  - Policy engines (OPA)
+  - Gerenciamento de sessao
+  - Just-in-time access
+- **Gerenciamento de Credenciais e Segredos**
+  - Cofres de segredos (Vault)
+  - Rotacao de credenciais
+  - Privileged Access Management (PAM)
+  - Gestao de chaves de API
+
+### Seguranca de Redes
+- **Ataques de Rede**
+  - Sniffing
+  - Spoofing (IP/ARP/DNS)
+  - Man-in-the-middle
+  - DoS e DDoS
+  - Ataques de amplificacao
+  - SYN flood
+  - Sequestro de sessao
+  - BGP hijacking
+- **Firewalls e Filtragem**
+  - Firewalls stateful e stateless
+  - Next-Generation Firewall (NGFW)
+  - Web Application Firewall (WAF)
+  - Proxies
+  - NAT
+  - DMZ
+  - Listas de controle de acesso (ACL)
+- **Deteccao e Prevencao de Intrusao**
+  - IDS / IPS
+  - Deteccao por assinatura
+  - Deteccao por anomalia
+  - NIDS e HIDS
+  - Honeypots
+  - Honeynets
+- **Seguranca de Protocolos de Rede**
+  - DNSSEC
+  - DNS over HTTPS/TLS
+  - RPKI (seguranca BGP)
+  - SPF
+  - DKIM
+  - DMARC
+  - Seguranca de e-mail
+- **VPN e Tunelamento**
+  - IPsec
+  - OpenVPN
+  - WireGuard
+  - TLS VPN
+  - Split tunneling
+- **Seguranca Sem Fio e Movel**
+  - WEP
+  - WPA2 e WPA3
+  - 802.1X
+  - KRACK
+  - Evil Twin
+  - Seguranca Bluetooth
+  - Seguranca celular (4G/5G)
+- **Monitoramento e Arquitetura de Rede**
+  - NetFlow
+  - Deep packet inspection
+  - Analise de trafego cifrado
+  - Microssegmentacao
+  - Zero Trust Network Access (ZTNA)
+  - SASE
+  - Network Access Control (NAC)
+
+### Seguranca de Software e Aplicacoes
+- **Vulnerabilidades de Memoria**
+  - Buffer overflow (stack e heap)
+  - Use-after-free
+  - Double free
+  - Integer overflow
+  - Format string
+  - Out-of-bounds read/write
+  - Dangling pointers
+- **Injecao de Codigo**
+  - SQL injection
+  - Command injection
+  - LDAP injection
+  - XML injection e XXE
+  - Desserializacao insegura
+  - Template injection
+- **Praticas de Codificacao Segura**
+  - Validacao de entrada
+  - Sanitizacao
+  - Output encoding
+  - Principios de secure coding
+  - Diretrizes CERT e OWASP
+- **Protecoes e Mitigacoes de Execucao**
+  - ASLR
+  - DEP / NX
+  - Stack canaries
+  - Control-Flow Integrity (CFI)
+  - Sandboxing
+  - RELRO
+  - Pointer authentication
+- **Ciclo de Vida de Desenvolvimento Seguro**
+  - Secure SDLC
+  - DevSecOps
+  - Threat modeling no design
+  - Security testing
+  - Code review de seguranca
+  - Security gates
+- **Analise de Codigo e Testes de Seguranca**
+  - SAST
+  - DAST
+  - IAST
+  - Software Composition Analysis (SCA)
+  - Fuzzing
+  - Symbolic execution
+  - Taint analysis
+- **Seguranca da Cadeia de Suprimentos de Software**
+  - Gestao de dependencias
+  - SBOM
+  - Ataques a supply chain
+  - Assinatura de codigo
+  - SLSA
+  - Reproducible builds
+  - Sigstore
+- **Gestao de Vulnerabilidades**
+  - CVE
+  - CVSS
+  - CWE
+  - Divulgacao responsavel
+  - Patch management
+  - Bug bounty
+  - Zero-day
+
+### Seguranca Web
+- **Vulnerabilidades Web (OWASP Top 10)**
+  - XSS (refletido, armazenado, DOM)
+  - CSRF
+  - SSRF
+  - Broken access control / IDOR
+  - Broken authentication
+  - Security misconfiguration
+  - Injecao
+- **Seguranca de Sessao e Cookies**
+  - Cookies seguros e HttpOnly
+  - Atributo SameSite
+  - Session fixation
+  - Tokens de sessao
+  - CORS
+- **Controles de Seguranca do Navegador**
+  - Content Security Policy (CSP)
+  - Same-origin policy
+  - HSTS
+  - Subresource Integrity (SRI)
+  - Cabecalhos de seguranca HTTP
+- **Seguranca de APIs**
+  - OWASP API Security Top 10
+  - Rate limiting
+  - Autenticacao de API
+  - Seguranca GraphQL
+  - Seguranca REST
+  - Mass assignment
+- **Ataques do Lado do Cliente**
+  - Clickjacking
+  - DOM clobbering
+  - Prototype pollution
+  - Supply chain de JavaScript
+  - Magecart / web skimming
+
+### Seguranca de Sistemas Operacionais
+- **Mecanismos de Protecao do SO**
+  - Aneis de protecao
+  - Modo kernel e usuario
+  - Isolamento de processos
+  - Protecao de memoria
+  - Seguranca de sistema de arquivos
+- **Controle de Acesso no SO**
+  - Permissoes de arquivo
+  - SELinux
+  - AppArmor
+  - Linux capabilities
+  - Windows ACL
+  - Mandatory Integrity Control
+- **Seguranca de Kernel**
+  - Vulnerabilidades de kernel
+  - Escalacao de privilegio
+  - Rootkits
+  - Linux Security Modules (LSM)
+  - Kernel hardening
+  - eBPF security
+- **Boot Seguro e Integridade**
+  - Secure Boot
+  - Measured Boot
+  - TPM
+  - Trusted computing
+  - Remote attestation
+  - Seguranca UEFI
+- **Virtualizacao e Conteineres**
+  - Seguranca de hypervisor
+  - Isolamento de VM
+  - VM escape
+  - Seguranca de conteineres (Docker)
+  - Kubernetes security
+  - Namespaces e cgroups
+  - Seccomp
+  - gVisor
+- **Endurecimento (Hardening)**
+  - Baselines de seguranca
+  - CIS Benchmarks
+  - Reducao de superficie de ataque
+  - Configuracao segura
+  - Gestao de patches do SO
+
+### Seguranca de Hardware
+- **Ataques de Canal Lateral**
+  - Analise de temporizacao
+  - Analise de consumo de energia (SPA/DPA)
+  - Analise eletromagnetica
+  - Ataques acusticos
+  - Cache timing attacks
+- **Ataques Microarquiteturais**
+  - Spectre
+  - Meltdown
+  - Rowhammer
+  - Execucao especulativa
+  - Flush+Reload
+  - Prime+Probe
+  - Zombieload
+- **Modulos de Seguranca de Hardware**
+  - HSM
+  - TPM
+  - Secure Element
+  - Trusted Execution Environment (TEE)
+  - ARM TrustZone
+  - Intel SGX
+  - AMD SEV
+- **Ataques Fisicos e Injecao de Falhas**
+  - Fault injection
+  - Clock e voltage glitching
+  - Ataques de sonda (probing)
+  - Decapsulacao
+  - Ataques invasivos e nao-invasivos
+- **Confianca e Cadeia de Suprimentos de Hardware**
+  - Physically Unclonable Functions (PUF)
+  - Trojans de hardware
+  - Deteccao de contrafacao
+  - Engenharia reversa de hardware
+  - Confianca na fabricacao de chips
+- **Seguranca de Sistemas Embarcados e IoT**
+  - Seguranca de firmware
+  - Portas de debug (JTAG)
+  - Seguranca de dispositivos IoT
+  - Seguranca automotiva (CAN bus)
+  - Seguranca ICS/SCADA
+
+### Analise de Malware
+- **Tipos de Malware**
+  - Virus
+  - Worms
+  - Trojans
+  - Ransomware
+  - Spyware
+  - Rootkits
+  - Bootkits
+  - Keyloggers
+  - Botnets
+  - Fileless malware
+  - Wipers
+- **Analise Estatica**
+  - Desmontagem (disassembly)
+  - Descompilacao
+  - Analise de strings
+  - Analise de PE e ELF
+  - Identificacao de packers
+  - Regras YARA
+- **Analise Dinamica**
+  - Sandboxing
+  - Analise comportamental
+  - Monitoramento de chamadas de API
+  - Analise de trafego de rede
+  - Debugging
+- **Tecnicas de Evasao**
+  - Ofuscacao
+  - Empacotamento (packing)
+  - Polimorfismo
+  - Metamorfismo
+  - Anti-debugging
+  - Anti-VM
+  - Living off the land
+- **Engenharia Reversa**
+  - IDA Pro
+  - Ghidra
+  - Debuggers (x64dbg, GDB)
+  - Deofuscacao
+  - Unpacking
+  - Analise de codigo binario
+- **Inteligencia de Ameacas de Malware**
+  - Indicadores de comprometimento (IOCs)
+  - Familias de malware
+  - Atribuicao
+  - MITRE ATT&CK
+  - Threat hunting
+
+### Seguranca Ofensiva (Pentest e Exploracao)
+- **Metodologia de Teste de Penetracao**
+  - Reconhecimento
+  - Enumeracao
+  - Exploracao
+  - Pos-exploracao
+  - Escalacao de privilegios
+  - Movimento lateral
+  - Exfiltracao
+  - Relatorio
+  - PTES e OSSTMM
+- **Reconhecimento e Coleta de Informacoes**
+  - OSINT
+  - Footprinting
+  - Varredura de portas (Nmap)
+  - Enumeracao de servicos
+  - Fingerprinting
+  - Google dorking
+- **Desenvolvimento de Exploits**
+  - Shellcode
+  - Return-Oriented Programming (ROP)
+  - Bypass de mitigacoes
+  - Heap spraying
+  - Exploracao de buffer overflow
+  - Exploracao de use-after-free
+- **Frameworks e Ferramentas Ofensivas**
+  - Metasploit
+  - Cobalt Strike
+  - Burp Suite
+  - C2 frameworks
+  - Empire
+  - Sliver
+- **Engenharia Social**
+  - Phishing
+  - Spear phishing
+  - Pretexting
+  - Baiting
+  - Vishing
+  - Engenharia social fisica
+- **Red Teaming e Simulacao de Adversario**
+  - Red team vs blue team
+  - Purple teaming
+  - Adversary emulation
+  - TTPs
+  - Assumed breach
+  - Breach and attack simulation
+- **Testes Especializados**
+  - Web app pentest
+  - Mobile pentest
+  - Cloud pentest
+  - Wireless pentest
+  - Ataques a Active Directory (Kerberoasting, Pass-the-Hash, Golden Ticket)
+
+### Seguranca Defensiva e Resposta a Incidentes
+- **Operacoes de Seguranca (SOC)**
+  - SIEM
+  - SOAR
+  - Monitoramento continuo
+  - Correlacao de eventos
+  - Gestao de logs
+  - Blue teaming
+- **Deteccao de Ameacas**
+  - Threat hunting
+  - Deteccao de anomalias
+  - User and Entity Behavior Analytics (UEBA)
+  - EDR / XDR
+  - Detection engineering
+  - Regras Sigma
+- **Resposta a Incidentes**
+  - Ciclo de vida de IR (NIST)
+  - Preparacao
+  - Identificacao
+  - Contencao
+  - Erradicacao
+  - Recuperacao
+  - Licoes aprendidas
+  - Playbooks
+  - CSIRT / CERT
+- **Inteligencia de Ameacas (CTI)**
+  - Cyber Kill Chain
+  - MITRE ATT&CK
+  - Diamond Model
+  - STIX / TAXII
+  - Feeds de inteligencia
+  - Atribuicao
+- **Resiliencia e Continuidade**
+  - Backup e recuperacao
+  - Disaster recovery
+  - Business continuity
+  - Recuperacao de ransomware
+  - Deception technology
+
+### Forense Digital
+- **Fundamentos Forenses**
+  - Cadeia de custodia
+  - Aquisicao de evidencias
+  - Preservacao
+  - Ordem de volatilidade
+  - Principio de troca de Locard
+  - Admissibilidade legal
+- **Forense de Disco e Sistema de Arquivos**
+  - Imaging (dd, E01)
+  - Analise de NTFS, ext4 e FAT
+  - File carving
+  - Slack space
+  - Analise de timeline
+  - Recuperacao de arquivos apagados
+- **Forense de Memoria**
+  - Aquisicao de RAM
+  - Volatility Framework
+  - Analise de processos
+  - Extracao de artefatos
+  - Deteccao de malware em memoria
+- **Forense de Rede**
+  - Captura de pacotes
+  - Analise de logs
+  - Reconstrucao de sessoes
+  - Analise de fluxo de rede
+- **Forense Movel e em Nuvem**
+  - Extracao de dispositivos moveis
+  - Analise de aplicativos
+  - Cloud forensics
+  - Forense de IoT
+- **Anti-forense e Contra-medidas**
+  - Data wiping
+  - Esteganografia
+  - Ofuscacao de artefatos
+  - Deteccao de anti-forense
+
+### Privacidade e Protecao de Dados
+- **Tecnologias de Aprimoramento de Privacidade (PETs)**
+  - Anonimizacao
+  - Pseudonimizacao
+  - k-anonimato
+  - l-diversidade
+  - t-proximidade
+  - Dados sinteticos
+  - Minimizacao de dados
+- **Privacidade Diferencial**
+  - Mecanismo de Laplace
+  - Mecanismo exponencial
+  - Orcamento de privacidade (epsilon)
+  - DP local vs global
+  - DP em aprendizado de maquina
+- **Anonimato em Comunicacoes**
+  - Tor
+  - Redes mix
+  - Onion routing
+  - Comunicacao anonima
+  - Resistencia a analise de trafego
+- **Regulacao e Conformidade de Privacidade**
+  - LGPD
+  - GDPR
+  - CCPA
+  - HIPAA
+  - Direitos do titular de dados
+  - DPO
+  - DPIA
+  - Privacy by design
+- **Rastreamento e Privacidade Web**
+  - Cookies de rastreamento
+  - Browser fingerprinting
+  - Gestao de consentimento
+  - Privacidade em publicidade
+  - Cross-site tracking
+- **Privacidade em Aprendizado de Maquina**
+  - Federated learning
+  - Ataques de inferencia de membros
+  - Ataques de inversao de modelo
+  - Machine unlearning
+  - Privacy-preserving ML
+
+### Seguranca de Blockchain e Criptomoedas
+- **Fundamentos de Blockchain**
+  - Livro-razao distribuido
+  - Arvores de Merkle
+  - Imutabilidade
+  - Redes peer-to-peer
+  - Estrutura de blocos
+- **Mecanismos de Consenso**
+  - Proof of Work
+  - Proof of Stake
+  - PBFT
+  - Ataque de 51%
+  - Nothing-at-stake
+  - Long-range attacks
+  - Selfish mining
+- **Seguranca de Contratos Inteligentes**
+  - Reentrancy
+  - Integer overflow em Solidity
+  - Front-running
+  - Flash loan attacks
+  - Auditoria de smart contracts
+  - Verificacao formal
+- **Criptomoedas e Carteiras**
+  - Seguranca de carteiras
+  - Chaves privadas
+  - Cold e hot wallets
+  - Multisig
+  - HD wallets (BIP32)
+  - Custodia
+- **Privacidade em Blockchain**
+  - Monero
+  - Zcash
+  - Provas zk
+  - Mixers e tumblers
+  - Confidential transactions
+  - Ring signatures
+- **DeFi e Vetores de Ataque**
+  - Rug pulls
+  - Manipulacao de oraculos
+  - MEV (Maximal Extractable Value)
+  - Bridge hacks
+  - Governance attacks
+
+### Seguranca em Nuvem
+- **Modelo de Responsabilidade Compartilhada**
+  - Seguranca em IaaS
+  - Seguranca em PaaS
+  - Seguranca em SaaS
+  - Fronteiras de responsabilidade
+- **Identidade e Acesso na Nuvem**
+  - Cloud IAM
+  - Politicas e roles
+  - Federacao de identidade
+  - Least privilege na nuvem
+  - Gestao de permissoes (CIEM)
+- **Postura e Configuracao de Seguranca**
+  - Cloud Security Posture Management (CSPM)
+  - Misconfigurations
+  - Buckets de armazenamento expostos
+  - Infrastructure as Code security
+- **Seguranca de Cargas de Trabalho**
+  - Cloud Workload Protection (CWPP)
+  - Seguranca de conteineres
+  - Serverless security
+  - Kubernetes na nuvem
+- **Protecao de Dados na Nuvem**
+  - Cifracao em repouso e em transito
+  - Key Management Service (KMS)
+  - BYOK e HYOK
+  - Confidential computing
+- **Arquitetura e Conformidade em Nuvem**
+  - Zero Trust na nuvem
+  - CASB
+  - SASE
+  - Multi-cloud security
+  - SOC 2 e ISO 27001
+
+### Seguranca de Inteligencia Artificial e Aprendizado de Maquina
+- **Aprendizado de Maquina Adversarial**
+  - Exemplos adversariais
+  - Ataques de evasao
+  - Perturbacoes adversariais
+  - Ataques de transferencia
+  - Ataques em caixa-branca e caixa-preta
+- **Ataques a Modelos**
+  - Data poisoning
+  - Backdoor attacks
+  - Model extraction
+  - Model inversion
+  - Membership inference
+- **Seguranca de Modelos de Linguagem (LLMs)**
+  - Prompt injection
+  - Jailbreaking
+  - Vazamento de dados
+  - Seguranca de RAG
+  - Guardrails
+  - Envenenamento de treinamento
+- **Defesa e Robustez**
+  - Adversarial training
+  - Deteccao de exemplos adversariais
+  - Robustez certificada
+  - Model watermarking
+- **IA Aplicada a Seguranca**
+  - Deteccao de intrusao com ML
+  - Deteccao de malware com IA
+  - Automacao de SOC
+  - Deteccao de fraude
+
+### Modelagem de Ameacas e Gestao de Riscos
+- **Metodologias de Modelagem de Ameacas**
+  - STRIDE
+  - DREAD
+  - PASTA
+  - Attack trees
+  - LINDDUN (privacidade)
+  - OCTAVE
+  - Trike
+- **Analise de Superficie de Ataque**
+  - Attack surface mapping
+  - Entry points
+  - Trust boundaries
+  - Data flow diagrams
+  - Kill chain analysis
+- **Gestao de Riscos**
+  - Avaliacao de riscos
+  - Analise qualitativa e quantitativa
+  - Apetite ao risco
+  - Tratamento de riscos
+  - Risk register
+  - Analise de impacto
+- **Frameworks de Seguranca**
+  - NIST Cybersecurity Framework
+  - ISO 27001 e 27002
+  - CIS Controls
+  - MITRE ATT&CK
+  - NIST 800-53
+- **Metricas e Avaliacao de Maturidade**
+  - KPIs de seguranca
+  - Modelos de maturidade
+  - Security posture assessment
+  - Benchmarking
+
+### Governanca, Risco e Conformidade (GRC)
+- **Governanca de Seguranca**
+  - Politicas de seguranca
+  - Padroes e procedimentos
+  - Papel do CISO
+  - Comites de seguranca
+  - Cultura de seguranca
+- **Conformidade e Regulacao**
+  - PCI DSS
+  - SOC 2
+  - ISO 27001
+  - HIPAA
+  - LGPD e GDPR
+  - Auditoria de seguranca
+  - NIS2
+- **Gestao de Riscos de Terceiros**
+  - Third-party risk management
+  - Supply chain risk
+  - Vendor assessment
+  - Contratos e SLAs de seguranca
+- **Conscientizacao e Treinamento**
+  - Security awareness
+  - Simulacoes de phishing
+  - Treinamento de usuarios
+  - Programas de cultura de seguranca
+
+## 14. Ciência de Dados, Recuperação de Informação e Analítica
+
+### Fundamentos e Processo de Ciência de Dados
+- **Pipeline e Ciclo de Vida de Ciência de Dados**
+  - Definição e formulação do problema
+  - Metodologia KDD (Knowledge Discovery in Databases)
+  - Metodologia CRISP-DM
+  - Metodologia SEMMA
+  - Team Data Science Process (TDSP)
+  - Formulação de hipóteses
+  - Coleta de requisitos analíticos
+  - Iteração e refinamento de modelos
+  - Entrega e comunicação de resultados
+  - Reprodutibilidade e replicabilidade
+  - Documentação de experimentos
+- **Tipos de Analítica**
+  - Analítica descritiva
+  - Analítica diagnóstica
+  - Analítica preditiva
+  - Analítica prescritiva
+  - Analítica exploratória
+  - Analítica em tempo real (streaming analytics)
+  - Self-service analytics
+  - Augmented analytics
+- **Papéis e Competências**
+  - Cientista de dados
+  - Engenheiro de dados
+  - Analista de dados
+  - Engenheiro de machine learning
+  - Analytics engineer
+  - Data steward
+  - Citizen data scientist
+  - Pensamento computacional e estatístico
+- **Ambientes e Ferramentas**
+  - Notebooks e computação literária (Jupyter)
+  - Ecossistema Python (pandas, NumPy, SciPy)
+  - Ambientes R e tidyverse
+  - Controle de versão de código e dados
+  - Gerenciamento de ambientes e dependências
+  - Computação em nuvem para analítica
+  - Workflows reprodutíveis
+
+### Coleta, Ingestão e Aquisição de Dados
+- **Fontes de Dados**
+  - Dados estruturados
+  - Dados semiestruturados
+  - Dados não estruturados
+  - Bancos de dados relacionais
+  - Bancos NoSQL
+  - APIs de dados (REST, GraphQL)
+  - Dados abertos (open data)
+  - Dados de sensores e IoT
+  - Dados de logs e telemetria
+  - Dados geoespaciais
+- **Web Scraping e Crawling**
+  - Rastreamento (crawling)
+  - Extração (scraping)
+  - Parsing de HTML e DOM
+  - Consumo de APIs
+  - Paginação e rate limiting
+  - robots.txt e etiqueta de coleta
+  - Extração de dados de PDFs e documentos
+  - Renderização de conteúdo dinâmico
+- **Ingestão de Dados**
+  - Ingestão em lote (batch)
+  - Ingestão em streaming
+  - Change Data Capture (CDC)
+  - Conectores e integração de fontes
+  - Mensageria e filas (message brokers)
+  - Micro-batching
+- **Amostragem e Anotação**
+  - Amostragem probabilística
+  - Amostragem estratificada
+  - Amostragem por conveniência
+  - Reservoir sampling
+  - Coleta por survey e questionários
+  - Rotulagem e anotação de dados
+  - Crowdsourcing de dados
+  - Active learning para rotulagem
+
+### Limpeza e Preparação de Dados (Data Wrangling)
+- **Qualidade de Dados**
+  - Dimensões de qualidade
+  - Completude
+  - Consistência
+  - Acurácia
+  - Validade
+  - Perfilamento de dados (data profiling)
+  - Detecção de anomalias em dados
+- **Tratamento de Dados Faltantes**
+  - Mecanismos MCAR, MAR e MNAR
+  - Imputação por média, mediana e moda
+  - Imputação por KNN
+  - Imputação múltipla
+  - Deleção listwise e pairwise
+  - Interpolação
+  - Indicadores de ausência
+- **Limpeza e Padronização**
+  - Deduplicação
+  - Resolução de entidades (record linkage)
+  - Padronização de formatos
+  - Normalização de texto
+  - Tratamento de outliers
+  - Redução de ruído
+  - Validação de esquema
+- **Transformação de Dados**
+  - Normalização e padronização (scaling)
+  - Discretização (binning)
+  - Codificação de variáveis categóricas
+  - One-hot encoding
+  - Target e frequency encoding
+  - Transformações logarítmicas
+  - Box-Cox e Yeo-Johnson
+- **Engenharia de Atributos (Feature Engineering)**
+  - Criação de atributos
+  - Extração de atributos
+  - Seleção de atributos (feature selection)
+  - Feature scaling
+  - Feature crossing
+  - Atributos temporais
+  - Feature stores
+  - Redução de dimensionalidade
+- **Integração de Dados**
+  - ETL
+  - ELT
+  - Junção (join) de fontes
+  - Schema matching
+  - Reconciliação de dados
+  - Data fusion
+
+### Análise Exploratória de Dados (EDA)
+- **Estatística Descritiva**
+  - Medidas de tendência central
+  - Medidas de dispersão
+  - Quartis e percentis
+  - Assimetria (skewness)
+  - Curtose
+  - Tabelas de frequência
+- **Análise Univariada**
+  - Distribuições de frequência
+  - Histogramas
+  - Box plots
+  - Estimativa de densidade (KDE)
+  - Detecção de outliers univariada
+- **Análise Bivariada e Multivariada**
+  - Correlação de Pearson
+  - Correlação de Spearman
+  - Correlação de Kendall
+  - Tabelas de contingência
+  - Scatter plots e matrizes de dispersão
+  - Matrizes de correlação
+  - PCA exploratória
+- **Detecção de Padrões**
+  - Identificação de tendências
+  - Sazonalidade
+  - Agrupamentos visuais
+  - Detecção exploratória de anomalias
+
+### Estatística Aplicada e Inferência
+- **Probabilidade**
+  - Variáveis aleatórias
+  - Distribuições de probabilidade
+  - Distribuição normal
+  - Distribuição binomial
+  - Distribuição de Poisson
+  - Teorema do limite central
+  - Lei dos grandes números
+- **Inferência Estatística**
+  - Estimação pontual
+  - Intervalos de confiança
+  - Estimação por máxima verossimilhança
+  - Erro padrão
+  - Teorema de Bayes
+  - Propriedades de estimadores
+- **Testes de Hipóteses**
+  - Hipótese nula e alternativa
+  - Erros Tipo I e Tipo II
+  - Valor-p (p-value)
+  - Poder estatístico
+  - Teste t
+  - Teste qui-quadrado
+  - ANOVA
+  - Testes não paramétricos (Mann-Whitney, Wilcoxon, Kruskal-Wallis)
+  - Correção para múltiplas comparações (Bonferroni, FDR)
+- **Regressão e Modelagem Estatística**
+  - Regressão linear simples
+  - Regressão linear múltipla
+  - Regressão logística
+  - Diagnóstico de resíduos
+  - Multicolinearidade
+  - Regularização (Ridge, Lasso, Elastic Net)
+  - Modelos lineares generalizados (GLM)
+- **Estatística Bayesiana**
+  - Distribuições a priori e a posteriori
+  - Inferência bayesiana
+  - MCMC
+  - Modelagem hierárquica bayesiana
+  - Fatores de Bayes
+- **Métodos de Reamostragem**
+  - Bootstrap
+  - Jackknife
+  - Validação cruzada
+  - Testes de permutação
+
+### Visualização de Dados e Analítica Visual
+- **Fundamentos de Visualização**
+  - Princípios de percepção visual
+  - Canais visuais (posição, cor, tamanho, forma)
+  - Gramática de gráficos (grammar of graphics)
+  - Taxonomia de tarefas visuais
+  - Codificação visual de dados
+  - Preattentive attributes
+- **Tipos de Gráficos**
+  - Gráficos de barras
+  - Gráficos de linhas
+  - Scatter plots
+  - Heatmaps
+  - Treemaps
+  - Small multiples
+  - Coordenadas paralelas
+  - Gráficos de área e de fluxo
+- **Visualização Multidimensional**
+  - Redução de dimensionalidade para visualização (t-SNE, UMAP)
+  - Projeções e embeddings
+  - Visualização de dados de alta dimensionalidade
+- **Dashboards e Storytelling**
+  - Design de dashboards
+  - Storytelling com dados
+  - Visualização interativa
+  - Drill-down e filtragem
+  - Narrativas orientadas a dados
+- **Analítica Visual (Visual Analytics)**
+  - Interação humano-dados
+  - Brushing and linking
+  - Visualização de incerteza
+  - Exploração visual iterativa
+- **Ferramentas e Bibliotecas**
+  - Bibliotecas de plotagem (matplotlib, ggplot2, D3.js)
+  - Ferramentas de BI (Tableau, Power BI)
+  - Visualização web
+  - Visualização geoespacial
+
+### Mineração de Dados (Data Mining)
+- **Fundamentos de Data Mining**
+  - Processo KDD
+  - Tarefas de mineração
+  - Padrões interessantes e métricas de interesse
+  - Escalabilidade de algoritmos
+- **Regras de Associação**
+  - Itemsets frequentes
+  - Algoritmo Apriori
+  - Algoritmo FP-Growth
+  - Suporte e confiança
+  - Lift
+  - Market basket analysis
+  - Mineração de padrões sequenciais
+- **Classificação**
+  - Árvores de decisão
+  - Naive Bayes
+  - k-Nearest Neighbors
+  - Regras de classificação
+  - Avaliação de classificadores
+- **Agrupamento (Clustering)**
+  - k-Means
+  - Clustering hierárquico
+  - DBSCAN
+  - Clustering baseado em densidade
+  - Clustering espectral
+  - Modelos de mistura gaussiana
+  - Avaliação de clusters (silhueta, índice de Davies-Bouldin)
+- **Detecção de Anomalias**
+  - Outliers globais e locais
+  - Métodos baseados em distância
+  - Isolation Forest
+  - Local Outlier Factor (LOF)
+  - Detecção de novidades (novelty detection)
+- **Mineração Avançada de Padrões**
+  - Padrões frequentes
+  - Mineração de grafos
+  - Mineração de fluxos de dados (stream mining)
+  - Mineração espaço-temporal
+
+### Mineração de Texto (Text Mining)
+- **Pré-processamento de Texto**
+  - Tokenização
+  - Remoção de stopwords
+  - Stemming
+  - Lematização
+  - Normalização de texto
+  - N-gramas
+- **Representação de Texto**
+  - Bag-of-words
+  - TF-IDF
+  - Word embeddings (Word2Vec, GloVe)
+  - Embeddings contextuais
+  - Modelo de espaço vetorial
+- **Análise de Texto**
+  - Classificação de texto
+  - Clustering de documentos
+  - Modelagem de tópicos (LDA, NMF)
+  - Extração de palavras-chave
+  - Reconhecimento de entidades em texto
+- **Mineração de Opinião e Sentimento**
+  - Análise de sentimento
+  - Mineração de opinião
+  - Detecção de emoções
+  - Aspect-based sentiment analysis
+  - Análise de polaridade
+- **Aplicações de Mineração de Texto**
+  - Sumarização automática
+  - Detecção de plágio
+  - Mineração de reviews
+  - Análise de mídias sociais
+  - Detecção de spam
+
+### Processamento de Linguagem Natural Aplicado
+- **Tarefas Fundamentais de PLN**
+  - Part-of-speech tagging
+  - Named Entity Recognition (NER)
+  - Análise sintática (parsing)
+  - Resolução de correferência
+  - Word sense disambiguation
+  - Extração de relações
+- **Modelos de Linguagem**
+  - Modelos n-grama
+  - Modelos neurais de linguagem
+  - Transformers
+  - Modelos pré-treinados (BERT, GPT)
+  - Fine-tuning
+  - Large Language Models (LLMs)
+- **Aplicações de PLN**
+  - Tradução automática
+  - Question answering
+  - Chatbots e agentes conversacionais
+  - Sumarização
+  - Reconhecimento de intenção
+  - Extração de informação
+- **Embeddings e Busca Semântica**
+  - Sentence embeddings
+  - Embeddings contextuais
+  - Busca semântica
+  - Retrieval-Augmented Generation (RAG)
+  - Bancos de dados vetoriais
+
+### Recuperação de Informação e Motores de Busca
+- **Modelos de Recuperação**
+  - Modelo booleano
+  - Modelo de espaço vetorial
+  - Modelo probabilístico (BM25)
+  - Modelos de linguagem para RI
+  - Recuperação neural (dense retrieval)
+- **Indexação**
+  - Índice invertido
+  - Compressão de índice
+  - Construção de índice
+  - Índices distribuídos
+  - Estruturas de dados para busca
+- **Processamento de Consultas**
+  - Parsing de consultas
+  - Expansão de consultas
+  - Relevance feedback
+  - Query understanding
+  - Autocompletar e sugestão de consultas
+- **Ranqueamento (Ranking)**
+  - Funções de ranking
+  - TF-IDF
+  - BM25
+  - Learning to Rank
+  - PageRank
+  - HITS
+  - Ranqueamento neural
+- **Avaliação de Recuperação de Informação**
+  - Precisão e revocação (recall)
+  - F-measure
+  - Mean Average Precision (MAP)
+  - NDCG
+  - Mean Reciprocal Rank (MRR)
+  - Coleções de teste (TREC)
+  - Julgamentos de relevância
+- **Motores de Busca Web**
+  - Arquitetura de motores de busca
+  - Web crawling
+  - Análise de links
+  - Busca vertical
+  - Busca federada
+  - Otimização para motores de busca (SEO)
+- **Busca Semântica e Vetorial**
+  - Recuperação densa (dense retrieval)
+  - Embeddings vetoriais
+  - Busca por similaridade aproximada (ANN)
+  - Bancos de dados vetoriais
+  - Reranking híbrido
+- **Recuperação Multimídia**
+  - Recuperação de imagens
+  - Recuperação de vídeo
+  - Busca cross-modal
+  - Recuperação baseada em conteúdo (CBIR)
+
+### Sistemas de Recomendação
+- **Filtragem Colaborativa**
+  - Filtragem baseada em usuário
+  - Filtragem baseada em item
+  - Fatoração de matrizes
+  - SVD
+  - Alternating Least Squares (ALS)
+  - Modelos de vizinhança
+- **Filtragem Baseada em Conteúdo**
+  - Perfis de item
+  - Perfis de usuário
+  - Recomendação baseada em atributos
+  - Similaridade de conteúdo
+- **Abordagens Híbridas e Neurais**
+  - Sistemas híbridos
+  - Neural collaborative filtering
+  - Recomendação com deep learning
+  - Recomendação sequencial
+  - Session-based recommendation
+- **Desafios em Recomendação**
+  - Cold start
+  - Esparsidade de dados
+  - Escalabilidade
+  - Diversidade e novidade
+  - Serendipidade
+  - Filter bubble
+- **Avaliação de Recomendadores**
+  - Métricas de acurácia
+  - Métricas de ranking
+  - Métricas de cobertura
+  - Avaliação online e offline
+  - A/B testing de recomendações
+- **Aplicações**
+  - Recomendação de produtos
+  - Recomendação de conteúdo
+  - Recomendação contextual
+  - Recomendação em tempo real
+
+### Análise de Redes e Redes Sociais
+- **Fundamentos de Redes**
+  - Teoria dos grafos aplicada
+  - Representação de redes
+  - Redes dirigidas e não dirigidas
+  - Redes ponderadas
+  - Redes bipartidas
+  - Redes multiplex
+- **Métricas de Rede**
+  - Centralidade de grau
+  - Centralidade de intermediação (betweenness)
+  - Centralidade de proximidade (closeness)
+  - Centralidade de autovetor (eigenvector)
+  - PageRank
+  - Coeficiente de clustering
+  - Densidade de rede
+- **Estrutura de Comunidades**
+  - Detecção de comunidades
+  - Modularidade
+  - Algoritmo de Louvain
+  - Particionamento de grafos
+  - Comunidades sobrepostas
+- **Modelos de Rede**
+  - Redes de mundo pequeno (small-world)
+  - Redes livres de escala (scale-free)
+  - Modelo de Erdős–Rényi
+  - Modelo Barabási–Albert
+  - Preferential attachment
+- **Dinâmica em Redes**
+  - Difusão de informação
+  - Modelos de contágio
+  - Análise de influência
+  - Maximização de influência
+  - Propagação viral
+  - Redes dinâmicas e temporais
+- **Análise de Mídias Sociais**
+  - Social media analytics
+  - Análise de sentimento em redes
+  - Detecção de bots
+  - Detecção de fake news
+  - Análise de engajamento
+  - Grafos sociais
+- **Predição em Redes**
+  - Link prediction
+  - Recomendação de conexões
+  - Classificação de nós
+  - Graph embeddings
+
+### Aprendizado de Máquina Aplicado
+- **Aprendizado Supervisionado Aplicado**
+  - Pipelines de classificação
+  - Pipelines de regressão
+  - Random Forest
+  - Gradient Boosting (XGBoost, LightGBM)
+  - Support Vector Machines
+  - Redes neurais aplicadas
+- **Aprendizado Não Supervisionado Aplicado**
+  - Clustering aplicado
+  - Redução de dimensionalidade (PCA, t-SNE, UMAP)
+  - Detecção de anomalias
+  - Regras de associação
+- **Seleção e Avaliação de Modelos**
+  - Validação cruzada
+  - Hold-out
+  - Métricas de classificação (acurácia, precisão, recall, F1, AUC-ROC)
+  - Métricas de regressão (RMSE, MAE, R²)
+  - Matriz de confusão
+  - Curvas ROC e Precision-Recall
+- **Otimização de Hiperparâmetros**
+  - Grid search
+  - Random search
+  - Otimização bayesiana
+  - AutoML
+- **Generalização e Regularização**
+  - Bias-variance tradeoff
+  - Overfitting e underfitting
+  - Regularização
+  - Early stopping
+  - Data augmentation
+  - Curvas de aprendizado
+- **Dados Desbalanceados**
+  - Oversampling
+  - Undersampling
+  - SMOTE
+  - Ajuste de pesos de classe
+  - Métricas para dados desbalanceados
+- **Interpretabilidade de Modelos**
+  - Feature importance
+  - SHAP
+  - LIME
+  - Partial dependence plots
+  - Explainable AI (XAI)
+- **Deep Learning Aplicado**
+  - Redes convolucionais (CNN)
+  - Redes recorrentes (RNN, LSTM)
+  - Transfer learning
+  - Fine-tuning de modelos pré-treinados
+
+### Analítica Preditiva e Prescritiva
+- **Modelagem Preditiva**
+  - Scoring e propensão
+  - Predição de churn
+  - Análise de sobrevivência
+  - Predição de demanda
+  - Análise de risco de crédito
+  - Uplift modeling
+- **Séries Temporais e Forecasting**
+  - Decomposição de séries temporais
+  - Modelos ARIMA e SARIMA
+  - Suavização exponencial
+  - Modelos de estado-espaço
+  - Prophet
+  - Forecasting com deep learning (LSTM)
+  - Detecção de anomalias temporais
+- **Analítica Prescritiva**
+  - Otimização
+  - Programação linear
+  - Programação inteira
+  - Otimização de decisões
+  - Simulação (Monte Carlo)
+  - Análise de cenários (what-if)
+- **Aprendizado por Reforço para Decisão**
+  - Multi-armed bandits
+  - Contextual bandits
+  - Otimização de políticas
+  - Otimização sequencial de decisões
+- **Aplicações de Negócio**
+  - Previsão de vendas
+  - Gestão de risco
+  - Precificação dinâmica
+  - Otimização de estoque
+  - Manutenção preditiva
+
+### Big Data Analytics
+- **Fundamentos de Big Data**
+  - Os 5 Vs (volume, velocidade, variedade, veracidade, valor)
+  - Escalabilidade horizontal
+  - Computação distribuída
+  - Paralelismo de dados
+- **Processamento em Lote Distribuído**
+  - MapReduce
+  - Apache Hadoop
+  - HDFS
+  - Apache Spark
+  - Resilient Distributed Datasets (RDDs)
+  - Processamento em memória
+- **Processamento em Streaming**
+  - Stream processing
+  - Apache Kafka
+  - Apache Flink
+  - Spark Streaming
+  - Windowing
+  - Event-time processing
+  - Processamento de eventos complexos (CEP)
+- **Armazenamento em Larga Escala**
+  - Bancos NoSQL
+  - Bancos colunares
+  - Data lakes
+  - Sistemas de arquivos distribuídos
+  - Object storage
+- **Algoritmos para Big Data**
+  - Algoritmos de streaming
+  - Bloom filters
+  - Count-Min Sketch
+  - HyperLogLog
+  - Amostragem em larga escala
+  - Aproximação de consultas
+- **Analítica Escalável**
+  - Machine learning distribuído
+  - Spark MLlib
+  - Consultas interativas em larga escala
+  - Analítica em memória
+
+### Engenharia de Dados
+- **Arquitetura de Dados**
+  - Data warehouse
+  - Data lake
+  - Data lakehouse
+  - Data mesh
+  - Arquitetura Lambda
+  - Arquitetura Kappa
+  - Modern data stack
+- **Modelagem de Dados Analítica**
+  - Modelagem dimensional
+  - Esquema estrela
+  - Esquema floco de neve
+  - Tabelas fato e dimensão
+  - Slowly changing dimensions
+  - Data Vault
+  - Normalização e desnormalização
+- **Pipelines de Dados**
+  - ETL
+  - ELT
+  - Orquestração de pipelines (Airflow, Dagster)
+  - DAGs
+  - Agendamento de jobs
+  - Idempotência
+  - Backfilling
+- **Data Warehousing e OLAP**
+  - OLAP
+  - Cubos de dados
+  - Operações OLAP (roll-up, drill-down, slice, dice)
+  - Data marts
+  - Bancos analíticos colunares
+- **Qualidade e Observabilidade de Dados**
+  - Data quality testing
+  - Data observability
+  - Data lineage
+  - Contratos de dados (data contracts)
+  - Monitoramento de pipelines
+- **Governança e Catálogo**
+  - Catálogo de dados
+  - Gestão de metadados
+  - Master data management
+  - Classificação de dados
+  - Data stewardship
+- **Ferramentas e Formatos Modernos**
+  - dbt (transformação)
+  - Feature stores
+  - Delta Lake
+  - Apache Iceberg
+  - Apache Hudi
+  - Formatos colunares (Parquet, ORC)
+
+### Experimentação e Inferência Causal
+- **Desenho Experimental**
+  - Experimentos controlados aleatorizados (RCT)
+  - Grupo de controle e tratamento
+  - Randomização
+  - Blocagem
+  - Desenho fatorial
+  - Tamanho de amostra e poder
+- **A/B Testing**
+  - Testes A/B
+  - Testes multivariados
+  - Cálculo de tamanho de amostra
+  - Overall Evaluation Criterion (OEC)
+  - Sequential testing
+  - Peeking problem
+  - Novelty effect
+  - Guardrail metrics
+- **Análise de Experimentos**
+  - Estimação de efeito de tratamento
+  - Testes de significância
+  - Análise de segmentos
+  - Variance reduction (CUPED)
+  - Análise de heterogeneidade de efeitos
+- **Inferência Causal**
+  - Grafos causais (DAGs)
+  - Confounding
+  - Propensity score matching
+  - Difference-in-differences
+  - Regression discontinuity
+  - Variáveis instrumentais
+  - Contrafactuais (counterfactuals)
+- **Experimentação Avançada**
+  - Bandits para experimentação
+  - Experimentos com efeitos de rede
+  - Quasi-experimentos
+  - Holdouts de longa duração
+  - Interferência entre unidades
+
+### Operacionalização de Modelos e Analítica (MLOps)
+- **Deploy e Serving de Modelos**
+  - Serving de modelos
+  - APIs de inferência
+  - Batch scoring
+  - Online serving
+  - Edge deployment
+- **Monitoramento em Produção**
+  - Model monitoring
+  - Data drift
+  - Concept drift
+  - Monitoramento de performance
+  - Alertas e degradação de modelo
+- **Ciclo de Vida de ML**
+  - Versionamento de modelos e dados
+  - Model registry
+  - Experiment tracking
+  - Reprodutibilidade
+  - Retraining e continuous training
+- **Infraestrutura de ML**
+  - Pipelines de ML
+  - CI/CD para ML
+  - Feature stores
+  - Conteinerização de modelos
+  - Orquestração de workloads
+
+### Ética, Privacidade e Governança de Dados
+- **Ética em Dados e IA**
+  - Princípios éticos
+  - Uso responsável de dados
+  - Consentimento informado
+  - Transparência
+  - Accountability
+  - Dilemas éticos em analítica
+- **Viés e Justiça (Fairness)**
+  - Viés algorítmico
+  - Viés em dados
+  - Métricas de fairness
+  - Discriminação algorítmica
+  - Mitigação de viés
+  - Equidade (equity)
+- **Privacidade de Dados**
+  - Anonimização
+  - Pseudonimização
+  - k-anonimato
+  - l-diversidade
+  - Privacidade diferencial (differential privacy)
+  - Aprendizado federado
+  - Dados sintéticos
+- **Regulação e Conformidade**
+  - LGPD
+  - GDPR
+  - Regulamentação de IA
+  - Direitos dos titulares de dados
+  - Auditoria de conformidade
+  - Retenção de dados
+- **Governança e Segurança de Dados**
+  - Governança de dados
+  - Controle de acesso
+  - Segurança de dados
+  - Criptografia de dados
+  - Classificação e sensibilidade de dados
+- **Transparência e Explicabilidade**
+  - Explainable AI
+  - Interpretabilidade
+  - Model cards
+  - Datasheets for datasets
+  - Auditoria de algoritmos
+
+## 15. Computação Aplicada, Interdisciplinar e Emergente + Tópicos Sociais/Profissionais
+
+### Computação Quântica
+- **Fundamentos de Mecânica Quântica para Computação**
+  - Qubit
+  - Superposição
+  - Emaranhamento (entanglement)
+  - Estados de Bell
+  - Decoerência
+  - Medição quântica
+  - Esfera de Bloch
+  - Notação de Dirac (bra-ket)
+  - Princípio da incerteza
+  - Teorema da não-clonagem (no-cloning)
+  - Fases globais e relativas
+- **Modelos de Computação Quântica**
+  - Modelo de circuitos quânticos
+  - Computação quântica adiabática
+  - Quantum annealing
+  - Measurement-based (one-way / cluster state)
+  - Computação quântica topológica
+  - Variáveis contínuas (continuous-variable)
+- **Portas e Circuitos Quânticos**
+  - Portas de Pauli (X, Y, Z)
+  - Porta Hadamard
+  - Portas de fase (S, T)
+  - CNOT e portas controladas
+  - Porta Toffoli
+  - Portas de rotação
+  - Conjuntos universais de portas
+  - Síntese e otimização de circuitos
+- **Algoritmos Quânticos**
+  - Algoritmo de Deutsch-Jozsa
+  - Algoritmo de Simon
+  - Algoritmo de Shor (fatoração)
+  - Algoritmo de Grover (busca)
+  - Transformada quântica de Fourier (QFT)
+  - Estimação de fase quântica
+  - Algoritmo HHL (sistemas lineares)
+  - Amplitude amplification
+  - Quantum walks
+  - Amplitude estimation
+- **Algoritmos Variacionais e Era NISQ**
+  - VQE (variational quantum eigensolver)
+  - QAOA
+  - Quantum machine learning
+  - Kernels quânticos
+  - Algoritmos híbridos quântico-clássicos
+  - Ansätze variacionais
+- **Correção de Erros Quânticos e Tolerância a Falhas**
+  - Código de Shor
+  - Código de Steane
+  - Surface codes
+  - Códigos estabilizadores
+  - Teorema do limiar (threshold theorem)
+  - Tolerância a falhas (fault tolerance)
+  - Mitigação de erros (error mitigation)
+- **Hardware Quântico**
+  - Qubits supercondutores
+  - Íons aprisionados (trapped ions)
+  - Fotônica quântica
+  - Quantum dots
+  - Qubits topológicos
+  - Criogenia e controle de qubits
+  - Caracterização e calibração
+- **Teoria da Informação Quântica**
+  - Entropia de von Neumann
+  - Teleporte quântico
+  - Codificação superdensa (superdense coding)
+  - Canais quânticos
+  - Emaranhamento como recurso
+  - Capacidade de canal quântico
+- **Criptografia Quântica**
+  - Distribuição quântica de chaves (QKD)
+  - Protocolo BB84
+  - Protocolo E91
+  - Segurança incondicional
+  - Redes quânticas e internet quântica
+- **Complexidade e Simulação Quântica**
+  - Classe BQP
+  - Vantagem/supremacia quântica
+  - Oráculos quânticos
+  - Simulação de sistemas físicos
+  - Química quântica computacional
+  - Simulação de Hamiltonianos
+- **Linguagens, Frameworks e Compilação**
+  - Qiskit
+  - Cirq
+  - Q#
+  - PennyLane
+  - OpenQASM
+  - Compiladores quânticos
+  - Transpilação e mapeamento em hardware
+
+### Bioinformática e Biologia Computacional
+- **Alinhamento de Sequências**
+  - Alinhamento par a par
+  - Alinhamento múltiplo de sequências
+  - Needleman-Wunsch (global)
+  - Smith-Waterman (local)
+  - BLAST
+  - Matrizes de substituição (PAM, BLOSUM)
+  - Penalidades de gap
+  - Programação dinâmica em bioinformática
+- **Genômica e Montagem de Genomas**
+  - Sequenciamento (Sanger, NGS, long-read)
+  - Montagem de novo
+  - Grafos de De Bruijn
+  - Read mapping
+  - Anotação genômica
+  - Variant calling
+  - GWAS (estudos de associação genômica ampla)
+- **Filogenética**
+  - Árvores filogenéticas
+  - Máxima parcimônia
+  - Máxima verossimilhança
+  - Métodos bayesianos
+  - Distância evolutiva
+  - Relógio molecular
+- **Estrutura e Modelagem de Proteínas**
+  - Predição de estrutura secundária e terciária
+  - Enovelamento de proteínas (protein folding)
+  - AlphaFold
+  - Homology modeling
+  - Docking molecular
+  - Dinâmica molecular
+- **Transcriptômica e Expressão Gênica**
+  - RNA-Seq
+  - Microarrays
+  - Análise de expressão diferencial
+  - Single-cell RNA-seq
+  - Clustering de células
+  - Deconvolução
+- **Biologia de Sistemas e Redes Biológicas**
+  - Redes de interação proteína-proteína
+  - Redes metabólicas
+  - Redes regulatórias gênicas
+  - Motifs de rede
+  - Modelagem de sistemas biológicos
+- **Genômica Funcional e Epigenética**
+  - Metilação de DNA
+  - Análise de cromatina
+  - ChIP-seq
+  - Elementos regulatórios
+  - ATAC-seq
+- **Metagenômica e Microbioma**
+  - Análise de comunidades microbianas
+  - Classificação taxonômica
+  - Diversidade (alfa e beta)
+  - Sequenciamento 16S
+- **Aprendizado de Máquina em Biologia**
+  - Deep learning genômico
+  - Predição de função gênica
+  - Descoberta de biomarcadores
+  - Classificação de tumores
+- **Farmacogenômica e Descoberta de Fármacos**
+  - Virtual screening
+  - QSAR
+  - Medicina de precisão
+  - Design de fármacos assistido por computador (CADD)
+  - Reposicionamento de fármacos
+- **Bancos de Dados e Formatos Biológicos**
+  - GenBank
+  - UniProt
+  - PDB
+  - Ensembl
+  - Formatos FASTA/FASTQ/SAM/BAM/VCF
+  - Gene Ontology (GO)
+- **Biologia Sintética Computacional**
+  - Design de circuitos genéticos
+  - Engenharia de genomas
+  - Modelagem de rotas metabólicas
+
+### Computação Científica e Simulação
+- **Fundamentos de Métodos Numéricos**
+  - Aritmética de ponto flutuante
+  - Erro de arredondamento e truncamento
+  - Estabilidade numérica
+  - Condicionamento
+  - Análise de erros
+- **Álgebra Linear Numérica**
+  - Solução de sistemas lineares
+  - Decomposições LU, QR, Cholesky
+  - SVD (decomposição em valores singulares)
+  - Métodos iterativos (Jacobi, Gauss-Seidel)
+  - Gradiente conjugado
+  - Autovalores e autovetores
+  - Matrizes esparsas
+- **Interpolação e Aproximação**
+  - Interpolação polinomial
+  - Splines
+  - Mínimos quadrados
+  - Aproximação de funções
+  - Ajuste de curvas
+- **Integração e Diferenciação Numérica**
+  - Regra do trapézio e Simpson
+  - Quadratura de Gauss
+  - Quadratura adaptativa
+  - Diferenciação numérica
+  - Diferenciação automática
+- **Equações Diferenciais Ordinárias (EDOs)**
+  - Método de Euler
+  - Métodos de Runge-Kutta
+  - Métodos multipasso
+  - Problemas de valor inicial e de contorno
+  - Rigidez (stiffness)
+- **Equações Diferenciais Parciais (EDPs)**
+  - Diferenças finitas
+  - Método dos elementos finitos (FEM)
+  - Volumes finitos
+  - Métodos espectrais
+  - Geração de malhas (meshing)
+- **Otimização Numérica**
+  - Otimização não-linear
+  - Métodos de gradiente
+  - Métodos de Newton e quasi-Newton
+  - Otimização com restrições
+  - Programação linear e não-linear
+- **Métodos de Monte Carlo**
+  - Integração de Monte Carlo
+  - Markov Chain Monte Carlo (MCMC)
+  - Redução de variância
+  - Quasi-Monte Carlo
+  - Amostragem por importância
+- **Dinâmica de Fluidos Computacional (CFD)**
+  - Equações de Navier-Stokes
+  - Modelagem de turbulência
+  - Esquemas de discretização
+  - Simulação de escoamentos
+- **Modelagem e Simulação**
+  - Modelagem baseada em agentes
+  - Simulação de eventos discretos
+  - Sistemas dinâmicos
+  - Modelos multiescala
+  - Gêmeos digitais (digital twins)
+- **HPC para Computação Científica**
+  - Paralelização
+  - MPI
+  - OpenMP
+  - GPUs para ciência
+  - Supercomputação
+  - Escalabilidade forte e fraca
+- **Visualização Científica**
+  - Visualização volumétrica
+  - Campos vetoriais e escalares
+  - Isossuperfícies
+  - Renderização científica
+- **Quantificação de Incerteza e Problemas Inversos**
+  - Quantificação de incerteza (UQ)
+  - Assimilação de dados
+  - Problemas inversos
+  - Propagação de incerteza
+
+### Robótica e Sistemas Ciber-Físicos
+- **Cinemática e Dinâmica de Robôs**
+  - Cinemática direta
+  - Cinemática inversa
+  - Transformações homogêneas
+  - Parâmetros de Denavit-Hartenberg
+  - Jacobiano
+  - Dinâmica de manipuladores
+- **Controle de Robôs**
+  - Controle PID
+  - Controle de força
+  - Controle de impedância
+  - Controle adaptativo
+  - Controle ótimo
+  - Controle preditivo (MPC)
+- **Percepção Robótica**
+  - Visão computacional para robótica
+  - Sensores (LIDAR, câmeras, IMU)
+  - Fusão sensorial
+  - Processamento de nuvem de pontos
+- **Localização e Mapeamento (SLAM)**
+  - SLAM
+  - Odometria
+  - Filtros de Kalman
+  - Filtros de partículas
+  - Mapeamento de ambientes
+- **Planejamento de Movimento**
+  - Planejamento de trajetória
+  - RRT
+  - PRM (probabilistic roadmaps)
+  - Campos potenciais
+  - Evasão de obstáculos
+- **Locomoção e Manipulação**
+  - Robôs móveis
+  - Robôs com pernas (legged)
+  - Garras (grippers)
+  - Manipulação destra (dexterous)
+  - Grasping
+- **Robótica Autônoma**
+  - Veículos autônomos
+  - Drones / VANTs
+  - Navegação autônoma
+  - Tomada de decisão em tempo real
+- **Sistemas Multi-Robô e Enxame**
+  - Robótica colaborativa (cobots)
+  - Sistemas multi-robô
+  - Robótica de enxame (swarm)
+  - Coordenação distribuída
+- **Aprendizado em Robótica**
+  - Aprendizado por reforço
+  - Aprendizado por imitação
+  - Transferência sim-to-real
+  - Políticas de controle aprendidas
+- **Interação Humano-Robô (HRI)**
+  - Robôs sociais
+  - Teleoperação
+  - Robótica assistiva
+  - Segurança na interação
+- **Sistemas Ciber-Físicos (CPS)**
+  - Modelagem de sistemas híbridos
+  - Controle em rede
+  - Co-design hardware-software
+  - Sensoriamento e atuação distribuídos
+- **Sistemas de Tempo Real**
+  - Escalonamento de tempo real
+  - Garantias temporais
+  - Análise de escalonabilidade
+  - Deadlines (hard e soft)
+- **Segurança e Confiabilidade de CPS**
+  - Safety
+  - Tolerância a falhas
+  - Verificação formal
+  - Resiliência
+  - Segurança cibernética de CPS
+- **Automação Industrial**
+  - PLCs
+  - SCADA
+  - Indústria 4.0
+  - Manufatura inteligente
+
+### Sistemas Embarcados e Internet das Coisas (IoT)
+- **Arquitetura de Sistemas Embarcados**
+  - Microcontroladores
+  - Microprocessadores
+  - System-on-Chip (SoC)
+  - FPGAs
+  - DSPs
+  - ASICs
+- **Software Embarcado**
+  - Firmware
+  - Programação bare-metal
+  - Drivers de dispositivo
+  - Bootloaders
+  - Cross-compilation
+- **Sistemas Operacionais de Tempo Real (RTOS)**
+  - FreeRTOS
+  - Escalonamento de tarefas
+  - Tratamento de interrupções
+  - Gerenciamento de memória embarcada
+  - Baixa latência
+- **Projeto de Baixo Consumo**
+  - Gerenciamento de energia
+  - Modos de sleep
+  - Energy harvesting
+  - Otimização de potência
+- **Interfaces e Barramentos**
+  - GPIO
+  - I2C
+  - SPI
+  - UART
+  - CAN
+  - USB
+- **Arquitetura de IoT**
+  - Dispositivos edge
+  - Gateways
+  - Camadas de IoT
+  - Arquitetura edge-fog-cloud
+- **Protocolos de Comunicação IoT**
+  - MQTT
+  - CoAP
+  - LoRaWAN
+  - Zigbee
+  - BLE
+  - NB-IoT
+  - 6LoWPAN
+- **Redes de Sensores Sem Fio (WSN)**
+  - Topologias de rede
+  - Roteamento
+  - Agregação de dados
+  - Eficiência energética
+- **Edge Computing e TinyML**
+  - Processamento na borda
+  - TinyML
+  - Inferência embarcada
+  - Offloading computacional
+- **Segurança em IoT e Embarcados**
+  - Secure boot
+  - Criptografia leve (lightweight)
+  - Root of trust
+  - Gerenciamento seguro de dispositivos
+  - Vulnerabilidades de firmware
+- **Plataformas e Prototipagem**
+  - Arduino
+  - Raspberry Pi
+  - ESP32
+  - Plataformas comerciais
+- **Gerenciamento de Dispositivos IoT**
+  - Provisionamento
+  - Atualizações OTA (over-the-air)
+  - Gestão de frota
+  - Digital twins de dispositivos
+- **Aplicações de IoT**
+  - Casas inteligentes
+  - Cidades inteligentes
+  - IoT industrial (IIoT)
+  - Agricultura de precisão
+  - Wearables
+
+### Computação em Nuvem e Serverless
+- **Modelos de Serviço e Implantação**
+  - IaaS
+  - PaaS
+  - SaaS
+  - FaaS
+  - Nuvem pública, privada, híbrida e multi-nuvem
+- **Virtualização**
+  - Hipervisores
+  - Máquinas virtuais
+  - Virtualização de hardware
+  - Paravirtualização
+- **Contêineres e Orquestração**
+  - Docker
+  - Contêineres
+  - Kubernetes
+  - Service mesh
+  - Helm
+- **Computação Serverless**
+  - Functions-as-a-Service
+  - Arquitetura orientada a eventos
+  - Cold start
+  - Backend-as-a-Service
+  - Gestão de estado em serverless
+- **Arquiteturas de Microsserviços**
+  - Decomposição de serviços
+  - API gateway
+  - Comunicação inter-serviços
+  - Service discovery
+  - Padrão saga
+- **Armazenamento em Nuvem**
+  - Object storage
+  - Block storage
+  - Bancos de dados gerenciados
+  - Data lakes
+  - CDN
+- **Escalabilidade e Elasticidade**
+  - Auto-scaling
+  - Load balancing
+  - Escalabilidade horizontal e vertical
+  - Provisionamento elástico
+- **Redes em Nuvem**
+  - Redes definidas por software (SDN)
+  - Virtual private cloud (VPC)
+  - Roteamento em nuvem
+  - Balanceamento de rede
+- **DevOps e Infraestrutura como Código**
+  - CI/CD
+  - Infraestrutura como código (Terraform)
+  - GitOps
+  - Provisionamento automatizado
+  - Infraestrutura imutável
+- **Confiabilidade e SRE**
+  - Engenharia de confiabilidade de sites
+  - SLAs / SLOs / SLIs
+  - Disaster recovery
+  - Observabilidade
+  - Caos engineering
+- **Economia da Nuvem (FinOps)**
+  - Modelos de precificação
+  - Otimização de custos
+  - Gestão de recursos
+- **Segurança em Nuvem**
+  - Modelo de responsabilidade compartilhada
+  - IAM (gestão de identidade e acesso)
+  - Criptografia em nuvem
+  - Zero trust
+  - Compliance
+- **Cloud-Native**
+  - Princípios cloud-native
+  - Twelve-factor app
+  - Padrões de resiliência
+  - Design orientado a falhas
+
+### Blockchain e Web3
+- **Fundamentos de Blockchain**
+  - Livro-razão distribuído (DLT)
+  - Estrutura de blocos e cadeia
+  - Hash encadeado
+  - Imutabilidade
+  - Árvores de Merkle
+- **Mecanismos de Consenso**
+  - Proof of Work
+  - Proof of Stake
+  - PBFT
+  - Proof of Authority
+  - Delegated Proof of Stake
+  - Tolerância a falhas bizantinas
+- **Criptografia em Blockchain**
+  - Assinaturas digitais
+  - Funções hash criptográficas
+  - Criptografia de curvas elípticas
+  - Provas de conhecimento zero (ZKP)
+  - zk-SNARKs e zk-STARKs
+- **Criptomoedas**
+  - Bitcoin
+  - Modelo UTXO
+  - Carteiras (wallets)
+  - Mineração
+  - Tokenomics
+  - Halving
+- **Contratos Inteligentes (Smart Contracts)**
+  - Solidity
+  - Ethereum Virtual Machine (EVM)
+  - Execução determinística
+  - Gas e taxas
+  - Verificação formal de contratos
+- **Plataformas de Blockchain**
+  - Ethereum
+  - Hyperledger
+  - Blockchains permissionadas e não-permissionadas
+  - Blockchains layer 1
+- **Escalabilidade de Blockchain**
+  - Soluções layer 2
+  - Rollups (optimistic e zk)
+  - Sharding
+  - Sidechains
+  - Canais de estado
+  - Trilema de escalabilidade
+- **Aplicações Descentralizadas (dApps)**
+  - Arquitetura de dApps
+  - Interação com carteiras
+  - Oráculos (oracles)
+  - IPFS e armazenamento descentralizado
+- **Finanças Descentralizadas (DeFi)**
+  - Exchanges descentralizadas (DEX)
+  - Lending e borrowing
+  - Stablecoins
+  - Automated market makers (AMM)
+  - Yield farming
+- **Tokens e Ativos Digitais**
+  - Tokens fungíveis (ERC-20)
+  - NFTs (ERC-721)
+  - Tokenização de ativos
+  - Padrões de token
+- **Governança Descentralizada**
+  - DAOs (organizações autônomas descentralizadas)
+  - Mecanismos de votação
+  - Governança on-chain
+- **Interoperabilidade e Identidade**
+  - Pontes entre blockchains (bridges)
+  - Protocolos cross-chain
+  - Atomic swaps
+  - Identidade auto-soberana (SSI)
+  - DIDs e credenciais verificáveis
+- **Segurança em Blockchain**
+  - Ataque de 51%
+  - Reentrância
+  - Auditoria de contratos
+  - MEV (maximal extractable value)
+
+### Computação Afetiva
+- **Fundamentos e Modelos de Emoção**
+  - Teorias de emoção
+  - Modelo circumplexo (valência-excitação)
+  - Estados afetivos
+  - Modelos dimensionais e categóricos
+- **Reconhecimento de Emoções**
+  - Reconhecimento por expressões faciais
+  - Análise de voz e prosódia
+  - Sinais fisiológicos (EEG, GSR, ECG)
+  - Reconhecimento multimodal
+  - Análise de linguagem corporal
+- **Análise de Sentimentos e Emoção em Texto**
+  - Análise de sentimentos
+  - Mineração de opinião
+  - Detecção de emoções em texto
+- **Expressão de Emoções por Máquinas**
+  - Agentes emocionais
+  - Avatares expressivos
+  - Síntese de expressões
+  - Personagens virtuais
+- **Modelagem Afetiva do Usuário**
+  - Modelagem do estado emocional
+  - Adaptação afetiva
+  - Personalização afetiva
+- **Interação Afetiva e Aplicações**
+  - Interfaces afetivas
+  - Tutores afetivos
+  - Detecção de estresse
+  - Monitoramento de bem-estar
+  - Empatia artificial
+- **Ética em Computação Afetiva**
+  - Privacidade emocional
+  - Manipulação afetiva
+  - Consentimento
+  - Viés no reconhecimento de emoções
+
+### Tecnologias Assistivas e Acessibilidade
+- **Fundamentos de Acessibilidade**
+  - Modelos de deficiência
+  - Design universal
+  - Design inclusivo
+  - Diretrizes WCAG
+- **Tecnologias para Deficiência Visual**
+  - Leitores de tela
+  - Braille digital
+  - Ampliadores de tela
+  - Descrição de imagens
+  - Navegação assistida
+- **Tecnologias para Deficiência Auditiva**
+  - Legendagem automática
+  - Tradução de língua de sinais
+  - Avatares de sinais
+  - Transcrição em tempo real
+- **Tecnologias para Deficiência Motora**
+  - Interfaces alternativas de entrada
+  - Eye-tracking
+  - Switches adaptativos
+  - Controle por voz
+  - Teclados adaptados
+- **Interfaces Cérebro-Computador (BCI)**
+  - EEG para controle
+  - Controle neural
+  - Comunicação assistiva por BCI
+- **Comunicação Aumentativa e Alternativa (CAA)**
+  - Sistemas de símbolos
+  - Síntese de voz
+  - Pranchas de comunicação
+- **Acessibilidade Web e de Software**
+  - ARIA
+  - Testes de acessibilidade
+  - Conformidade e auditoria
+  - Tecnologias adaptativas
+- **Tecnologias Cognitivas Assistivas**
+  - Suporte a deficiências cognitivas
+  - Simplificação de conteúdo
+  - Sistemas de lembretes
+- **Robótica Assistiva**
+  - Cadeiras de rodas inteligentes
+  - Próteses
+  - Exoesqueletos
+  - Robôs de assistência
+
+### Computação Educacional
+- **Ensino de Computação**
+  - Pensamento computacional
+  - Currículos de computação
+  - Pedagogia de programação
+  - Concepções errôneas (misconceptions)
+- **Ambientes de Aprendizagem de Programação**
+  - Linguagens visuais (Scratch, Blockly)
+  - Programação baseada em blocos
+  - Ambientes para iniciantes
+- **Sistemas Tutores Inteligentes (ITS)**
+  - Tutoria adaptativa
+  - Modelagem do aluno
+  - Feedback automático
+  - Andaimes (scaffolding)
+- **Análise de Aprendizagem (Learning Analytics)**
+  - Mineração de dados educacionais (EDM)
+  - Predição de desempenho
+  - Dashboards de aprendizagem
+  - Predição de evasão
+- **Ambientes Virtuais de Aprendizagem (LMS)**
+  - Plataformas de e-learning
+  - MOOCs
+  - Gestão de cursos
+  - SCORM / xAPI
+- **Avaliação Automatizada**
+  - Correção automática de código
+  - Testes automatizados
+  - Geração de exercícios
+  - Feedback formativo
+- **Gamificação e Jogos Educacionais**
+  - Serious games
+  - Aprendizagem baseada em jogos
+  - Engajamento
+  - Badges e recompensas
+- **Inteligência Artificial na Educação (AIED)**
+  - Tutores baseados em IA
+  - Geração de conteúdo educacional
+  - Personalização de aprendizagem
+  - Chatbots educacionais
+- **Aprendizagem Colaborativa (CSCL)**
+  - Ferramentas colaborativas
+  - Aprendizagem social
+  - Grupos e comunidades de aprendizagem
+- **Realidade Imersiva na Educação**
+  - Realidade virtual educacional
+  - Realidade aumentada educacional
+  - Simulações educacionais
+- **Equidade e Ética na Educação em Computação**
+  - Inclusão e diversidade em computação
+  - Privacidade de dados de alunos
+  - Acesso equitativo
+
+### Fintech e Computação Financeira
+- **Engenharia Financeira Computacional**
+  - Precificação de derivativos
+  - Modelo de Black-Scholes
+  - Simulação de Monte Carlo financeira
+  - Árvores binomiais
+- **Negociação Algorítmica**
+  - High-frequency trading (HFT)
+  - Estratégias algorítmicas
+  - Execução de ordens
+  - Market making
+- **Gestão de Risco**
+  - Value at Risk (VaR)
+  - Stress testing
+  - Modelagem de risco de crédito
+  - Risco de mercado e operacional
+- **Modelagem de Séries Temporais Financeiras**
+  - Previsão de mercado
+  - Modelos GARCH
+  - Modelagem de volatilidade
+  - Análise técnica quantitativa
+- **Aprendizado de Máquina em Finanças**
+  - Predição de preços
+  - Credit scoring
+  - Robo-advisors
+  - Reconhecimento de padrões de mercado
+- **Detecção de Fraude e Compliance**
+  - Detecção de anomalias
+  - Prevenção à lavagem de dinheiro (AML)
+  - KYC (know your customer)
+  - Detecção em tempo real
+- **Sistemas de Pagamento Digital**
+  - Gateways de pagamento
+  - Carteiras digitais
+  - PIX / pagamentos instantâneos
+  - Processamento de transações
+- **Open Banking e APIs Financeiras**
+  - Open Banking
+  - PSD2
+  - APIs abertas
+  - Banking-as-a-Service
+- **Moedas Digitais**
+  - CBDCs (moedas digitais de banco central)
+  - Stablecoins
+  - Criptoativos em fintech
+- **RegTech e InsurTech**
+  - Conformidade regulatória automatizada
+  - Relatórios regulatórios
+  - Seguros digitais
+  - Precificação atuarial computacional
+- **Infraestrutura Financeira**
+  - Sistemas de core banking
+  - Liquidação e compensação
+  - Processamento de baixa latência
+  - Alta disponibilidade
+- **Inclusão Financeira**
+  - Microfinanças digitais
+  - Mobile banking
+  - Acesso financeiro
+
+### Saúde Digital e Informática Médica
+- **Registros Eletrônicos de Saúde (RES/EHR)**
+  - Prontuário eletrônico do paciente
+  - Interoperabilidade
+  - HL7
+  - FHIR
+  - Sistemas de informação hospitalar (HIS)
+- **Padrões e Terminologias em Saúde**
+  - ICD (CID)
+  - SNOMED CT
+  - LOINC
+  - DICOM
+  - Ontologias médicas
+- **Imagem Médica Computacional**
+  - Processamento de imagens médicas
+  - Segmentação de imagens
+  - Reconstrução de imagens
+  - PACS
+  - Radiômica
+- **IA em Diagnóstico e Apoio à Decisão**
+  - Deep learning em imagens médicas
+  - Sistemas de apoio à decisão clínica (CDSS)
+  - Predição de doenças
+  - Triagem automatizada
+- **Telemedicina e Telessaúde**
+  - Consultas remotas
+  - Monitoramento remoto de pacientes
+  - Plataformas de telessaúde
+- **Saúde Móvel (mHealth) e Wearables**
+  - Aplicativos de saúde
+  - Monitoramento contínuo
+  - Sensores vestíveis
+  - Autocuidado digital
+- **Informática em Saúde Pública**
+  - Vigilância epidemiológica
+  - Modelagem de epidemias
+  - Sistemas de notificação
+- **Análise de Dados Clínicos e Bioestatística**
+  - Análise de dados clínicos
+  - Ensaios clínicos
+  - Real-world evidence
+  - Fenotipagem
+- **Medicina de Precisão e Genômica Clínica**
+  - Integração de dados ômicos
+  - Farmacogenômica clínica
+  - Estratificação de pacientes
+- **Privacidade e Segurança de Dados de Saúde**
+  - HIPAA
+  - LGPD aplicada à saúde
+  - Anonimização
+  - Consentimento
+  - Segurança de dados sensíveis
+- **Dispositivos Médicos e Robótica em Saúde**
+  - Cirurgia robótica
+  - Dispositivos médicos conectados
+  - Implantes inteligentes
+- **Saúde Mental Digital**
+  - Aplicativos de saúde mental
+  - Terapia digital
+  - Chatbots terapêuticos
+
+### Computação Verde e Sustentável
+- **Eficiência Energética em Computação**
+  - Computação de baixo consumo
+  - Gestão de energia
+  - Métricas de eficiência energética
+  - DVFS (escalonamento dinâmico de tensão e frequência)
+- **Data Centers Sustentáveis**
+  - Refrigeração eficiente
+  - Energia renovável em data centers
+  - PUE (power usage effectiveness)
+  - DCIM
+  - Consolidação de servidores
+- **Computação Consciente de Energia**
+  - Escalonamento energeticamente eficiente
+  - Virtualização verde
+  - Migração de carga
+  - Balanceamento consciente de energia
+- **Sustentabilidade de TI (Green IT)**
+  - Pegada de carbono de TI
+  - Ciclo de vida de hardware
+  - Lixo eletrônico (e-waste)
+  - Reciclagem e reuso
+- **TI para Sustentabilidade (Green by IT)**
+  - Monitoramento ambiental
+  - Smart grids
+  - Otimização de recursos naturais
+- **IA Sustentável**
+  - Custo computacional de modelos de IA
+  - Treinamento eficiente
+  - Emissões de carbono de ML
+  - Compressão de modelos
+- **Engenharia de Software Sustentável**
+  - Green software engineering
+  - Eficiência de software
+  - Otimização de código para energia
+- **Métricas e Avaliação de Sustentabilidade**
+  - Análise de ciclo de vida (LCA)
+  - Contabilidade de carbono
+  - Ferramentas de medição de impacto
+
+### Aspectos Sociais, Éticos e Profissionais da Computação
+- **Ética em Computação**
+  - Teorias éticas aplicadas
+  - Códigos de ética (ACM, IEEE)
+  - Dilemas éticos
+  - Responsabilidade profissional
+- **Ética em Inteligência Artificial**
+  - Viés algorítmico
+  - Justiça (fairness)
+  - Transparência e explicabilidade
+  - Accountability
+  - IA responsável
+- **Privacidade e Proteção de Dados**
+  - Privacidade da informação
+  - Vigilância
+  - Anonimização
+  - Privacidade diferencial
+  - Consentimento informado
+- **Impactos Sociais da Computação**
+  - Automação e futuro do trabalho
+  - Desigualdade digital
+  - Exclusão digital
+  - Transformação social
+- **Inclusão Digital e Diversidade**
+  - Acesso à tecnologia
+  - Diversidade na computação
+  - Equidade
+  - Brecha digital
+- **Desinformação e Mídias Sociais**
+  - Fake news
+  - Câmaras de eco
+  - Moderação de conteúdo
+  - Manipulação algorítmica
+  - Deepfakes
+- **Segurança, Vigilância e Sociedade**
+  - Vigilância em massa
+  - Tecnologias de rastreamento
+  - Liberdades civis digitais
+- **Responsabilidade e Conduta Profissional**
+  - Conduta profissional
+  - Whistleblowing
+  - Prestação de contas
+  - Dever de cuidado (duty of care)
+- **Governança de Tecnologia**
+  - Regulação de IA
+  - Políticas públicas de tecnologia
+  - Autorregulação da indústria
+- **Trabalho Digital e Economia de Plataformas**
+  - Economia gig
+  - Plataformização
+  - Condições de trabalho digital
+  - Trabalho de dados (data labor)
+- **Ética em Pesquisa em Computação**
+  - Consentimento em pesquisa
+  - Ética de dados
+  - Comitês de ética
+  - Pesquisa responsável
+
+### Aspectos Legais, Propriedade Intelectual e Licenciamento
+- **Propriedade Intelectual em Software**
+  - Direitos autorais de software
+  - Patentes de software
+  - Segredo industrial
+  - Marcas
+- **Licenciamento de Software**
+  - Licenças proprietárias
+  - EULA
+  - Termos de uso
+  - Modelos de licenciamento
+- **Software Livre e Código Aberto**
+  - Licenças copyleft (GPL, LGPL, AGPL)
+  - Licenças permissivas (MIT, BSD, Apache)
+  - Compatibilidade de licenças
+  - Conformidade de código aberto
+- **Direito Digital e Cibernético**
+  - Crimes cibernéticos
+  - Jurisdição digital
+  - Provas digitais (forense)
+  - Responsabilidade civil digital
+- **Proteção de Dados e Privacidade Legal**
+  - LGPD
+  - GDPR
+  - Direitos dos titulares de dados
+  - DPO (encarregado de dados)
+  - Transferência internacional de dados
+- **Contratos de Tecnologia**
+  - Contratos de desenvolvimento de software
+  - SLAs
+  - Cláusulas de propriedade intelectual
+  - Terceirização (outsourcing)
+- **Regulação de Conteúdo e Plataformas**
+  - Marco Civil da Internet
+  - Responsabilidade de intermediários
+  - Remoção de conteúdo
+  - Moderação legal
+- **Regulação de IA e Sistemas Autônomos**
+  - Legislação de IA (AI Act)
+  - Responsabilidade por sistemas autônomos
+  - Aspectos legais de decisões automatizadas
+- **Compliance e Governança de Software**
+  - Auditoria de licenças
+  - Gestão de conformidade
+  - Governança de software e dados
+
+### História da Computação
+- **Precursores e Máquinas Mecânicas**
+  - Ábaco
+  - Máquina de Pascal (Pascalina)
+  - Máquina analítica de Babbage
+  - Ada Lovelace
+  - Tear de Jacquard
+- **Fundamentos Teóricos**
+  - Máquina de Turing
+  - Alan Turing
+  - Alonzo Church
+  - Teoria da computabilidade
+  - John von Neumann
+- **Primeiros Computadores Eletrônicos**
+  - ENIAC
+  - EDVAC
+  - Colossus
+  - Arquitetura de von Neumann
+  - Válvulas termiônicas
+- **Gerações de Computadores**
+  - Transistores
+  - Circuitos integrados
+  - Microprocessadores
+  - VLSI
+  - Lei de Moore
+- **História das Linguagens de Programação**
+  - Fortran
+  - COBOL
+  - LISP
+  - ALGOL
+  - C
+  - Evolução de paradigmas
+- **História dos Sistemas Operacionais**
+  - Processamento em lote
+  - Tempo compartilhado
+  - Unix
+  - Evolução dos SOs
+- **Revolução da Computação Pessoal**
+  - Altair 8800
+  - Apple
+  - IBM PC
+  - Interfaces gráficas de usuário
+  - Mouse e Xerox PARC
+- **História da Internet e da Web**
+  - ARPANET
+  - TCP/IP
+  - World Wide Web
+  - Evolução da web (1.0 a 3.0)
+- **História da Inteligência Artificial**
+  - Conferência de Dartmouth
+  - Invernos da IA
+  - Sistemas especialistas
+  - Renascimento do deep learning
+- **Pioneiros e Figuras Históricas**
+  - Prêmio Turing
+  - Mulheres na computação
+  - Contribuições de cientistas fundadores
+- **História da Indústria de Software e Hardware**
+  - Evolução da engenharia de software
+  - Movimento do código aberto
+  - Evolução de memória e armazenamento
+  - História da indústria de TI
+
+---
+
+## Apêndice — Temas complementares e de fronteira (caça-lacunas)
+
+*Temas/subáreas identificados como faltantes ou sub-representados na varredura principal.*
+
+### Teoria da Computacao (temas sub-representados)
+- Teoria da Prova (Proof Theory)
+- Teoria dos Modelos (Model Theory) aplicada
+- Teoria da Recursao e Graus de Turing
+- Hierarquia Aritmetica e Analitica
+- Autômatos de Arvore (Tree Automata)
+- Autômatos Temporizados (Timed Automata)
+- Autômatos Ponderados (Weighted Automata)
+- Teoria dos Coalgebras
+- Bissimulacao e Equivalencias Comportamentais
+- Lambda-Calculo (tipado e nao-tipado)
+- Logica Combinatoria
+- Correspondencia de Curry-Howard
+- Teoria da Demonstracao Automatizada (fundamentos)
+- Complexidade Descritiva
+- Complexidade de Prova (Proof Complexity)
+- Complexidade Media (Average-case Complexity)
+- Complexidade Estrutural
+- Classes de Contagem (#P, PP)
+- Teoria PCP e Inaproximabilidade
+- Provas Interativas (IP, MIP)
+- Provas de Conhecimento Zero (teoria)
+- Complexidade Aritmetica e Algebrica
+- Limites Inferiores (Lower Bounds)
+- Pseudoaleatoriedade e Desaleatorizacao
+- Extratores e Condensadores de Aleatoriedade
+- Teoria dos Jogos Algoritmica (fundamentos teoricos)
+- Espaco e Complexidade de Espaco Logaritmico
+- Reducoes e Completude
+- Maquinas de Turing Alternantes
+- Computacao Reversivel (teoria)
+- Hipercomputacao e Modelos Alem-Turing
+
+### Algoritmos e Estruturas de Dados (temas faltantes)
+- Estruturas de Dados Persistentes
+- Estruturas de Dados Sucintas e Compactas
+- Estruturas de Dados Retroativas
+- Algoritmos de Streaming e Sublineares
+- Sketching e Estruturas Probabilisticas (Bloom Filter, Count-Min Sketch, HyperLogLog)
+- Algoritmos Cache-Oblivious e Modelo de Memoria Externa
+- Analise Amortizada
+- Analise Suavizada (Smoothed Analysis)
+- Programacao Dinamica (paradigma dedicado)
+- Algoritmos Gulosos (paradigma dedicado)
+- Fluxo em Redes (Network Flow)
+- Emparelhamento e Matching
+- Algoritmos Espectrais em Grafos
+- Algoritmos de Grafos Dinamicos
+- Decomposicao em Arvores (Tree Decomposition) e Treewidth
+- Hashing Perfeito e Cuckoo Hashing
+- Estruturas de Dados Geometricas (kd-tree, R-tree, Range Trees)
+- Algoritmos para Big Data e Massivos
+- Algoritmos Distribuidos (LOCAL, CONGEST)
+- Algoritmos Quanticos (Grover, Shor - visao algoritmica)
+- Fine-Grained Complexity (limites condicionais)
+- Algoritmos de Enumeracao
+- Backtracking e Branch-and-Bound
+- Algoritmos Bio-inspirados e Metaheuristicas (Genetico, Colonia de Formigas, Simulated Annealing)
+- Estruturas Union-Find (DSU) avancadas
+- Algoritmos de Compressao de Dados
+
+### Fundamentos Matematicos (temas faltantes)
+- Teoria dos Grafos (matematica)
+- Combinatoria Enumerativa e Analitica
+- Teoria de Ramsey
+- Combinatoria Extremal
+- Topologia e Topologia Algebrica Computacional (TDA)
+- Teoria da Medida
+- Analise Funcional
+- Analise Convexa
+- Geometria Diferencial (para ML/graficos)
+- Teoria de Categorias (aplicada a computacao)
+- Teoria da Ordem e Reticulados (Lattices)
+- Algebra Booleana
+- Metodos Formais e Verificacao Matematica
+- Teoria de Codigos (Coding Theory)
+- Teoria de Filas (Queueing Theory)
+- Sistemas Dinamicos e Teoria do Caos
+- Metodos de Monte Carlo e Cadeias de Markov (MCMC)
+- Teoria da Aproximacao
+- Analise de Fourier e Wavelets
+- Otimizacao Convexa e Nao-Convexa
+- Otimizacao Estocastica
+- Programacao Linear, Inteira e Semidefinida
+- Calculo Variacional
+- Equacoes Diferenciais (Ordinarias e Parciais)
+- Estatistica Bayesiana
+- Inferencia Estatistica de Alta Dimensao
+
+### Linguagens de Programacao e Compiladores (temas faltantes)
+- Calculo Lambda e Fundamentos Teoricos de LP
+- Sistemas de Efeitos e Efeitos Algebricos
+- Tipos Dependentes e Tipos Refinados
+- Tipos Lineares e Tipos de Sessao
+- Ownership e Borrow Checking (modelo Rust)
+- Inferencia de Tipos (Hindley-Milner)
+- Programacao Funcional (fundamentos de linguagem)
+- Programacao Logica e Restricoes
+- Monadas, Functores e Estruturas Algebricas em LP
+- Continuacoes e Estilo de Passagem de Continuacao (CPS)
+- Avaliacao Preguicosa (Lazy Evaluation)
+- Macros Higienicas
+- Compilacao Just-In-Time (JIT)
+- Compilacao Ahead-of-Time (AOT)
+- Interpretacao Abstrata
+- Analise de Fluxo de Dados
+- Sintese de Programas (Program Synthesis)
+- Reparo Automatico de Programas
+- Prova de Correcao de Compiladores (CompCert)
+- Linguagens Concorrentes e Modelos de Atores
+- Linguagens Orientadas a Arrays e Vetoriais
+- Linguagens Probabilisticas
+- WebAssembly e Compilacao para Web
+- Ferramentas de Construcao de Compiladores (LLVM, GCC internals)
+- Depuracao Simbolica e Time-Travel Debugging
+
+### Engenharia de Software (temas faltantes)
+- Padroes de Projeto (Design Patterns)
+- Padroes Arquiteturais (Microsservicos, Event-Driven, CQRS, Hexagonal)
+- Refatoracao
+- Divida Tecnica (Technical Debt)
+- Programacao Orientada a Aspectos
+- Desenvolvimento Orientado a Modelos (MDD/MDA)
+- Linhas de Produto de Software
+- Reuso de Software e Componentizacao
+- Anti-padroes e Code Smells
+- Desenvolvimento Orientado a Testes (TDD/BDD)
+- Testes Baseados em Propriedades (Property-based Testing)
+- Fuzzing e Teste Automatizado
+- Analise de Mutacao
+- Metodos Formais na Engenharia de Software
+- Engenharia de Software Orientada a Busca (SBSE)
+- Mineracao de Repositorios de Software (MSR)
+- Engenharia de Software para IA/ML (SE4AI)
+- Engenharia de Prompt e LLMs no Desenvolvimento
+- Programacao em Par e Mob Programming
+- Documentacao de Software
+- Engenharia de Software Sustentavel e Verde
+- Engenharia de Software Global e Distribuida
+- Plataformas Low-Code/No-Code
+- Site Reliability Engineering (SRE)
+- Engenharia de Plataforma (Platform Engineering)
+
+### Arquitetura e Hardware (temas faltantes)
+- Execucao Especulativa e Predicao de Desvios
+- Execucao Fora de Ordem e Renomeacao de Registradores
+- Arquiteturas Superescalares e VLIW
+- Multithreading Simultaneo (SMT/Hyper-Threading)
+- Coerencia e Consistencia de Cache (protocolos)
+- Interconexoes e Redes-em-Chip (NoC)
+- Arquiteturas de Memoria Nao-Volatil (NVM)
+- Processamento em/Perto da Memoria (PIM/NDP)
+- TPUs e Aceleradores de IA
+- FPGAs e Computacao Reconfiguravel
+- Arquiteturas Neuromorficas
+- Computacao Aproximada (Approximate Computing)
+- Computacao Estocastica
+- Arquiteturas RISC-V e ISAs Abertas
+- Design Automatizado de Hardware (EDA)
+- Linguagens de Descricao de Hardware (Verilog, VHDL, Chisel)
+- Sintese de Alto Nivel (HLS)
+- Co-projeto Hardware-Software
+- Arquiteturas Dataflow
+- Chiplets e Integracao Heterogenea
+- Fotonica de Silicio e Computacao Optica
+- Vulnerabilidades de Microarquitetura (Spectre, Meltdown, Rowhammer)
+- Ambientes de Execucao Confiavel (TEE, SGX, TrustZone)
+- Modulos de Plataforma Confiavel (TPM)
+- Testes e Verificacao de Hardware
+
+### Sistemas Operacionais (temas faltantes)
+- Microkernels e Exokernels
+- Unikernels
+- Sistemas Operacionais para Multicore e Manycore
+- Chamadas de Sistema e Interface Kernel-Usuario
+- Tratamento de Interrupcoes e Excecoes
+- Estruturas de Dados de Kernel
+- Sistemas de Arquivos Distribuidos e em Rede (NFS)
+- Sistemas de Arquivos com Journaling e Copy-on-Write (ZFS, Btrfs)
+- eBPF e Programabilidade de Kernel
+- Sistemas Operacionais para Nuvem e Datacenter
+- Sistemas Operacionais para IoT (RTOS)
+- Contentores e Namespaces (internals)
+- Hipervisores (Tipo 1 e Tipo 2)
+- Paravirtualizacao
+- Kernels Verificados Formalmente (seL4)
+- Gerenciamento de Energia e DVFS
+- Rastreamento e Perfilagem de Sistema
+- Sistemas Operacionais de Pesquisa e Experimentais
+- Isolamento e Sandboxing
+- Live Migration e Checkpoint/Restore
+
+### Redes de Computadores (temas faltantes)
+- Protocolo QUIC e HTTP/3
+- Redes Centradas em Conteudo (ICN/NDN)
+- Redes Programaveis e P4
+- Segmentacao de Rede (SR/Segment Routing)
+- Engenharia de Trafego
+- Redes Opticas e WDM
+- Redes 5G e 6G
+- Redes Veiculares (VANETs)
+- Redes de Corpo (Body Area Networks)
+- Redes Tolerantes a Atrasos (DTN)
+- Redes Ad Hoc e Mesh
+- Redes de Sobreposicao (Overlay) e P2P
+- Sistemas Autonomos e Roteamento Inter-Dominio (BGP)
+- Multicast e Anycast
+- Sincronizacao de Relogios em Rede (NTP, PTP)
+- Medicao e Monitoramento de Redes
+- Redes Definidas por Intencao (Intent-Based)
+- Virtualizacao de Funcoes de Rede (NFV)
+- CDN e Redes de Entrega de Conteudo
+- DNS e Sistemas de Nomeacao
+- Redes Neutras em Carbono e Sustentaveis
+- Computacao em Rede (In-Network Computing)
+- Protocolos de Consenso em Rede
+- Rede Quantica e Distribuicao Quantica de Chaves (visao de redes)
+
+### Computacao Paralela e Distribuida (temas faltantes)
+- Memoria Transacional (Software e Hardware)
+- Estruturas de Dados Concorrentes e Lock-Free
+- Modelo de Ator (Actor Model)
+- Comunicacao por Passagem de Mensagens (MPI)
+- Programacao PGAS (Partitioned Global Address Space)
+- Relogios Logicos e Vetoriais (Lamport, Vector Clocks)
+- Ordenacao de Eventos e Causalidade
+- Deteccao de Terminacao e Deadlock Distribuido
+- Snapshots Distribuidos (Chandy-Lamport)
+- Exclusao Mutua Distribuida
+- Eleicao de Lider
+- Tipos de Dados Replicados sem Conflito (CRDTs)
+- Consistencia Eventual e Modelos de Consistencia
+- Paxos, Raft e Familias de Consenso
+- Tolerancia a Falhas Bizantinas (BFT)
+- Sistemas de Quorum
+- Detectores de Falhas
+- Computacao Serverless e FaaS
+- Orquestracao de Contentores (Kubernetes internals)
+- Malhas de Servico (Service Mesh)
+- Processamento de Fluxos (Stream Processing - Flink, Kafka Streams)
+- Grafos Distribuidos e Processamento (Pregel)
+- Aprendizado Federado (sistemas)
+- Computacao Aproximada Distribuida
+- Modelos de Programacao Heterogenea (CUDA, OpenCL, SYCL)
+
+### Bancos de Dados e Sistemas de Informacao (temas faltantes)
+- Bancos de Dados de Grafos
+- Bancos de Dados Temporais
+- Bancos de Dados Espaciais e Geograficos (GIS)
+- Bancos de Dados de Series Temporais
+- Bancos de Dados Multimodais e Vetoriais (Vector Databases)
+- Bancos de Dados Orientados a Coluna (Columnar)
+- Processamento de Consultas em Fluxo (Streaming SQL)
+- Bancos de Dados Ativos e Gatilhos
+- Bancos de Dados Dedutivos e Datalog
+- Bancos de Dados XML e JSON/Documentos
+- Bancos de Dados Objeto-Relacionais
+- Controle de Concorrencia Multiversao (MVCC)
+- Niveis de Isolamento e Serializabilidade
+- Recuperacao e Log de Escrita Antecipada (WAL)
+- Processamento Hibrido Transacional/Analitico (HTAP)
+- Federacao e Virtualizacao de Dados
+- Proveniencia e Linhagem de Dados
+- Bancos de Dados Aprendidos (Learned Indexes)
+- Otimizacao de Consultas com IA
+- Consultas Aproximadas (AQP)
+- Data Lakes e Lakehouse
+- Formatos de Armazenamento (Parquet, ORC, Avro)
+- Motores de Consulta (Spark SQL, Presto, DuckDB)
+- Web Semantica, RDF e SPARQL
+- Integracao com LLMs (Text-to-SQL, RAG sobre BD)
+
+### Inteligencia Artificial e Aprendizado de Maquina (temas faltantes)
+- Satisfacao de Restricoes (CSP)
+- Satisfatibilidade Booleana (SAT) e SMT
+- Programacao por Restricoes
+- Logica Fuzzy e Conjuntos Nebulosos
+- Redes Bayesianas e Modelos Graficos Probabilisticos
+- Inferencia Causal e Descoberta Causal
+- Aprendizado por Transferencia (Transfer Learning)
+- Meta-Aprendizado (Learning to Learn)
+- Aprendizado Auto-Supervisionado
+- Aprendizado Semi-Supervisionado
+- Aprendizado Contrastivo
+- Aprendizado Continuo e Contra Esquecimento Catastrofico
+- Aprendizado com Poucos Exemplos (Few-shot/Zero-shot)
+- Aprendizado Federado (algoritmos)
+- Aprendizado Ativo
+- Aprendizado Multimodal
+- Redes Neurais de Grafos (GNNs)
+- Transformers e Mecanismos de Atencao (fundamentos)
+- Modelos de Difusao
+- Modelos de Espaco de Estados (Mamba, SSMs)
+- Sistemas de Recuperacao Aumentada (RAG)
+- Agentes de IA e Sistemas Agenticos
+- Engenharia de Prompt e In-Context Learning
+- Fine-tuning e PEFT (LoRA, Adapters)
+- Alinhamento de IA e RLHF/DPO
+- Aprendizado por Reforco Profundo
+- Aprendizado por Reforco Multiagente
+- Aprendizado por Imitacao e Aprendizado Inverso
+- Redes Neurais Bayesianas e Quantificacao de Incerteza
+- IA Neuro-Simbolica
+- Computacao Evolutiva e Neuroevolucao
+- Inteligencia de Enxame (Swarm Intelligence)
+- Sistemas de Inferencia Difusa
+- Reconhecimento de Padroes
+- Aprendizado de Representacoes e Embeddings
+- Compressao e Destilacao de Modelos
+- Redes Neurais Fisicamente Informadas (PINNs)
+- Modelos de Fundacao (Foundation Models)
+- IA Generativa Multimodal
+
+### Computacao Grafica, Visualizacao e HCI (temas faltantes)
+- Campos de Radiancia Neural (NeRF) e Gaussian Splatting
+- Renderizacao Neural e Sintese de Imagens por IA
+- Renderizacao Baseada em Fisica (PBR)
+- Renderizacao em Tempo Real Avancada
+- Path Tracing e Metropolis Light Transport
+- Modelagem de Superficies (NURBS, Subdivisao)
+- Malhas Poligonais e Processamento de Geometria
+- Escultura Digital e Modelagem Volumetrica
+- Cinematica Inversa e Animacao Baseada em Fisica
+- Captura de Movimento (Motion Capture)
+- Simulacao de Fluidos, Tecidos e Corpos Deformaveis
+- Sistemas de Particulas
+- Reconstrucao 3D e Fotogrametria
+- Visao Computacional para Graficos
+- Compressao de Malhas e Nuvens de Pontos
+- Haptica e Feedback Tatil
+- Interfaces Cerebro-Computador (BCI)
+- Rastreamento Ocular (Eye Tracking)
+- Interacao Gestual e por Voz
+- Computacao Vestivel (Wearables)
+- Realidade Estendida (XR) e Metaverso
+- Design Centrado no Usuario e Design Thinking
+- Prototipagem e Wireframing
+- Interacao Tangivel
+- Fabricacao Digital e Impressao 3D
+- Psicologia Cognitiva aplicada a HCI
+- Interacao Humano-IA e Explicabilidade em Interfaces
+- Design de Jogos e Gamificacao
+- Narrativa Interativa e Storytelling Digital
+- Audio Espacial e Sintese Sonora
+
+### Seguranca, Privacidade e Criptografia (temas faltantes)
+- Criptografia Homomorfica (FHE)
+- Computacao Multipartidaria Segura (MPC)
+- Provas de Conhecimento Zero Aplicadas (zk-SNARKs, zk-STARKs)
+- Criptografia Baseada em Reticulados (Lattices)
+- Criptografia Baseada em Identidade e em Atributos
+- Criptografia de Curvas Elipticas (aplicada)
+- Geradores de Numeros Aleatorios (RNG/CSPRNG)
+- Recuperacao de Informacao Privada (PIR)
+- Privacidade Diferencial
+- Anonimizacao e Desanonimizacao
+- Comunicacao Anonima (Tor, Mix Networks)
+- Seguranca de IoT e Sistemas Embarcados
+- Seguranca de Sistemas Ciber-Fisicos e SCADA/ICS
+- Seguranca de Redes Moveis e 5G
+- Seguranca de APIs e Microsservicos
+- Seguranca de Contentores e Orquestracao
+- Arquitetura Zero Trust
+- Gerenciamento de Identidade e Acesso (IAM)
+- Federacao de Identidade (SAML, OAuth, OIDC)
+- Biometria e Autenticacao Multifator
+- Ataques de Canal Lateral (Side-Channel)
+- Engenharia Reversa e Analise de Binarios
+- Ofuscacao de Codigo
+- Watermarking e Esteganografia
+- Deteccao de Intrusao e SIEM
+- Inteligencia de Ameacas (Threat Intelligence)
+- Cacada de Ameacas (Threat Hunting)
+- Seguranca da Cadeia de Suprimentos de Software
+- Deepfakes e Midia Sintetica (deteccao)
+- Guerra Cibernetica e APTs
+- Seguranca de Modelos de IA (Ataques Adversariais, Envenenamento, Extracao)
+- Red Teaming de LLMs e Jailbreaks
+- Analise Formal de Protocolos de Seguranca
+- Distribuicao Quantica de Chaves (QKD)
+
+### Ciencia de Dados e Analitica (temas faltantes)
+- Amostragem e Desenho de Experimentos
+- Testes A/B e Experimentacao Online
+- Inferencia Causal Observacional (Propensity, IV, DiD)
+- Series Temporais e Previsao (Forecasting)
+- Deteccao de Anomalias e Outliers
+- Analise de Sobrevivencia
+- Analise de Sentimentos e Mineracao de Opiniao
+- Modelagem de Topicos
+- Analise Geoespacial
+- Fusao e Integracao de Dados Multimodais
+- Reducao de Dimensionalidade (PCA, t-SNE, UMAP)
+- Feature Engineering e Selecao de Atributos
+- Interpretabilidade de Modelos (SHAP, LIME)
+- Aprendizado de Maquina Justo (Fairness in ML)
+- Deriva de Dados e de Conceito (Drift)
+- Governanca e Catalogacao de Dados
+- Qualidade e Observabilidade de Dados
+- DataOps
+- Processamento de Dados em Tempo Real
+- Visualizacao Interativa e Dashboards
+- Storytelling com Dados
+- Ciencia de Dados Automatizada (AutoDS)
+- Computacao Analitica em GPU
+- Analitica de Grafos e Redes Complexas
+- Metricas de Negocio e KPIs
+
+### Areas Aplicadas e Emergentes (subareas faltantes ou sub-representadas)
+- Computacao Neuromorfica
+- Computacao com DNA e Molecular
+- Computacao Optica e Fotonica
+- Computacao Analogica
+- Computacao Reversivel e de Baixa Energia
+- Recuperacao Pos-Quantica de Infraestrutura
+- Robotica de Enxame
+- Veiculos Autonomos e Direcao Automatizada
+- Drones e Sistemas Aereos Nao Tripulados
+- Interacao Humano-Robo (HRI)
+- Manufatura Inteligente e Industria 4.0
+- Gemeos Digitais (Digital Twins)
+- Cidades Inteligentes (Smart Cities)
+- Agricultura de Precisao e AgTech
+- Computacao Ambiental e Climatica
+- Modelagem e Simulacao Climatica
+- Neurociencia Computacional
+- Biologia de Sistemas e Modelagem
+- Genomica Computacional e Sequenciamento
+- Descoberta de Farmacos Assistida por Computador
+- Quimica Computacional
+- Fisica Computacional e Materiais
+- Ciencias Sociais Computacionais
+- Humanidades Digitais
+- Jornalismo Computacional e Verificacao de Fatos
+- Economia Computacional e Mercados
+- Sistemas de Votacao Eletronica e Criptografica
+- Tecnologia Legal (LegalTech)
+- Tecnologia Educacional Adaptativa e ITS
+- Recuperacao de Desastres e Computacao Humanitaria
+- Arte Generativa e Criatividade Computacional
+- Musica e Composicao Algoritmica
+
+### Topicos Sociais, Eticos e Profissionais (sub-representados)
+- Etica em IA e Vies Algoritmico
+- Justica, Responsabilidade e Transparencia (FATE)
+- Governanca e Regulamentacao de IA (AI Act, etc.)
+- Impacto Socioeconomico da Automacao
+- Divisao Digital e Inclusao
+- Vigilancia e Sociedade
+- Desinformacao e Manipulacao Computacional
+- Sustentabilidade e Pegada de Carbono da Computacao
+- Etica de Dados e Consentimento
+- Direitos Digitais e Liberdade de Expressao
+- Etica da Pesquisa em Computacao
+- Diversidade e Inclusao na Computacao
+- Codigos de Conduta Profissional (ACM/IEEE)
+- Propriedade Intelectual de IA e Autoria
+- Licenciamento de Software Livre e Aberto
+- Acessibilidade como Direito e Politica
+- Economia da Atencao e Design Persuasivo
+- Filosofia da Computacao e da Mente
+- Futuro do Trabalho e Colaboracao Humano-IA
+- Politica de Tecnologia e Governanca da Internet
+
+### Areas transversais ausentes do indice geral
+- Metodos Formais e Verificacao (area transversal: model checking, verificacao dedutiva, provadores de teoremas, TLA+, Coq, Isabelle)
+- Computacao Quantica (como area completa: algoritmos, correcao de erros, hardware quantico, linguagens quanticas, criptografia quantica)
+- Pesquisa Operacional e Ciencia da Gestao
+- Simulacao e Modelagem (Monte Carlo, Eventos Discretos, Agentes)
+- Sistemas de Controle e Teoria de Controle
+- Processamento de Sinais (DSP)
+- Reconhecimento e Sintese de Fala
+- Biometria Computacional
+- Sistemas de Informacao Geografica (GIS)
+- Educacao em Computacao e Pensamento Computacional
+- Ludologia e Estudos de Jogos
+- Ciencia da Computacao Teorica Aplicada a Economia (Mecanismos, Leiloes)

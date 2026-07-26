@@ -1,0 +1,950 @@
+<title>Camumila · Matemática — Mockup do App (Método Feynman)</title>
+<style>
+  *,*::before,*::after{ box-sizing:border-box; }
+
+  :root{
+    /* ---- App tokens (light = papel de camomila) ---- */
+    --stage:#E7ECEA;          /* fundo do palco (neutro com viés teal) */
+    --paper:#F6F4EE;          /* fundo do app */
+    --surface:#FFFFFF;
+    --board:#FBFAF6;          /* superfície de quadro (Feynman) */
+    --ink:#1B2A2E;
+    --ink-soft:#51646A;
+    --ink-faint:#8194997d;
+    --primary:#0F766E;
+    --primary-2:#0D9488;
+    --teal-bright:#14B8A6;
+    --teal-2:#2DD4BF;
+    --gold:#F5B301;
+    --gold-deep:#D99A00;
+    --gold-lite:#FFC93C;
+    --lvl-fund:#009E73;
+    --lvl-med:#0072B2;
+    --lvl-sup:#D55E00;
+    --lvl-adv:#CC79A7;
+    --good:#1E9E6A;
+    --warn:#D98A00;
+    --line:rgba(27,42,46,.12);
+    --line-2:rgba(27,42,46,.07);
+    --ring-track:rgba(27,42,46,.10);
+    --frame:#243033;         /* moldura do celular */
+    --shadow:0 24px 60px -22px rgba(20,40,42,.42), 0 8px 20px -12px rgba(20,40,42,.28);
+    --shadow-soft:0 12px 30px -18px rgba(20,40,42,.35);
+
+    --serif:'Iowan Old Style','Palatino Linotype','Palatino','Georgia',serif;
+    --sans:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    --hand:'Segoe Print','Bradley Hand','Comic Sans MS','Marker Felt',cursive;
+    --mono:'SF Mono','Cascadia Code','Consolas',monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --stage:#0A1211; --paper:#0E1717; --surface:#122120; --board:#12201D;
+      --ink:#ECEAE0; --ink-soft:#A9B7B4; --ink-faint:#6d817d80;
+      --primary:#2DD4BF; --primary-2:#14B8A6; --teal-bright:#2DD4BF; --teal-2:#5EEAD4;
+      --gold:#FFC93C; --gold-deep:#F5B301; --gold-lite:#FFDD7A;
+      --lvl-fund:#3fcaa0; --lvl-med:#4aa6e0; --lvl-sup:#f0894a; --lvl-adv:#e39ac6;
+      --line:rgba(236,234,224,.14); --line-2:rgba(236,234,224,.08); --ring-track:rgba(236,234,224,.13);
+      --frame:#05100e;
+      --shadow:0 24px 60px -22px rgba(0,0,0,.7), 0 8px 20px -12px rgba(0,0,0,.6);
+      --shadow-soft:0 12px 30px -18px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --stage:#0A1211; --paper:#0E1717; --surface:#122120; --board:#12201D;
+    --ink:#ECEAE0; --ink-soft:#A9B7B4; --ink-faint:#6d817d80;
+    --primary:#2DD4BF; --primary-2:#14B8A6; --teal-bright:#2DD4BF; --teal-2:#5EEAD4;
+    --gold:#FFC93C; --gold-deep:#F5B301; --gold-lite:#FFDD7A;
+    --lvl-fund:#3fcaa0; --lvl-med:#4aa6e0; --lvl-sup:#f0894a; --lvl-adv:#e39ac6;
+    --line:rgba(236,234,224,.14); --line-2:rgba(236,234,224,.08); --ring-track:rgba(236,234,224,.13);
+    --frame:#05100e;
+    --shadow:0 24px 60px -22px rgba(0,0,0,.7), 0 8px 20px -12px rgba(0,0,0,.6);
+    --shadow-soft:0 12px 30px -18px rgba(0,0,0,.6);
+  }
+  :root[data-theme="light"]{
+    --stage:#E7ECEA; --paper:#F6F4EE; --surface:#FFFFFF; --board:#FBFAF6;
+    --ink:#1B2A2E; --ink-soft:#51646A; --primary:#0F766E; --primary-2:#0D9488;
+    --teal-bright:#14B8A6; --teal-2:#2DD4BF; --gold:#F5B301; --gold-deep:#D99A00; --gold-lite:#FFC93C;
+    --lvl-fund:#009E73; --lvl-med:#0072B2; --lvl-sup:#D55E00; --lvl-adv:#CC79A7;
+    --line:rgba(27,42,46,.12); --ring-track:rgba(27,42,46,.10); --frame:#243033;
+  }
+
+  body{ margin:0; background:var(--stage); color:var(--ink); font-family:var(--sans);
+    -webkit-font-smoothing:antialiased; line-height:1.5; }
+  .wrap{ max-width:1180px; margin:0 auto; padding:32px 22px 72px; }
+
+  /* ---------- Header ---------- */
+  .top{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:10px; }
+  .brand{ display:flex; align-items:center; gap:13px; }
+  .brandmark{ width:44px; height:44px; flex:none; filter:drop-shadow(0 3px 8px rgba(245,179,1,.35)); }
+  .brand h1{ font-family:var(--serif); font-weight:600; font-size:24px; margin:0; letter-spacing:.2px; }
+  .brand .sub{ font-size:12.5px; color:var(--ink-soft); margin-top:1px; letter-spacing:.02em; }
+  .top .spacer{ flex:1; }
+  .toggle{ font:inherit; font-size:13px; color:var(--ink); background:var(--surface); border:1px solid var(--line);
+    padding:9px 14px; border-radius:999px; cursor:pointer; display:inline-flex; gap:8px; align-items:center; }
+  .toggle:hover{ border-color:var(--primary); }
+  .toggle:focus-visible{ outline:2.5px solid var(--primary); outline-offset:2px; }
+
+  .lede{ font-family:var(--serif); font-size:clamp(21px,3.1vw,31px); line-height:1.28; text-wrap:balance;
+    max-width:26ch; margin:18px 0 4px; font-weight:500; }
+  .lede em{ font-style:italic; color:var(--primary); }
+  .kicker{ text-transform:uppercase; letter-spacing:.16em; font-size:11.5px; font-weight:700; color:var(--gold-deep); }
+  .note{ color:var(--ink-soft); font-size:14.5px; max-width:60ch; }
+
+  /* ---------- Hero ---------- */
+  .hero{ display:grid; grid-template-columns:1.05fr 320px; gap:38px; align-items:center;
+    margin:30px 0 8px; padding:30px; background:linear-gradient(160deg,var(--surface),var(--paper));
+    border:1px solid var(--line); border-radius:26px; box-shadow:var(--shadow-soft); }
+  .hero .thesis h2{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,3.4vw,36px);
+    line-height:1.16; margin:.35em 0 .3em; text-wrap:balance; }
+  .hero .thesis h2 em{ color:var(--primary); font-style:italic; }
+  .quote{ margin:16px 0 0; padding:14px 18px; border-left:3px solid var(--gold); background:var(--board);
+    border-radius:0 14px 14px 0; font-size:14.5px; color:var(--ink); }
+  .pillrow{ display:flex; flex-wrap:wrap; gap:9px; margin-top:18px; }
+  .pill{ font-size:12.5px; padding:7px 12px; border-radius:999px; border:1px solid var(--line);
+    background:var(--surface); color:var(--ink-soft); display:inline-flex; gap:6px; align-items:center; }
+  .pill b{ color:var(--ink); font-weight:600; }
+
+  /* ---------- Phone ---------- */
+  .phone{ width:300px; border-radius:40px; background:var(--frame); padding:11px 11px 0;
+    box-shadow:var(--shadow); position:relative; flex:none; }
+  .phone.hero-phone{ margin:0 auto; }
+  .notch{ position:absolute; top:11px; left:50%; transform:translateX(-50%); width:120px; height:24px;
+    background:var(--frame); border-radius:0 0 16px 16px; z-index:6; }
+  .screen{ background:var(--paper); border-radius:31px 31px 30px 30px; overflow:hidden; height:604px;
+    display:flex; flex-direction:column; position:relative; }
+  .status{ display:flex; justify-content:space-between; align-items:center; padding:11px 20px 5px;
+    font-size:11px; color:var(--ink-soft); font-variant-numeric:tabular-nums; }
+  .status .r{ display:flex; gap:6px; align-items:center; }
+  .appbar{ display:flex; align-items:center; gap:10px; padding:6px 16px 10px; }
+  .appbar .hi{ font-size:15px; font-weight:650; }
+  .appbar .grow{ flex:1; }
+  .chipmini{ font-size:12px; font-weight:700; padding:4px 9px; border-radius:999px; display:inline-flex; gap:4px; align-items:center;
+    background:var(--board); border:1px solid var(--line); color:var(--ink); font-variant-numeric:tabular-nums; }
+  .chipmini.flame{ color:var(--gold-deep); }
+  .body{ flex:1; overflow:hidden; padding:4px 16px 12px; display:flex; flex-direction:column; gap:11px; }
+  .scrolls{ overflow:hidden; }
+
+  /* bottom nav */
+  .nav{ display:flex; justify-content:space-around; align-items:center; padding:9px 6px 15px;
+    border-top:1px solid var(--line); background:var(--surface); }
+  .nav a{ display:flex; flex-direction:column; align-items:center; gap:3px; font-size:9.5px; color:var(--ink-soft);
+    text-decoration:none; width:20%; }
+  .nav .ic{ font-size:17px; line-height:1; filter:grayscale(.2); opacity:.7; }
+  .nav a.on{ color:var(--primary); font-weight:700; }
+  .nav a.on .ic{ opacity:1; filter:none; }
+
+  /* generic cards inside screens */
+  .card{ background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:14px; }
+  .card.board{ background:var(--board); }
+  .card-title{ font-size:14px; font-weight:650; }
+  .muted{ color:var(--ink-soft); }
+  .tiny{ font-size:11.5px; }
+  .xs{ font-size:10.5px; }
+
+  /* level chips */
+  .lvl{ font-size:10px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; padding:3px 8px; border-radius:999px; color:#fff; }
+  .lvl.f{ background:var(--lvl-fund); } .lvl.m{ background:var(--lvl-med); }
+  .lvl.s{ background:var(--lvl-sup); } .lvl.a{ background:var(--lvl-adv); }
+
+  /* ICAP tags */
+  .icap{ font-size:9.5px; font-weight:800; letter-spacing:.05em; padding:2px 7px; border-radius:6px;
+    border:1px solid var(--line); color:var(--ink-soft); }
+  .icap.C{ color:var(--primary); border-color:color-mix(in srgb,var(--primary) 45%, transparent); }
+
+  /* mastery ring */
+  .ring{ --p:0%; width:46px; height:46px; border-radius:50%; flex:none;
+    background:conic-gradient(var(--primary) var(--p), var(--ring-track) 0); display:grid; place-items:center; }
+  .ring::before{ content:''; width:36px; height:36px; border-radius:50%; background:var(--surface); }
+  .ring .val{ position:absolute; font-size:11px; font-weight:800; font-variant-numeric:tabular-nums; color:var(--ink); }
+  .ring.gold{ background:conic-gradient(var(--gold) var(--p), var(--ring-track) 0);
+    box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 22%, transparent), 0 0 22px -2px var(--gold); }
+  .ringwrap{ position:relative; display:grid; place-items:center; }
+
+  /* buttons */
+  .btn{ display:inline-flex; justify-content:center; align-items:center; gap:7px; width:100%;
+    font:inherit; font-size:13.5px; font-weight:700; color:#fff; background:var(--primary);
+    border:none; border-bottom:4px solid color-mix(in srgb,var(--primary) 62%, #000); border-radius:14px;
+    padding:11px 14px; cursor:pointer; }
+  .btn.gold{ background:var(--gold); color:var(--ink); border-bottom-color:var(--gold-deep); }
+  .btn.ghost{ background:transparent; color:var(--primary); border:1.5px solid var(--primary); }
+
+  /* fraction typesetting */
+  .frac{ display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; margin:0 .14em; line-height:1.02; font-family:var(--serif); }
+  .frac .n{ padding:0 .28em; } .frac .d{ padding:0 .28em; border-top:1.6px solid currentColor; }
+  .eq{ font-family:var(--serif); font-size:16px; }
+
+  /* Cami speech */
+  .cami-line{ display:flex; gap:10px; align-items:flex-start; }
+  .bubble{ background:var(--board); border:1px solid var(--line); border-radius:14px 14px 14px 4px;
+    padding:10px 12px; font-family:var(--hand); font-size:14px; color:var(--ink); position:relative; }
+  .glow-belly{ animation:pulse 2.6s ease-in-out infinite; transform-origin:center; }
+  @keyframes pulse{ 0%,100%{ opacity:.85; } 50%{ opacity:1; } }
+  @media (prefers-reduced-motion: reduce){ .glow-belly{ animation:none; } }
+
+  /* teach-back canvas */
+  .tabs{ display:flex; gap:6px; }
+  .tab{ flex:1; text-align:center; font-size:11.5px; font-weight:700; padding:7px; border-radius:10px;
+    border:1px solid var(--line); color:var(--ink-soft); background:var(--surface); }
+  .tab.on{ color:#fff; background:var(--primary); border-color:var(--primary); }
+  .canvas{ background:var(--board); border:1.5px dashed color-mix(in srgb,var(--primary) 40%, var(--line));
+    border-radius:14px; padding:12px; min-height:96px; font-family:var(--hand); font-size:14.5px; color:var(--ink); }
+  .checklist{ display:flex; flex-direction:column; gap:6px; }
+  .cl{ display:flex; gap:8px; align-items:center; font-size:11.5px; color:var(--ink-soft); }
+  .cl .mark{ width:17px; height:17px; border-radius:50%; border:1.6px solid var(--line); flex:none; display:grid; place-items:center; font-size:11px; }
+  .cl.done{ color:var(--ink); } .cl.done .mark{ background:var(--good); border-color:var(--good); color:#fff; }
+  .cl.gap .mark{ border-color:var(--gold-deep); color:var(--gold-deep); }
+
+  /* rubric readout */
+  .rub{ display:flex; flex-direction:column; gap:7px; }
+  .rr{ display:flex; align-items:center; gap:9px; font-size:12px; }
+  .rr .bar{ flex:1; height:7px; border-radius:999px; background:var(--ring-track); overflow:hidden; }
+  .rr .bar span{ display:block; height:100%; border-radius:999px; background:var(--primary); }
+  .rr.gap .bar span{ background:var(--gold); }
+  .rr .lab{ width:120px; color:var(--ink-soft); }
+  .rr .pct{ width:30px; text-align:right; font-variant-numeric:tabular-nums; font-weight:700; }
+
+  /* IC meter */
+  .icmeter{ display:flex; align-items:center; gap:10px; }
+  .icmeter .track{ flex:1; height:11px; border-radius:999px; background:var(--ring-track); overflow:hidden; position:relative; }
+  .icmeter .fill{ height:100%; background:linear-gradient(90deg,var(--primary),var(--teal-2)); border-radius:999px; }
+  .icmeter .thr{ position:absolute; top:-3px; height:17px; width:2px; background:var(--gold-deep); }
+
+  /* map graph */
+  .legend{ display:flex; flex-wrap:wrap; gap:8px 12px; }
+  .lg{ display:flex; gap:5px; align-items:center; font-size:10.5px; color:var(--ink-soft); }
+  .dot{ width:10px; height:10px; border-radius:50%; }
+
+  /* gallery */
+  .galhead{ margin:52px 0 4px; }
+  .galhead h3{ font-family:var(--serif); font-size:26px; font-weight:600; margin:0; }
+  .gallery{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:34px 26px;
+    justify-items:center; margin-top:26px; }
+  .unit{ display:flex; flex-direction:column; gap:12px; max-width:320px; }
+  .cap .tag{ font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--primary); }
+  .cap h4{ font-family:var(--serif); font-size:18px; margin:3px 0 4px; font-weight:600; }
+  .cap p{ margin:0; font-size:13px; color:var(--ink-soft); }
+
+  /* design-system strip */
+  .ds{ margin-top:56px; background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:26px; box-shadow:var(--shadow-soft); }
+  .ds h3{ font-family:var(--serif); font-size:22px; margin:0 0 3px; font-weight:600; }
+  .ds .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px; margin-top:20px; }
+  .swatches{ display:flex; flex-wrap:wrap; gap:9px; }
+  .sw{ width:60px; }
+  .sw .chip{ height:46px; border-radius:12px; border:1px solid var(--line); }
+  .sw small{ display:block; font-size:10px; color:var(--ink-soft); margin-top:5px; font-variant-numeric:tabular-nums; }
+  .camrow{ display:flex; gap:16px; align-items:flex-end; flex-wrap:wrap; }
+  .camstate{ text-align:center; font-size:10.5px; color:var(--ink-soft); }
+  .typerow > div{ padding:8px 0; border-bottom:1px solid var(--line-2); }
+  .typerow > div:last-child{ border-bottom:0; }
+
+  footer{ margin-top:44px; color:var(--ink-soft); font-size:13px; text-align:center; }
+  footer b{ color:var(--ink); }
+  a.inline{ color:var(--primary); }
+
+  @media (max-width:820px){
+    .hero{ grid-template-columns:1fr; }
+    .hero .thesis{ order:1; } .hero .hero-phone{ order:2; }
+  }
+</style>
+
+<div class="wrap">
+
+  <!-- ============ HEADER ============ -->
+  <div class="top">
+    <div class="brand">
+      <svg class="brandmark" viewBox="0 0 48 48" aria-hidden="true">
+        <g fill="none" stroke="var(--primary)" stroke-width="2.2">
+          <ellipse cx="24" cy="14" rx="4.2" ry="7"/><ellipse cx="34" cy="20" rx="4.2" ry="7" transform="rotate(60 34 20)"/>
+          <ellipse cx="34" cy="30" rx="4.2" ry="7" transform="rotate(120 34 30)"/><ellipse cx="24" cy="36" rx="4.2" ry="7"/>
+          <ellipse cx="14" cy="30" rx="4.2" ry="7" transform="rotate(60 14 30)"/><ellipse cx="14" cy="20" rx="4.2" ry="7" transform="rotate(120 14 20)"/>
+        </g>
+        <circle cx="24" cy="25" r="6.5" fill="var(--gold)"/><circle cx="24" cy="25" r="10" fill="var(--gold)" opacity=".28"/>
+      </svg>
+      <div>
+        <h1>Camumila <span style="color:var(--ink-soft);font-weight:400;">·</span> Matemática</h1>
+        <div class="sub">Entenda de verdade. Com calma.</div>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <button class="toggle" id="themeBtn" aria-label="Alternar tema claro e escuro">
+      <span id="themeIcon">◐</span> <span id="themeTxt">Tema</span>
+    </button>
+  </div>
+
+  <p class="kicker">Mockup de produto · método Feynman</p>
+  <p class="lede">O app onde você só sobe de nível quando consegue <em>ensinar</em> o conceito de volta.</p>
+  <p class="note">Um passeio pelas telas-chave. A casca de hábito é do Duolingo; o coração — o aluno explica com as próprias palavras e uma IA avalia a explicação — não existe em nenhum outro app. Alterne o tema: claro = papel de camomila, escuro = lousa de giz.</p>
+
+  <!-- ============ HERO: ESTÚDIO FEYNMAN ============ -->
+  <section class="hero">
+    <div class="thesis">
+      <p class="kicker">A tela que é o produto</p>
+      <h2>Estúdio Feynman: você <em>ensina a Cami</em>, e ela te faz a pergunta que revela a lacuna.</h2>
+      <div class="quote">Múltipla escolha é aquecimento. O nó só fecha quando a <b>explicação livre</b> passa na rubrica — correção, o <b>porquê</b>, e nada de decoreba. A Cami é o vaga-lume que você ilumina: a barriga acende conforme o entendimento cresce.</div>
+      <div class="pillrow">
+        <span class="pill">🎤 <b>Falar</b>, escrever ou desenhar</span>
+        <span class="pill">🪜 <b>Dica socrática</b>, nunca a resposta</span>
+        <span class="pill">🏅 <b>Anel dourado</b> só com maestria</span>
+      </div>
+    </div>
+
+    <!-- PHONE: Estúdio (captura) -->
+    <div class="phone hero-phone">
+      <div class="notch"></div>
+      <div class="screen">
+        <div class="status"><span>9:41</span><span class="r">semana 3 · 🔥12</span></div>
+        <div class="appbar" style="padding-bottom:4px;">
+          <span class="chipmini" style="background:transparent;border:0;padding-left:0;">✕</span>
+          <span class="grow" style="text-align:center;font-size:12.5px;font-weight:700;">Estúdio Feynman</span>
+          <span class="chipmini">✏️</span>
+        </div>
+        <div class="body">
+          <!-- Cami confusa pergunta -->
+          <div class="cami-line">
+            <svg width="46" height="46" viewBox="0 0 60 60" aria-label="Cami, confusa">
+              <ellipse cx="18" cy="24" rx="9" ry="5" fill="var(--teal-2)" opacity=".35" transform="rotate(-25 18 24)"/>
+              <ellipse cx="42" cy="24" rx="9" ry="5" fill="var(--teal-2)" opacity=".35" transform="rotate(25 42 24)"/>
+              <circle class="glow-belly" cx="30" cy="34" r="17" fill="var(--gold)" opacity=".22"/>
+              <circle cx="30" cy="34" r="13" fill="var(--primary)"/>
+              <path d="M30 24 a11 11 0 0 1 11 11 v3 a11 11 0 0 1 -22 0 v-3 a11 11 0 0 1 11 -11z" fill="var(--primary)"/>
+              <circle class="glow-belly" cx="30" cy="39" r="6.5" fill="var(--gold-lite)"/>
+              <circle cx="25" cy="31" r="2" fill="#fff"/><circle cx="35" cy="31" r="2" fill="#fff"/>
+              <path d="M22 26 q3 -3 6 -1" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+              <path d="M25 20 q-4 -7 -8 -8" stroke="var(--primary)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+              <path d="M35 20 q4 -7 8 -8" stroke="var(--primary)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+              <circle cx="17" cy="12" r="1.8" fill="var(--gold)"/><circle cx="43" cy="12" r="1.8" fill="var(--gold)"/>
+            </svg>
+            <div class="bubble">Meu irmão disse "é só inverter e multiplicar"… mas <b>por que</b> inverte? E por que dividir deu <b>mais</b>? 🤔</div>
+          </div>
+
+          <!-- prompt andaimado -->
+          <div class="card board" style="padding:11px;">
+            <div class="tiny muted" style="margin-bottom:8px;">Explique com <b>suas</b> palavras por que
+              <span class="eq"><span class="frac"><span class="n">3</span><span class="d">4</span></span> ÷ <span class="frac"><span class="n">1</span><span class="d">2</span></span></span> dá mais de 1:</div>
+            <div class="checklist">
+              <div class="cl done"><span class="mark">✓</span> o que a divisão está perguntando</div>
+              <div class="cl gap"><span class="mark">○</span> por que ÷½ <b>dobra</b></div>
+              <div class="cl"><span class="mark">○</span> o que isso tem a ver com "inverso"</div>
+            </div>
+          </div>
+
+          <!-- canvas com fala do aluno -->
+          <div class="tabs" style="margin-bottom:-3px;">
+            <div class="tab on">🎤 Falar</div><div class="tab">⌨️ Escrever</div><div class="tab">✏️ Desenhar</div>
+          </div>
+          <div class="canvas">"dividir é ver quantas metades cabem… em ¾ cabe umas 1 e meia, então dá mais que 1—"<span style="opacity:.5;">▍</span></div>
+        </div>
+        <div style="padding:0 16px 12px;">
+          <button class="btn">Enviar pra Cami ▸</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <div class="galhead">
+    <p class="kicker">as outras telas-chave</p>
+    <h3>Da fila do dia ao selo de maestria</h3>
+  </div>
+
+  <div class="gallery">
+
+    <!-- 1. HOJE -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar">
+            <span class="hi">Bom dia, Ana ☀️</span><span class="grow"></span>
+            <span class="chipmini flame">🔥 12</span><span class="chipmini">💎 240</span>
+          </div>
+          <div class="body">
+            <div class="card" style="background:linear-gradient(150deg,var(--surface),var(--board));">
+              <div class="tiny muted">continuar</div>
+              <div style="display:flex;align-items:center;gap:12px;margin-top:6px;">
+                <div style="flex:1;">
+                  <div class="card-title">Divisão de frações</div>
+                  <div class="tiny muted">Fase 5 · Estúdio Feynman</div>
+                </div>
+                <div class="ringwrap"><div class="ring" style="--p:64%;"></div><span class="val">64</span></div>
+              </div>
+              <button class="btn" style="margin-top:11px;">Retomar ▸</button>
+            </div>
+
+            <div class="tiny muted" style="margin:2px 2px -4px;">Sua meta de hoje · <b style="color:var(--ink);">2 de 3 atos de compreensão</b></div>
+
+            <div class="card" style="display:flex;gap:10px;align-items:center;">
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;font-size:12px;"><span>🔁 Revisão pronta</span><span class="icap">A</span></div>
+                <div class="tiny muted">4 cards no ponto ideal (FSRS)</div>
+              </div>
+            </div>
+            <div class="card" style="display:flex;gap:10px;align-items:center;border-color:color-mix(in srgb,var(--gold) 40%,var(--line));">
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;font-size:12px;"><span>💡 Ensinar pendente</span><span class="icap C">C+I</span></div>
+                <div class="tiny muted">"Razão e proporção" espera sua explicação</div>
+              </div>
+            </div>
+
+            <div class="cami-line" style="margin-top:2px;">
+              <svg width="34" height="34" viewBox="0 0 60 60" aria-hidden="true">
+                <circle class="glow-belly" cx="30" cy="34" r="16" fill="var(--gold)" opacity=".22"/>
+                <circle cx="30" cy="33" r="13" fill="var(--primary)"/>
+                <circle class="glow-belly" cx="30" cy="38" r="6" fill="var(--gold-lite)"/>
+                <circle cx="26" cy="30" r="1.8" fill="#fff"/><circle cx="34" cy="30" r="1.8" fill="#fff"/>
+              </svg>
+              <div class="bubble" style="font-size:12.5px;">Aposto que você não explica por que 0,999… = 1 😏</div>
+            </div>
+          </div>
+          <nav class="nav">
+            <a class="on" href="#"><span class="ic">🔥</span>Hoje</a>
+            <a href="#"><span class="ic">🌳</span>Mapa</a>
+            <a href="#"><span class="ic">🏋️</span>Praticar</a>
+            <a href="#"><span class="ic">🔁</span>Revisar</a>
+            <a href="#"><span class="ic">👤</span>Perfil</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Hoje</span>
+        <h4>O hábito honesto</h4>
+        <p>Streak, meta e fila do dia — mas a barra só enche com <b>atos de compreensão</b>, nunca com cliques.</p>
+      </div>
+    </div>
+
+    <!-- 2. MAPA -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar"><span class="hi">Mapa · Álgebra</span><span class="grow"></span><span class="chipmini">🔍</span></div>
+          <div class="body">
+            <div class="card board" style="padding:11px;">
+              <div style="display:flex;justify-content:space-between;font-size:12px;"><span>Cobertura</span><b>62% · 0 lacunas críticas</b></div>
+              <div class="icmeter" style="margin-top:8px;"><div class="track"><div class="fill" style="width:62%;"></div></div></div>
+            </div>
+
+            <svg viewBox="0 0 260 250" style="width:100%;height:250px;" aria-label="Grafo de pré-requisitos">
+              <g stroke="var(--line)" stroke-width="2" fill="none">
+                <path d="M60 40 L60 96"/><path d="M60 40 L150 96"/><path d="M60 96 L110 150"/>
+                <path d="M150 96 L110 150"/><path d="M150 96 L205 150"/><path d="M110 150 L110 205"/><path d="M205 150 L110 205"/>
+              </g>
+              <!-- dominado -->
+              <g><circle cx="60" cy="40" r="19" fill="var(--good)"/><text x="60" y="45" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">✓</text></g>
+              <g><circle cx="150" cy="96" r="19" fill="var(--good)"/><text x="150" y="101" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">✓</text></g>
+              <!-- em progresso -->
+              <g><circle cx="60" cy="96" r="19" fill="var(--surface)" stroke="var(--primary)" stroke-width="3.5"/><text x="60" y="101" text-anchor="middle" fill="var(--primary)" font-size="12" font-weight="700">64</text></g>
+              <!-- disponível -->
+              <g><circle cx="110" cy="150" r="19" fill="var(--surface)" stroke="var(--teal-2)" stroke-width="2.5" stroke-dasharray="4 3"/><text x="110" y="155" text-anchor="middle" fill="var(--ink-soft)" font-size="14">▸</text></g>
+              <!-- revisar -->
+              <g><circle cx="205" cy="150" r="19" fill="var(--gold)"/><text x="205" y="155" text-anchor="middle" fill="var(--ink)" font-size="15">🔁</text></g>
+              <!-- bloqueado -->
+              <g opacity=".55"><circle cx="110" cy="205" r="19" fill="var(--board)" stroke="var(--line)" stroke-width="2"/><text x="110" y="210" text-anchor="middle" font-size="14">🔒</text></g>
+            </svg>
+
+            <div class="card" style="padding:10px 12px;">
+              <div class="legend">
+                <span class="lg"><span class="dot" style="background:var(--good)"></span>Dominado</span>
+                <span class="lg"><span class="dot" style="background:var(--primary)"></span>Em progresso</span>
+                <span class="lg"><span class="dot" style="background:var(--teal-2)"></span>Disponível</span>
+                <span class="lg"><span class="dot" style="background:var(--gold)"></span>Revisar</span>
+                <span class="lg"><span class="dot" style="background:var(--ink-faint)"></span>Bloqueado</span>
+              </div>
+            </div>
+          </div>
+          <nav class="nav">
+            <a href="#"><span class="ic">🔥</span>Hoje</a>
+            <a class="on" href="#"><span class="ic">🌳</span>Mapa</a>
+            <a href="#"><span class="ic">🏋️</span>Praticar</a>
+            <a href="#"><span class="ic">🔁</span>Revisar</a>
+            <a href="#"><span class="ic">👤</span>Perfil</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Mapa</span>
+        <h4>O grafo sem lacunas</h4>
+        <p>Cada nó abre só quando os pré-requisitos estão dominados. O cadeado mostra <b>qual</b> conceito falta.</p>
+      </div>
+    </div>
+
+    <!-- 3. DETALHE DO NÓ -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar"><span class="chipmini" style="background:transparent;border:0;padding-left:0;">‹ Mapa</span><span class="grow"></span></div>
+          <div class="body">
+            <div><span class="lvl f">Fundamental · EF7</span></div>
+            <div class="card-title" style="font-family:var(--serif);font-size:19px;line-height:1.2;">Por que dividir frações é multiplicar pelo inverso</div>
+            <div class="tiny" style="font-style:italic;color:var(--ink-soft);">"Dividir por uma fração é perguntar 'quantas cabem?' — como cada inteiro cabe 'denominador' vezes, dividir vira multiplicar pelo inverso."</div>
+
+            <div class="card board" style="padding:11px;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;">Pré-requisitos</div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;">
+                <span class="chipmini" style="color:var(--good);">✓ significado da fração</span>
+                <span class="chipmini" style="color:var(--good);">✓ multiplicação</span>
+                <span class="chipmini" style="color:var(--good);">✓ equivalentes</span>
+              </div>
+            </div>
+
+            <div class="card" style="padding:11px;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;">Você vai saber quando conseguir…</div>
+              <ul style="margin:7px 0 0;padding-left:18px;font-size:12px;color:var(--ink);">
+                <li>reformular como "quantos X cabem em Y"</li>
+                <li>explicar por que ÷½ = ×2</li>
+                <li>reconhecer que o resultado pode ser <b>maior</b></li>
+              </ul>
+            </div>
+
+            <div class="card" style="padding:10px 12px;border-color:color-mix(in srgb,var(--gold) 40%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface));">
+              <div class="tiny"><b>⚠ Erro comum:</b> achar que <span class="eq"><span class="frac"><span class="n">1</span><span class="d">2</span></span>+<span class="frac"><span class="n">1</span><span class="d">3</span></span>=<span class="frac"><span class="n">2</span><span class="d">5</span></span></span> — a Cami vai te testar nisso.</div>
+            </div>
+          </div>
+          <div style="padding:0 16px 14px;display:flex;flex-direction:column;gap:8px;">
+            <button class="btn">Estudar</button>
+            <button class="btn ghost">Só quero ensinar ▸</button>
+          </div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Detalhe do nó</span>
+        <h4>A carta do conceito</h4>
+        <p>Essência em uma frase, critérios de maestria e o erro comum. "Só quero ensinar" pula direto ao teste de honestidade.</p>
+      </div>
+    </div>
+
+    <!-- 4. AVALIAÇÃO / SOCRÁTICO -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">Estúdio Feynman</span></div>
+          <div class="appbar" style="padding-bottom:2px;"><span class="grow" style="text-align:center;font-size:12.5px;font-weight:700;">Cami está pensando…</span></div>
+          <div class="body">
+            <div class="card" style="padding:12px;">
+              <div class="tiny muted" style="margin-bottom:9px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;">Sua explicação — o que a Cami entendeu</div>
+              <div class="rub">
+                <div class="rr"><span class="lab">O que é dividir</span><span class="bar"><span style="width:90%;"></span></span><span class="pct">✓</span></div>
+                <div class="rr gap"><span class="lab">Por que ÷½ dobra</span><span class="bar"><span style="width:22%;"></span></span><span class="pct">○</span></div>
+                <div class="rr"><span class="lab">Ligação com "inverso"</span><span class="bar"><span style="width:80%;"></span></span><span class="pct">✓</span></div>
+              </div>
+            </div>
+
+            <div class="card board" style="padding:11px;">
+              <div class="tiny muted">Índice de Compreensão</div>
+              <div class="icmeter" style="margin-top:8px;">
+                <div class="track"><div class="fill" style="width:63%;"></div><div class="thr" style="left:75%;"></div></div>
+                <b style="font-variant-numeric:tabular-nums;">63</b>
+              </div>
+              <div class="xs muted" style="margin-top:5px;">🌿 Broto — falta chegar a <b>75</b> (linha dourada) para fechar o nó.</div>
+            </div>
+
+            <div class="cami-line">
+              <svg width="42" height="42" viewBox="0 0 60 60" aria-label="Cami, curiosa">
+                <circle class="glow-belly" cx="30" cy="34" r="16" fill="var(--gold)" opacity=".24"/>
+                <circle cx="30" cy="33" r="13" fill="var(--primary)"/>
+                <circle class="glow-belly" cx="30" cy="38" r="6" fill="var(--gold-lite)"/>
+                <circle cx="26" cy="30" r="1.9" fill="#fff"/><circle cx="34" cy="30" r="1.9" fill="#fff"/>
+                <path d="M26 37 q4 3 8 0" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+              <div class="bubble">Boa! Mas ainda não entendi <b>de onde vem o 2</b>… quantas metades cabem em <b>1</b> inteiro? 🪜</div>
+            </div>
+            <div class="xs muted" style="text-align:center;">dica socrática · degrau 1 de 3 — nunca a resposta</div>
+          </div>
+          <div style="padding:0 16px 14px;"><button class="btn">Explicar de novo ✍️</button></div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Avaliação</span>
+        <h4>Feedback que aponta a lacuna</h4>
+        <p>A rubrica mostra o critério que faltou; a Cami faz a pergunta que destrava — sem entregar a resposta. IC abaixo de 75 → o nó não fecha.</p>
+      </div>
+    </div>
+
+    <!-- 5. MAESTRIA / SELO -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen" style="background:radial-gradient(120% 70% at 50% 22%, color-mix(in srgb,var(--gold) 22%, var(--paper)), var(--paper));">
+          <div class="status"><span>9:41</span><span class="r">🔥 12</span></div>
+          <div class="body" style="justify-content:center;align-items:center;text-align:center;gap:14px;">
+            <svg width="120" height="120" viewBox="0 0 120 120" aria-label="Cami iluminada, comemorando">
+              <circle class="glow-belly" cx="60" cy="66" r="42" fill="var(--gold)" opacity=".28"/>
+              <circle class="glow-belly" cx="60" cy="66" r="30" fill="var(--gold)" opacity=".35"/>
+              <ellipse cx="34" cy="46" rx="16" ry="8" fill="var(--teal-2)" opacity=".4" transform="rotate(-25 34 46)"/>
+              <ellipse cx="86" cy="46" rx="16" ry="8" fill="var(--teal-2)" opacity=".4" transform="rotate(25 86 46)"/>
+              <circle cx="60" cy="64" r="26" fill="var(--primary)"/>
+              <circle class="glow-belly" cx="60" cy="72" r="13" fill="var(--gold-lite)"/>
+              <circle cx="52" cy="58" r="3" fill="#fff"/><circle cx="68" cy="58" r="3" fill="#fff"/>
+              <path d="M50 68 q10 8 20 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M50 38 q-6 -12 -14 -13" stroke="var(--primary)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M70 38 q6 -12 14 -13" stroke="var(--primary)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <g stroke="var(--gold-deep)" stroke-width="2" stroke-linecap="round">
+                <path d="M18 30 l-6 -5"/><path d="M104 30 l6 -5"/><path d="M22 96 l-7 4"/><path d="M98 96 l7 4"/>
+              </g>
+            </svg>
+            <div style="font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15;">🏅 Maestria:<br>divisão de frações</div>
+            <div style="font-family:var(--hand);font-size:16px;color:var(--primary);">Você não decorou — você explicou.</div>
+            <div style="display:flex;gap:10px;">
+              <span class="chipmini" style="font-size:13px;padding:7px 12px;">+25 XP</span>
+              <span class="chipmini flame" style="font-size:13px;padding:7px 12px;">🔥 streak 13</span>
+            </div>
+            <div class="card" style="padding:10px 12px;width:88%;">
+              <div class="tiny muted">Desbloqueou</div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:4px;justify-content:center;">
+                <span class="lvl f">EF7</span><b style="font-size:13px;">Expressões com frações mistas ▸</b>
+              </div>
+            </div>
+          </div>
+          <div style="padding:0 16px 16px;"><button class="btn gold">Continuar ▸</button></div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Maestria</span>
+        <h4>O selo que significa algo</h4>
+        <p>O anel vira <b>dourado</b> e o dependente abre — porque a explicação passou, não porque houve grind. Celebração termina em significado.</p>
+      </div>
+    </div>
+
+    <!-- 6. REVISAR (FSRS) -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar"><span class="hi">Revisar</span><span class="grow"></span><span class="chipmini">4</span></div>
+          <div class="body">
+            <div class="card" style="padding:11px;">
+              <div class="tiny muted">no ponto ideal de revisão · <b style="color:var(--ink);">FSRS</b></div>
+              <div class="icmeter" style="margin-top:9px;"><div class="track"><div class="fill" style="width:38%;background:linear-gradient(90deg,var(--gold-deep),var(--gold));"></div></div><span class="tiny">4 cards</span></div>
+            </div>
+            <div class="card board" style="flex:1;display:flex;flex-direction:column;gap:12px;justify-content:center;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.09em;font-weight:700;">Reexplicar em 1 frase</div>
+              <div style="font-family:var(--serif);font-size:18px;line-height:1.25;">Por que dividir por <span class="eq"><span class="frac"><span class="n">1</span><span class="d">2</span></span></span> dá <b>mais</b>, e não menos?</div>
+              <div class="canvas" style="min-height:70px;">"porque cada inteiro tem 2 metades, então perguntar 'quantas metades' dobra…"</div>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <button class="btn ghost" style="font-size:12px;">De novo</button>
+              <button class="btn" style="font-size:12px;">Lembrei ✓</button>
+            </div>
+          </div>
+          <nav class="nav">
+            <a href="#"><span class="ic">🔥</span>Hoje</a>
+            <a href="#"><span class="ic">🌳</span>Mapa</a>
+            <a href="#"><span class="ic">🏋️</span>Praticar</a>
+            <a class="on" href="#"><span class="ic">🔁</span>Revisar</a>
+            <a href="#"><span class="ic">👤</span>Perfil</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Revisar</span>
+        <h4>Repetição espaçada que reexplica</h4>
+        <p>O "card" não é "3/4 ÷ 1/2 = ?" — é uma <b>reconvocação Feynman</b>. Revisar é reexplicar, não reler.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ GALLERY 2: aquisição e progresso ============ -->
+  <div class="galhead">
+    <p class="kicker">antes e depois da lição</p>
+    <h3>Aquisição, diagnóstico e progresso</h3>
+  </div>
+
+  <div class="gallery">
+
+    <!-- 7. ONBOARDING -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="body" style="gap:14px;padding-top:14px;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;">
+              <svg width="58" height="58" viewBox="0 0 60 60" aria-label="Cami curiosa">
+                <circle class="glow-belly" cx="30" cy="34" r="16" fill="var(--gold)" opacity=".24"/>
+                <circle cx="30" cy="33" r="13" fill="var(--primary)"/><circle class="glow-belly" cx="30" cy="38" r="6.5" fill="var(--gold-lite)"/>
+                <circle cx="26" cy="30" r="2" fill="#fff"/><circle cx="34" cy="30" r="2" fill="#fff"/>
+                <path d="M25 20 q-4 -7 -8 -8" stroke="var(--primary)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <path d="M35 20 q4 -7 8 -8" stroke="var(--primary)" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <circle cx="17" cy="12" r="1.8" fill="var(--gold)"/><circle cx="43" cy="12" r="1.8" fill="var(--gold)"/>
+              </svg>
+              <div style="font-family:var(--serif);font-size:19px;font-weight:600;">Vamos montar seu caminho.</div>
+              <div class="tiny muted">Por que você quer aprender matemática?</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="card" style="padding:11px;display:flex;gap:9px;align-items:center;border-color:var(--primary);"><span style="font-size:17px;">🎓</span><b style="font-size:13px;">Escola / ENEM</b></div>
+              <div class="card" style="padding:11px;display:flex;gap:9px;align-items:center;"><span style="font-size:17px;">🏛️</span><span style="font-size:13px;">Faculdade</span></div>
+              <div class="card" style="padding:11px;display:flex;gap:9px;align-items:center;"><span style="font-size:17px;">💡</span><span style="font-size:13px;">Curiosidade pura</span></div>
+              <div class="card" style="padding:11px;display:flex;gap:9px;align-items:center;"><span style="font-size:17px;">🧱</span><span style="font-size:13px;">Recuperar a base</span></div>
+            </div>
+            <div style="display:flex;gap:6px;justify-content:center;margin-top:2px;">
+              <span style="width:22px;height:6px;border-radius:99px;background:var(--primary);"></span>
+              <span style="width:6px;height:6px;border-radius:99px;background:var(--ring-track);"></span>
+              <span style="width:6px;height:6px;border-radius:99px;background:var(--ring-track);"></span>
+              <span style="width:6px;height:6px;border-radius:99px;background:var(--ring-track);"></span>
+            </div>
+          </div>
+          <div style="padding:0 16px 16px;"><button class="btn">Continuar ▸</button></div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Onboarding</span>
+        <h4>Intenção primeiro</h4>
+        <p>Motivação → faixa → meta → lembrete. Define o tom e a trilha antes de qualquer conteúdo.</p>
+      </div>
+    </div>
+
+    <!-- 8. DIAGNÓSTICO -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar" style="padding-bottom:2px;"><span class="grow" style="text-align:center;font-size:12.5px;font-weight:700;">Onde você está?</span></div>
+          <div class="body">
+            <div>
+              <div class="xs muted" style="margin-bottom:5px;">estimando seu mapa… item 9 de ~12</div>
+              <div class="icmeter"><div class="track"><div class="fill" style="width:72%;"></div></div></div>
+            </div>
+            <div class="card board" style="flex:1;display:flex;flex-direction:column;gap:14px;justify-content:center;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;">Sem contas na mão — qual é maior?</div>
+              <div class="eq" style="font-size:22px;text-align:center;"><span class="frac"><span class="n">3</span><span class="d">5</span></span> <span style="opacity:.5;">ou</span> <span class="frac"><span class="n">1</span><span class="d">2</span></span></div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <div class="card" style="padding:10px;text-align:center;font-size:13px;">3/5 é maior</div>
+                <div class="card" style="padding:10px;text-align:center;font-size:13px;">1/2 é maior</div>
+                <div class="card" style="padding:10px;text-align:center;font-size:13px;">são iguais</div>
+              </div>
+            </div>
+            <div class="tiny" style="text-align:center;color:var(--primary);">🤷 Não sei — <span class="muted">e tudo bem, é um sinal válido (sem punição).</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Diagnóstico</span>
+        <h4>Colocação curta + 1 explicação</h4>
+        <p>~12 itens que podam o grafo por cima e por baixo. "Não sei" informa, não penaliza. Uma micro-explicação livre já calibra a rubrica.</p>
+      </div>
+    </div>
+
+    <!-- 9. PONTO DE PARTIDA -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="body" style="padding-top:14px;">
+            <div style="font-family:var(--serif);font-size:20px;font-weight:600;">Seu ponto de partida 🌱</div>
+            <div class="tiny muted" style="margin-top:-4px;">Achamos onde sua base está firme e onde tem buraco.</div>
+
+            <div class="card" style="padding:12px;display:flex;flex-direction:column;gap:10px;">
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:11.5px;"><span>Frações</span><b>40% · 1 lacuna</b></div>
+                <div class="icmeter" style="margin-top:5px;"><div class="track"><div class="fill" style="width:40%;"></div></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:11.5px;"><span>Inteiros e sinais</span><b>72%</b></div>
+                <div class="icmeter" style="margin-top:5px;"><div class="track"><div class="fill" style="width:72%;"></div></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:11.5px;"><span>Álgebra inicial</span><b>10%</b></div>
+                <div class="icmeter" style="margin-top:5px;"><div class="track"><div class="fill" style="width:10%;background:linear-gradient(90deg,var(--ink-faint),var(--teal-2));"></div></div></div>
+              </div>
+            </div>
+
+            <div class="card board" style="padding:12px;border-color:var(--primary);">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;">Comece por aqui — destrava muitos nós</div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:7px;">
+                <span class="lvl f">EF7</span><b style="font-size:13.5px;">Somar frações com denominadores diferentes</b>
+              </div>
+            </div>
+          </div>
+          <div style="padding:0 16px 16px;"><button class="btn">Começar ▸</button></div>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Resultado</span>
+        <h4>Uma lacuna que destrava muitas</h4>
+        <p>Em vez de "faça o curso do começo", aponta o nó-raiz de maior impacto. Cobertura honesta por área.</p>
+      </div>
+    </div>
+
+    <!-- 10. PERFIL / MAESTRIA -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar" style="gap:10px;">
+            <svg width="34" height="34" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="33" r="14" fill="var(--primary)"/><circle cx="30" cy="38" r="6" fill="var(--gold-lite)"/><circle cx="26" cy="30" r="1.8" fill="#fff"/><circle cx="34" cy="30" r="1.8" fill="#fff"/></svg>
+            <div><div class="hi" style="font-size:14px;">Ana</div><div class="xs" style="color:var(--primary);font-weight:700;">Explicadora de Frações</div></div>
+          </div>
+          <div class="body">
+            <div style="display:flex;gap:8px;">
+              <div class="card" style="flex:1;padding:10px;text-align:center;"><div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;">18</div><div class="xs muted">nós dominados</div></div>
+              <div class="card" style="flex:1;padding:10px;text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--gold-deep);">82</div><div class="xs muted">IC médio</div></div>
+              <div class="card" style="flex:1;padding:10px;text-align:center;"><div style="font-size:18px;font-weight:800;">🔥13</div><div class="xs muted">chama</div></div>
+            </div>
+
+            <div class="card" style="padding:12px;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-bottom:9px;">Mapa de maestria — sem lacunas</div>
+              <div style="display:grid;grid-template-columns:repeat(9,1fr);gap:4px;">
+                <!-- heatmap: dominado(good) em progresso(primary) disponivel(teal faint) bloqueado(line) -->
+                <span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--primary);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span>
+                <span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--gold);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--primary);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:color-mix(in srgb,var(--teal-2) 45%,transparent);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--primary);"></span>
+                <span style="aspect-ratio:1;border-radius:4px;background:var(--good);"></span><span style="aspect-ratio:1;border-radius:4px;background:color-mix(in srgb,var(--teal-2) 45%,transparent);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span><span style="aspect-ratio:1;border-radius:4px;background:color-mix(in srgb,var(--teal-2) 45%,transparent);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span><span style="aspect-ratio:1;border-radius:4px;background:var(--line);"></span>
+              </div>
+            </div>
+
+            <div class="card" style="padding:12px;">
+              <div class="xs muted" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-bottom:8px;">Conquistas de entendimento</div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <span class="chipmini">🧠 Sem Jargão</span><span class="chipmini">🔍 Caça-Erros</span><span class="chipmini">♻️ Refinador</span><span class="chipmini" style="opacity:.5;">🧭 Sem Lacunas</span>
+              </div>
+            </div>
+          </div>
+          <nav class="nav">
+            <a href="#"><span class="ic">🔥</span>Hoje</a>
+            <a href="#"><span class="ic">🌳</span>Mapa</a>
+            <a href="#"><span class="ic">🏋️</span>Praticar</a>
+            <a href="#"><span class="ic">🔁</span>Revisar</a>
+            <a class="on" href="#"><span class="ic">👤</span>Perfil</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Perfil</span>
+        <h4>Maestria retida, não XP</h4>
+        <p>O heatmap mostra a cobertura "sem lacunas". Título e conquistas falam de <b>entendimento</b> — "Sem Jargão", "Caça-Erros" — não de tempo no app.</p>
+      </div>
+    </div>
+
+    <!-- 11. PRATICAR (hub) -->
+    <div class="unit">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status"><span>9:41</span><span class="r">▮▮▮ 5G</span></div>
+          <div class="appbar"><span class="hi">Praticar</span></div>
+          <div class="body">
+            <div class="card" style="padding:12px;display:flex;gap:11px;align-items:center;border-color:color-mix(in srgb,var(--gold) 40%,var(--line));">
+              <span style="font-size:22px;">🐞</span>
+              <div style="flex:1;"><div class="card-title" style="font-size:13.5px;">Modo Erro</div><div class="xs muted">3 nós onde a misconception voltou</div></div>
+              <span class="chipmini">3</span>
+            </div>
+            <div class="card" style="padding:12px;display:flex;gap:11px;align-items:center;">
+              <span style="font-size:22px;">⚡</span>
+              <div style="flex:1;"><div class="card-title" style="font-size:13.5px;">Desafio-relâmpago</div><div class="xs muted">6 itens, contra o relógio</div></div>
+            </div>
+            <div class="card" style="padding:12px;display:flex;gap:11px;align-items:center;">
+              <span style="font-size:22px;">🎲</span>
+              <div style="flex:1;"><div class="card-title" style="font-size:13.5px;">Ensinar aleatório</div><div class="xs muted">a Cami escolhe um nó dominado — prove que ainda sabe</div></div>
+              <span class="icap C">C+I</span>
+            </div>
+            <div class="card" style="padding:12px;display:flex;gap:11px;align-items:center;opacity:.85;">
+              <span style="font-size:22px;">📝</span>
+              <div style="flex:1;"><div class="card-title" style="font-size:13.5px;">Simulado ENEM</div><div class="xs muted">questões de prova, mapeadas ao grafo</div></div>
+              <span class="chipmini" style="color:var(--gold-deep);">✦ Plus</span>
+            </div>
+          </div>
+          <nav class="nav">
+            <a href="#"><span class="ic">🔥</span>Hoje</a>
+            <a href="#"><span class="ic">🌳</span>Mapa</a>
+            <a class="on" href="#"><span class="ic">🏋️</span>Praticar</a>
+            <a href="#"><span class="ic">🔁</span>Revisar</a>
+            <a href="#"><span class="ic">👤</span>Perfil</a>
+          </nav>
+        </div>
+      </div>
+      <div class="cap">
+        <span class="tag">Praticar</span>
+        <h4>Inclui "ensinar aleatório"</h4>
+        <p>O <b>Modo Erro</b> ataca misconceptions que reativaram. "Ensinar aleatório" é retrieval Feynman: reexplicar um nó já dominado.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ DESIGN SYSTEM ============ -->
+  <section class="ds">
+    <p class="kicker">a linguagem visual</p>
+    <h3>Sistema de design — "Calma + Rigor"</h3>
+    <div class="grid">
+
+      <div>
+        <div class="card-title" style="margin-bottom:12px;">Paleta</div>
+        <div class="swatches">
+          <div class="sw"><div class="chip" style="background:#0F766E;"></div><small>teal 766E</small></div>
+          <div class="sw"><div class="chip" style="background:#14B8A6;"></div><small>teal B8A6</small></div>
+          <div class="sw"><div class="chip" style="background:#F5B301;"></div><small>gold B301</small></div>
+          <div class="sw"><div class="chip" style="background:#FFC93C;"></div><small>gold C93C</small></div>
+          <div class="sw"><div class="chip" style="background:#F6F4EE;"></div><small>papel EE</small></div>
+          <div class="sw"><div class="chip" style="background:#0E1717;"></div><small>lousa 17</small></div>
+        </div>
+        <div class="card-title" style="margin:16px 0 8px;">Níveis (Okabe-Ito, daltônico-seguro)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <span class="lvl f">Fundamental</span><span class="lvl m">Médio</span><span class="lvl s">Superior</span><span class="lvl a">Avançado</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="card-title" style="margin-bottom:12px;">Cami — o vaga-lume que você ensina</div>
+        <div class="camrow">
+          <div class="camstate">
+            <svg width="52" height="52" viewBox="0 0 60 60" aria-label="Cami curiosa"><circle cx="30" cy="33" r="14" fill="var(--primary)"/><circle cx="30" cy="38" r="6" fill="var(--gold-lite)"/><circle cx="26" cy="30" r="2" fill="#fff"/><circle cx="34" cy="30" r="2" fill="#fff"/></svg>
+            <div>curiosa</div>
+          </div>
+          <div class="camstate">
+            <svg width="52" height="52" viewBox="0 0 60 60" aria-label="Cami confusa"><circle cx="30" cy="33" r="14" fill="var(--primary)"/><circle cx="30" cy="38" r="5" fill="var(--gold)"/><circle cx="26" cy="30" r="2" fill="#fff"/><circle cx="34" cy="30" r="2" fill="#fff"/><path d="M22 26 q3 -3 6 -1" stroke="#fff" stroke-width="1.6" fill="none"/></svg>
+            <div>confusa</div>
+          </div>
+          <div class="camstate">
+            <svg width="52" height="52" viewBox="0 0 60 60" aria-label="Cami iluminada"><circle class="glow-belly" cx="30" cy="34" r="17" fill="var(--gold)" opacity=".3"/><circle cx="30" cy="33" r="14" fill="var(--primary)"/><circle class="glow-belly" cx="30" cy="38" r="8" fill="var(--gold-lite)"/><circle cx="26" cy="30" r="2" fill="#fff"/><circle cx="34" cy="30" r="2" fill="#fff"/><path d="M25 37 q5 4 10 0" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+            <div>iluminada</div>
+          </div>
+        </div>
+        <p class="tiny muted" style="margin-top:12px;">A barriga acende conforme o entendimento cresce — medidor de maestria embutido. Nunca chantageia: se você falha, ela fica <b>curiosa</b>, não decepcionada.</p>
+      </div>
+
+      <div>
+        <div class="card-title" style="margin-bottom:8px;">Tipografia</div>
+        <div class="typerow">
+          <div><div style="font-family:var(--serif);font-size:22px;font-weight:600;">Fraunces — display</div><small class="muted xs">heróis, celebração de maestria</small></div>
+          <div><div style="font-family:var(--sans);font-size:16px;">Lexend — interface e corpo</div><small class="muted xs">dyslexia-friendly, piso 16px</small></div>
+          <div><div style="font-family:var(--hand);font-size:17px;color:var(--primary);">Caveat — a fala da Cami</div><small class="muted xs">clima de giz, "explique com suas palavras"</small></div>
+          <div><div style="font-family:var(--mono);font-size:14px;">IBM Plex Mono — código</div><small class="muted xs">matemática computacional</small></div>
+        </div>
+        <p class="tiny muted" style="margin-top:10px;">Anel de maestria, botões-slab pressionáveis, KaTeX para matemática, WCAG 2.2 AA como piso, voz como cidadã de 1ª classe.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Mockup conceitual</b> — telas ilustrativas do plano de produto. Em produção: fontes <b>Lexend</b> + <b>Fraunces</b> (aqui, stacks do sistema, pois a CSP do artifact bloqueia fontes externas); matemática via <b>KaTeX</b>.<br>
+    Plano completo em <b>PLANO_APP_MATEMATICA_FEYNMAN.md</b> · currículo (2.801 conceitos) em <b>CURRICULO_MATEMATICA.md</b>.</p>
+  </footer>
+</div>
+
+<script>
+  (function(){
+    var root = document.documentElement, btn = document.getElementById('themeBtn'),
+        icon = document.getElementById('themeIcon'), txt = document.getElementById('themeTxt');
+    function cur(){
+      var a = root.getAttribute('data-theme');
+      if(a) return a;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    function paint(t){ icon.textContent = t==='dark' ? '☾' : '☀'; txt.textContent = t==='dark' ? 'Lousa' : 'Papel'; }
+    paint(cur());
+    btn.addEventListener('click', function(){
+      var next = cur()==='dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next); paint(next);
+    });
+  })();
+</script>

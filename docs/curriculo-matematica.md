@@ -1,0 +1,3618 @@
+# Currículo Completo de Matemática — do Básico ao Avançado
+
+> Currículo hierárquico exaustivo (Área → Subárea → Tema → Conceito) para o app de matemática com método Feynman.
+> Cada **conceito** é um candidato a "nó Feynman" (a menor unidade que o aluno aprende explicando de volta).
+> Níveis: Fundamental · Médio · Superior · Avançado/Pesquisa.
+
+**Totais:** 7 áreas · 128 subáreas · 528 temas · 2801 conceitos.
+
+## Índice de áreas
+
+1. Fundamentos, Números e Aritmética
+2. Álgebra (elementar → abstrata) e Funções
+3. Geometria e Trigonometria
+4. Pré-cálculo, Cálculo e Análise
+5. Matematica Discreta, Algebra Linear e Logica
+6. Probabilidade e Estatistica
+7. Matematica Avancada (Pura e Aplicada)
+
+---
+
+## 1. Fundamentos, Números e Aritmética
+
+### Senso Numérico e Contagem  ·  _[Fundamental]_
+- **Correspondência e Contagem**
+  - Correspondência um-a-um entre objetos e números
+  - Sequência de contagem oral (recitar números em ordem)
+  - Princípio da cardinalidade (o último número contado indica a quantidade total)
+  - Invariância da quantidade ao mudar o arranjo dos objetos
+  - Contagem a partir de um número qualquer (contar 'para cima' desde N)
+  - Subitização (reconhecer pequenas quantidades sem contar)
+  - Contagem em grupos (de 2 em 2, de 5 em 5, de 10 em 10)
+- **Representação de Quantidades**
+  - Reconhecimento de numerais (o símbolo do número)
+  - Escrita de numerais
+  - Associação entre numeral e quantidade
+  - Representação de quantidades com material concreto (dedos, fichas)
+  - Registro de quantidades com marcas/riscos (tally)
+- **Comparação e Ordenação**
+  - Noções de mais, menos e igual
+  - Relações maior que, menor que, igual a
+  - Ordenar números do menor para o maior e vice-versa
+  - Números ordinais (primeiro, segundo, terceiro...)
+  - Antecessor e sucessor de um número
+  - Contagem regressiva
+- **Composição e Decomposição de Quantidades**
+  - Compor um número a partir de partes (5 = 2 + 3)
+  - Decompor um número em partes
+  - Diferentes maneiras de compor a mesma quantidade
+  - Noção inicial de dobro e metade
+  - Noção de número par e número ímpar
+- **Reta Numérica (introdução)**
+  - Números como pontos em uma reta ordenada
+  - Posição relativa de um número na reta
+  - Distância entre números na reta
+  - Contar 'saltos' na reta numérica
+
+### Sistema de Numeração Decimal e Outras Bases  ·  _[Fundamental]_
+- **Valor Posicional (Base 10)**
+  - Agrupamento de dez em dez
+  - Unidade, dezena, centena e unidade de milhar
+  - Valor posicional (o valor de um algarismo depende de sua posição)
+  - Papel do zero como marcador de posição
+  - Regra do 'dez vezes' (cada casa vale 10x a casa à direita e 1/10 da casa à esquerda)
+  - Decomposição de um número pelo valor posicional (347 = 300 + 40 + 7)
+  - Leitura de números de vários algarismos
+  - Escrita de números por extenso
+- **Ordens e Classes**
+  - Agrupamento em ordens (unidade, dezena, centena)
+  - Agrupamento em classes (unidades, milhares, milhões, bilhões)
+  - Leitura de números grandes por classes
+  - Separação de classes por ponto ou espaço
+- **Sistemas de Numeração na História**
+  - Sistema de numeração romano
+  - Sistemas de numeração antigos (egípcio) e sua comparação
+  - Sistema posicional versus não posicional
+  - Ideia de base de um sistema de numeração
+- **Outras Bases Numéricas**
+  - Agrupamento em bases diferentes de dez
+  - Noção de sistema binário (base 2) e sua representação
+  - Conversão da base 10 para outra base
+  - Conversão de outra base para a base 10
+  - Exemplos de agrupamento em base 5 e base 12
+- **Grandes Números e Ordem de Grandeza**
+  - Localizar números de vários algarismos na reta numérica
+  - Noção de escala (contar de 10 em 10, de 100 em 100)
+  - Ordem de grandeza de um número
+
+### As Quatro Operações e suas Propriedades  ·  _[Fundamental]_
+- **Adição**
+  - Adição como juntar quantidades
+  - Adição como acrescentar
+  - Termos da adição (parcelas e soma)
+  - Fatos básicos da adição (memorização até 10 + 10)
+  - Algoritmo da adição com reagrupamento (o 'vai um')
+  - Adição na reta numérica
+  - Adição de números de vários algarismos
+- **Subtração**
+  - Subtração como tirar/retirar
+  - Subtração como comparar (quanto a mais ou a menos)
+  - Subtração como completar (quanto falta)
+  - Termos da subtração (minuendo, subtraendo, diferença)
+  - Algoritmo da subtração com reagrupamento (o 'empresta um')
+  - Relação inversa entre adição e subtração
+  - Subtração na reta numérica
+- **Multiplicação**
+  - Multiplicação como adição de parcelas iguais
+  - Multiplicação como configuração retangular (linhas x colunas)
+  - Multiplicação como princípio multiplicativo de contagem (combinações)
+  - Termos da multiplicação (fatores e produto)
+  - Fatos básicos da multiplicação (tabuada)
+  - Algoritmo da multiplicação por um algarismo
+  - Algoritmo da multiplicação por vários algarismos
+  - Multiplicação por 10, 100 e 1000
+- **Divisão**
+  - Divisão como repartir em partes iguais (partição)
+  - Divisão como medida (quantas vezes cabe)
+  - Termos da divisão (dividendo, divisor, quociente, resto)
+  - Divisão exata e divisão com resto
+  - Relação inversa entre divisão e multiplicação
+  - Algoritmo da divisão (método da chave)
+  - Divisão por 10, 100 e 1000
+  - Interpretação do resto no contexto do problema
+- **Propriedades das Operações**
+  - Propriedade comutativa da adição
+  - Propriedade comutativa da multiplicação
+  - Propriedade associativa da adição
+  - Propriedade associativa da multiplicação
+  - Elemento neutro da adição (zero)
+  - Elemento neutro da multiplicação (um)
+  - Propriedade distributiva da multiplicação em relação à adição
+  - Multiplicação por zero
+  - Não comutatividade da subtração e da divisão
+- **Cálculo Mental e Estimativa Operatória**
+  - Decompor números para somar e subtrair
+  - Arredondar e compensar
+  - Usar dobros e quase-dobros
+  - Contar para frente e para trás
+  - Usar a propriedade distributiva no cálculo mental
+
+### Ordem das Operações e Expressões Numéricas  ·  _[Fundamental]_
+- **Expressões Numéricas**
+  - O que é uma expressão numérica
+  - Leitura e escrita de expressões numéricas
+  - Necessidade de uma convenção de ordem
+- **Regras de Prioridade**
+  - Prioridade da multiplicação e da divisão sobre a adição e a subtração
+  - Multiplicação e divisão resolvidas da esquerda para a direita
+  - Adição e subtração resolvidas da esquerda para a direita
+  - Inclusão de potências e raízes na ordem de prioridade
+- **Símbolos de Agrupamento**
+  - Parênteses e sua prioridade
+  - Colchetes e chaves
+  - Resolução de expressões com agrupamentos aninhados
+  - Efeito dos parênteses sobre o resultado
+- **Aplicação e Erros Comuns**
+  - Traduzir um problema em uma expressão numérica
+  - Verificar o resultado de uma expressão
+  - Erros comuns de ordem das operações
+
+### Divisibilidade, Fatoração, MDC e MMC  ·  _[Fundamental]_
+- **Múltiplos e Divisores**
+  - Conceito de múltiplo de um número
+  - Conceito de divisor (fator) de um número
+  - Relação entre múltiplo e divisor
+  - Conjunto dos múltiplos e conjunto dos divisores de um número
+  - Definição de 'um número é divisível por outro'
+- **Critérios de Divisibilidade**
+  - Divisibilidade por 2
+  - Divisibilidade por 3
+  - Divisibilidade por 4
+  - Divisibilidade por 5
+  - Divisibilidade por 6
+  - Divisibilidade por 9
+  - Divisibilidade por 10
+  - Justificativa (o porquê) dos critérios de divisibilidade
+- **Números Primos e Compostos**
+  - Definição de número primo
+  - Definição de número composto
+  - O caso do número 1 (nem primo nem composto)
+  - Crivo de Eratóstenes
+  - Testar se um número é primo
+- **Fatoração**
+  - Decomposição de um número em fatores primos
+  - Fatoração completa
+  - Teorema fundamental da aritmética (unicidade da fatoração)
+  - Representar a fatoração usando potências
+- **Máximo Divisor Comum (MDC)**
+  - Divisores comuns de dois ou mais números
+  - Definição de MDC
+  - Cálculo do MDC por fatoração
+  - Cálculo do MDC pelo algoritmo de Euclides
+  - Números primos entre si (coprimos)
+  - Aplicação do MDC em problemas
+- **Mínimo Múltiplo Comum (MMC)**
+  - Múltiplos comuns de dois ou mais números
+  - Definição de MMC
+  - Cálculo do MMC por fatoração
+  - Cálculo do MMC por decomposição simultânea
+  - Relação MDC x MMC = produto dos dois números
+  - Aplicação do MMC em problemas
+
+### Frações e Números Racionais  ·  _[Fundamental]_
+- **Conceito de Fração**
+  - Fração como parte de um todo contínuo
+  - Fração como parte de uma coleção/quantidade discreta
+  - Significado do numerador e do denominador
+  - A unidade fracionária 1/b
+  - A fração a/b como 'a' cópias de 1/b
+  - Leitura e escrita de frações
+- **Representações da Fração**
+  - Fração como divisão (a dividido por b)
+  - Fração como razão entre quantidades
+  - Fração como ponto na reta numérica
+  - Representação de frações com áreas e figuras
+  - Representação de frações com conjuntos discretos
+- **Tipos de Fração**
+  - Fração própria
+  - Fração imprópria
+  - Número misto
+  - Conversão entre fração imprópria e número misto
+  - Fração aparente (equivalente a um inteiro)
+- **Frações Equivalentes e Simplificação**
+  - Frações equivalentes (mesma quantidade, escritas diferentes)
+  - Obter equivalentes multiplicando numerador e denominador
+  - Obter equivalentes dividindo numerador e denominador (simplificar)
+  - Fração irredutível
+  - Usar o MDC para simplificar frações
+- **Comparação e Ordenação de Frações**
+  - Comparar frações com o mesmo denominador
+  - Comparar frações com o mesmo numerador
+  - Comparar frações reduzindo ao mesmo denominador
+  - Comparar frações usando a reta numérica
+  - Ordenar um conjunto de frações
+- **Operações com Frações**
+  - Adição de frações com o mesmo denominador
+  - Adição de frações com denominadores diferentes (usar o MMC)
+  - Subtração de frações
+  - Multiplicação de fração por número natural
+  - Multiplicação de fração por fração
+  - Divisão de frações (multiplicar pelo inverso)
+  - Calcular a fração de uma quantidade
+- **Números Racionais**
+  - Definição de número racional
+  - Números racionais na reta numérica
+  - Racionais como decimais finitos ou dízimas periódicas
+  - Densidade dos racionais (entre dois racionais há sempre outro)
+
+### Números Decimais  ·  _[Fundamental]_
+- **Representação Decimal**
+  - Décimos, centésimos e milésimos
+  - Valor posicional das casas após a vírgula
+  - Leitura e escrita de números decimais
+  - Relação entre fração decimal e número decimal
+  - Papel dos zeros à direita na parte decimal
+- **Decimais na Reta e Comparação**
+  - Localizar números decimais na reta numérica
+  - Comparar números decimais
+  - Ordenar números decimais
+  - Equivalência entre decimais (0,5 = 0,50)
+- **Operações com Decimais**
+  - Adição de decimais (alinhar a vírgula)
+  - Subtração de decimais
+  - Multiplicação de decimais (contagem de casas decimais)
+  - Multiplicação de decimal por potência de 10
+  - Divisão de decimais
+  - Divisão de decimal por potência de 10
+- **Conversões**
+  - Converter fração em decimal (por divisão)
+  - Converter decimal em fração
+  - Noção de dízima periódica
+  - Porcentagem escrita como decimal
+- **Arredondamento de Decimais**
+  - Arredondar para o inteiro mais próximo
+  - Arredondar para décimos e centésimos
+  - Diferença entre truncar e arredondar
+
+### Números Inteiros e Negativos  ·  _[Fundamental]_
+- **Conceito de Número Negativo**
+  - Situações que geram números negativos (temperatura, dívida, altitude, saldo)
+  - O conjunto dos números inteiros
+  - A reta numérica estendida aos negativos
+  - O zero como ponto de referência
+- **Módulo e Ordenação**
+  - Valor absoluto (módulo) de um número inteiro
+  - Números opostos (simétricos)
+  - Comparar e ordenar números inteiros
+  - Distância entre inteiros na reta numérica
+- **Operações com Inteiros**
+  - Adição de inteiros de mesmo sinal
+  - Adição de inteiros de sinais diferentes
+  - Subtração de inteiros (somar o oposto)
+  - Regra de sinais na multiplicação
+  - Regra de sinais na divisão
+  - Potenciação de base negativa (paridade do expoente)
+  - Expressões com inteiros aplicando a ordem das operações
+
+### Razão, Proporção e Porcentagem  ·  _[Fundamental]_
+- **Razão**
+  - Conceito de razão (comparação entre duas grandezas)
+  - Razão como quociente
+  - Termos da razão (antecedente e consequente)
+  - Razões equivalentes
+  - Razão entre grandezas de espécies diferentes (taxa)
+  - Escala como razão
+  - Velocidade e densidade como razões
+- **Proporção**
+  - Conceito de proporção (igualdade entre duas razões)
+  - Propriedade fundamental (produto dos meios = produto dos extremos)
+  - Cálculo de um termo desconhecido em uma proporção
+  - Grandezas diretamente proporcionais
+  - Grandezas inversamente proporcionais
+  - Regra de três simples
+  - Regra de três composta
+- **Porcentagem**
+  - Porcentagem como razão de denominador 100
+  - Representar porcentagem como fração e como decimal
+  - Calcular a porcentagem de um valor
+  - Descobrir quanto por cento um valor representa de outro
+  - Acréscimos percentuais (aumentos)
+  - Descontos percentuais
+  - Fator multiplicativo (multiplicar por 1,10 para +10%)
+  - Porcentagem de porcentagem (aumentos e descontos sucessivos)
+  - Introdução a juros simples
+
+### Potências, Raízes e Notação Científica  ·  _[Fundamental]_
+- **Potenciação**
+  - Potência como multiplicação de fatores iguais
+  - Significado de base e expoente
+  - Quadrado de um número
+  - Cubo de um número
+  - Potência de expoente 1
+  - Potência de expoente 0
+  - Potências de base 10
+  - Potência de base negativa
+  - Potência de uma fração
+- **Propriedades da Potenciação**
+  - Produto de potências de mesma base (somar os expoentes)
+  - Quociente de potências de mesma base (subtrair os expoentes)
+  - Potência de uma potência (multiplicar os expoentes)
+  - Potência de um produto
+  - Potência de um quociente
+  - Expoente negativo (o inverso)
+  - Noção de expoente fracionário
+- **Radiciação**
+  - Raiz quadrada como operação inversa do quadrado
+  - Raiz cúbica
+  - Radicando e índice
+  - Raízes exatas
+  - Quadrados perfeitos
+  - Estimar raízes não exatas
+  - Relação entre potência e raiz
+- **Notação Científica**
+  - Escrever números muito grandes em notação científica
+  - Escrever números muito pequenos em notação científica
+  - Forma a x 10^n com 1 <= a < 10
+  - Converter de notação científica para forma decimal
+  - Ordem de grandeza de um número
+  - Introdução a operações em notação científica
+
+### Estimativa e Arredondamento  ·  _[Fundamental]_
+- **Arredondamento**
+  - Arredondar para a dezena mais próxima
+  - Arredondar para a centena e o milhar mais próximos
+  - Regra de arredondamento (o 5 arredonda para cima)
+  - Arredondar números decimais
+- **Estimativa**
+  - Estimar o resultado de operações
+  - Estimar por arredondamento das parcelas/fatores
+  - Estimar quantidades (contagem aproximada)
+  - Verificar a razoabilidade de um resultado
+  - Estimar a ordem de grandeza de um resultado
+- **Aproximação e Erro**
+  - Valor exato versus valor aproximado
+  - Noção de erro/aproximação
+  - Introdução a algarismos significativos
+  - Decidir quando estimar é suficiente
+
+### Introdução à Álgebra e Variáveis  ·  _[Fundamental]_
+- **Padrões e Regularidades**
+  - Sequências numéricas e seus padrões
+  - Sequências figurais/geométricas
+  - Identificar a regra de uma sequência
+  - Determinar o próximo termo de uma sequência
+  - Introdução à lei de formação de uma sequência
+- **Da Aritmética à Álgebra**
+  - Usar uma letra para representar um número desconhecido (incógnita)
+  - Usar uma letra para representar uma quantidade variável (variável)
+  - Usar uma letra para generalizar (propriedade geral)
+  - Escrever uma expressão algébrica simples
+  - Calcular o valor numérico de uma expressão
+- **Igualdade e Equações**
+  - O sinal de igual como equilíbrio/equivalência (não como 'resultado')
+  - Sentença matemática verdadeira ou falsa
+  - Equação como igualdade contendo uma incógnita
+  - Resolver equação simples por operação inversa
+  - Propriedades da igualdade (fazer o mesmo dos dois lados)
+  - Traduzir um problema em uma equação
+- **Relações entre Grandezas**
+  - Relação de proporcionalidade entre duas variáveis
+  - Representar uma relação em tabela
+  - Representar uma relação por uma sentença (por exemplo, y = 2x)
+  - Introdução ao plano cartesiano e a pares ordenados
+
+## 2. Álgebra (elementar → abstrata) e Funções
+
+### Pensamento Algébrico e Linguagem Simbólica  ·  _[Fundamental]_
+- **Da aritmética à álgebra**
+  - Generalização de padrões numéricos
+  - Sequências figurais e regularidades
+  - Descrever um padrão com palavras
+  - Descrever um padrão com letras (fórmula)
+  - Propriedade distributiva como generalização
+- **Variáveis, incógnitas e parâmetros**
+  - O que é uma variável
+  - Diferença entre incógnita, variável e constante
+  - Ideia de parâmetro
+  - Letras representando números quaisquer
+  - Convenções de notação (omissão do sinal de multiplicação, coeficientes)
+- **Tradução entre linguagem natural e algébrica**
+  - Traduzir frases em expressões algébricas
+  - Expressões como 'o dobro de', 'a metade de', 'x a mais que'
+  - Montar a expressão que modela um problema
+  - Interpretar uma expressão dentro de um contexto
+- **Igualdade e equivalência**
+  - Sentido relacional do sinal de igual (não é 'dá o resultado')
+  - Diferença entre equação e identidade
+  - Modelo da balança em equilíbrio
+  - Expressões equivalentes
+
+### Expressões Algébricas e Cálculo Literal  ·  _[Fundamental]_
+- **Monômios**
+  - Definição de monômio
+  - Coeficiente e parte literal
+  - Grau de um monômio
+  - Monômios semelhantes
+- **Termos semelhantes e redução**
+  - Identificar termos semelhantes
+  - Somar e subtrair termos semelhantes
+  - Reduzir uma expressão à forma mais simples
+- **Operações com expressões**
+  - Adição e subtração de expressões algébricas
+  - Multiplicação de monômio por polinômio
+  - Aplicação da propriedade distributiva
+  - Multiplicação de binômios (introdução)
+  - Remoção de parênteses e regra de sinais
+- **Valor numérico**
+  - Substituir valores nas variáveis
+  - Calcular o valor numérico de uma expressão
+  - Verificar equivalência por substituição
+
+### Equações e Inequações do 1º Grau  ·  _[Fundamental]_
+- **Equação do 1º grau com uma incógnita**
+  - Forma geral ax + b = 0
+  - Princípio aditivo da igualdade
+  - Princípio multiplicativo da igualdade
+  - Isolar a incógnita passo a passo
+  - Resolver e verificar a solução
+  - Equações com denominadores (uso do MMC)
+  - Equações com parênteses
+  - Casos sem solução e com infinitas soluções
+- **Modelagem e resolução de problemas**
+  - Equacionar um problema em linguagem algébrica
+  - Problemas de idade, dinheiro e geometria
+  - Interpretar a solução no contexto do problema
+- **Inequações do 1º grau**
+  - Símbolos e notação de desigualdade
+  - Propriedades das desigualdades
+  - Inversão do sinal ao multiplicar/dividir por número negativo
+  - Resolver uma inequação do 1º grau
+  - Representar a solução na reta numérica
+  - Notação de intervalos reais
+- **Proporcionalidade como base**
+  - Razão e proporção
+  - Regra de três simples e composta
+  - Proporcionalidade direta e inversa como equações
+
+### Sistemas de Equações Lineares  ·  _[Fundamental]_
+- **Equação linear com duas incógnitas**
+  - Forma ax + by = c
+  - Soluções como pares ordenados
+  - Representação gráfica como uma reta
+- **Sistemas 2x2**
+  - O que é um sistema de equações
+  - Solução de um sistema
+  - Método da substituição
+  - Método da adição/eliminação
+  - Método da comparação
+- **Interpretação e classificação**
+  - Interpretação gráfica (interseção de retas)
+  - Sistema possível e determinado
+  - Sistema possível e indeterminado
+  - Sistema impossível
+  - Relação com retas paralelas e coincidentes
+- **Sistemas maiores (introdução)**
+  - Sistema 3x3
+  - Ideia de escalonamento
+  - Problemas modelados por sistemas
+
+### Produtos Notáveis e Fatoração  ·  _[Fundamental]_
+- **Produtos notáveis**
+  - Quadrado da soma (a+b)²
+  - Quadrado da diferença (a−b)²
+  - Produto da soma pela diferença (a+b)(a−b)
+  - Cubo da soma e cubo da diferença
+  - Interpretação geométrica dos produtos notáveis
+- **Técnicas de fatoração**
+  - Fator comum em evidência
+  - Agrupamento
+  - Diferença de dois quadrados
+  - Trinômio quadrado perfeito
+  - Trinômio do tipo x² + Sx + P
+  - Soma e diferença de cubos
+- **Aplicações da fatoração**
+  - Simplificar expressões algébricas
+  - Resolver equações por fatoração (produto nulo)
+  - Cálculo mental com produtos notáveis
+
+### Frações Algébricas  ·  _[Fundamental]_
+- **Expressões racionais**
+  - Definição de fração algébrica
+  - Condição de existência (denominador ≠ 0)
+  - Domínio de validade
+- **Simplificação**
+  - Fatorar numerador e denominador
+  - Cancelar fatores comuns
+  - Erro comum: cancelar termos em vez de fatores
+- **Operações com frações algébricas**
+  - MMC de polinômios
+  - Adição e subtração
+  - Multiplicação e divisão
+  - Frações complexas (fração de frações)
+- **Equações racionais**
+  - Resolver equação com incógnita no denominador
+  - Verificar e descartar raízes estranhas
+
+### Equações do 2º Grau  ·  _[Fundamental]_
+- **Definição e formas**
+  - Forma geral ax² + bx + c = 0
+  - Equações completas e incompletas
+  - Resolução das equações incompletas
+- **Métodos de resolução**
+  - Resolução por fatoração
+  - Completar o quadrado
+  - Fórmula resolutiva (Bhaskara)
+  - Dedução da fórmula resolutiva
+- **Discriminante**
+  - Significado do discriminante Δ
+  - Número de raízes reais conforme o sinal de Δ
+- **Relações de Girard (soma e produto)**
+  - Soma das raízes = −b/a
+  - Produto das raízes = c/a
+  - Montar a equação a partir das raízes
+  - Resolver por soma e produto
+- **Equações redutíveis ao 2º grau**
+  - Equações biquadradas
+  - Equações irracionais (com radical)
+  - Equações fatoráveis de grau maior
+
+### Polinômios  ·  _[Medio]_
+- **Definição e estrutura**
+  - Polinômio de uma variável
+  - Grau, coeficientes e termo independente
+  - Polinômio nulo
+  - Valor numérico de um polinômio
+  - Identidade de polinômios
+- **Operações com polinômios**
+  - Adição e subtração
+  - Multiplicação
+  - Divisão de polinômios (método da chave)
+- **Divisão por (x − a)**
+  - Dispositivo de Briot-Ruffini
+  - Teorema do resto
+  - Teorema de D'Alembert (fator)
+- **Raízes e fatoração**
+  - Raiz de um polinômio
+  - Teorema fundamental da álgebra (enunciado)
+  - Multiplicidade de raízes
+  - Relações entre coeficientes e raízes
+  - Pesquisa de raízes racionais
+- **Equações polinomiais**
+  - Resolver equações de grau ≥ 3 por fatoração
+  - Raízes complexas conjugadas
+
+### Funções: Conceitos Fundamentais  ·  _[Medio]_
+- **Noção de função**
+  - Relação de dependência entre grandezas
+  - Definição de função (cada x um único y)
+  - Variável dependente e independente
+  - Contra-exemplos: o que não é função
+- **Domínio, contradomínio e imagem**
+  - Domínio
+  - Contradomínio
+  - Conjunto imagem
+  - Determinar o domínio de validade de uma fórmula
+- **Representações de uma função**
+  - Representação por tabela
+  - Representação por diagrama de flechas
+  - Representação por fórmula
+  - Representação por gráfico
+  - Leitura e interpretação de gráficos
+  - Teste da reta vertical
+- **Propriedades das funções**
+  - Função crescente e decrescente
+  - Zeros/raízes de uma função
+  - Estudo do sinal
+  - Máximos e mínimos
+  - Função par e função ímpar
+  - Função injetora, sobrejetora e bijetora
+- **Composição e inversa**
+  - Função composta
+  - Interpretação da composição
+  - Função inversa
+  - Condição de existência da inversa (bijetividade)
+  - Simetria dos gráficos em relação à reta y = x
+- **Transformações de gráficos**
+  - Translação vertical e horizontal
+  - Reflexões em relação aos eixos
+  - Dilatação e compressão
+
+### Função Afim (1º grau)  ·  _[Medio]_
+- **Definição**
+  - Forma f(x) = ax + b
+  - Função linear e função constante
+  - Casos particulares
+- **Parâmetros**
+  - Coeficiente angular (taxa de variação)
+  - Coeficiente linear
+  - Significado geométrico de a e b
+- **Gráfico**
+  - O gráfico da função afim é uma reta
+  - Construção do gráfico
+  - Interpretação do coeficiente angular na inclinação
+  - Interseções com os eixos
+- **Análise da função**
+  - Zero da função afim
+  - Estudo do sinal
+  - Crescimento e decrescimento
+  - Inequações-produto e inequações-quociente com funções afins
+- **Aplicações**
+  - Modelagem de situações lineares
+  - Interpretação da taxa de variação constante
+
+### Função Quadrática (2º grau)  ·  _[Medio]_
+- **Definição e formas**
+  - Forma f(x) = ax² + bx + c
+  - Forma canônica (completar o quadrado)
+  - Forma fatorada
+- **Gráfico (parábola)**
+  - Concavidade conforme o sinal de a
+  - Construção do gráfico
+  - Interseção com os eixos
+- **Vértice**
+  - Coordenadas do vértice
+  - Valor máximo ou mínimo
+  - Eixo de simetria
+- **Raízes e sinal**
+  - Zeros da função quadrática
+  - Relação com o discriminante
+  - Estudo do sinal
+  - Inequações do 2º grau
+- **Aplicações**
+  - Problemas de máximo e mínimo (otimização)
+  - Modelagem de lançamento e trajetórias
+
+### Função Exponencial  ·  _[Medio]_
+- **Potenciação (base para exponencial)**
+  - Potência de expoente natural e inteiro
+  - Propriedades das potências
+  - Expoente racional e radicais
+  - Potência de expoente real (intuição)
+- **Definição da função exponencial**
+  - Forma f(x) = aˣ com a > 0 e a ≠ 1
+  - Por que a base deve ser positiva e diferente de 1
+- **Comportamento e gráfico**
+  - Função crescente (a > 1)
+  - Função decrescente (0 < a < 1)
+  - Assíntota horizontal e imagem
+  - Características do gráfico
+- **Equações e inequações exponenciais**
+  - Redução à mesma base
+  - Resolução por substituição de variável
+  - Inequações exponenciais e o sentido da desigualdade conforme a base
+- **Modelagem**
+  - Crescimento e decaimento exponencial
+  - Juros compostos
+  - O número de Euler e (introdução)
+
+### Função Logarítmica  ·  _[Medio]_
+- **Conceito de logaritmo**
+  - Definição de logaritmo (log como expoente)
+  - Condições de existência
+  - Logaritmo como inverso da exponencial
+  - Logaritmo decimal e logaritmo natural
+- **Propriedades operatórias**
+  - Logaritmo do produto
+  - Logaritmo do quociente
+  - Logaritmo da potência
+  - Mudança de base
+  - Cologaritmo
+- **A função logarítmica**
+  - Forma f(x) = log_a(x)
+  - Domínio e imagem
+  - Gráfico e crescimento/decrescimento
+  - Simetria com a função exponencial
+- **Equações e inequações logarítmicas**
+  - Resolver equações logarítmicas
+  - Verificar condições de existência
+  - Resolver inequações logarítmicas conforme a base
+- **Aplicações**
+  - Escalas logarítmicas (pH, Richter, decibéis)
+  - Modelagem de fenômenos
+
+### Função Modular e Função Racional  ·  _[Medio]_
+- **Módulo (valor absoluto)**
+  - Definição de módulo de um número
+  - Interpretação geométrica como distância
+  - Propriedades do módulo
+- **Função modular**
+  - Função f(x) = |x| e seu gráfico
+  - Funções com módulos compostos
+  - Equações modulares
+  - Inequações modulares (|x| < a e |x| > a)
+- **Função racional**
+  - Função f(x) = p(x)/q(x) e seu domínio
+  - Assíntotas verticais e horizontais (introdução)
+  - Função homográfica
+  - Gráfico da hipérbole
+- **Outras funções elementares**
+  - Função raiz quadrada
+  - Função definida por várias sentenças (por partes)
+  - Função maior inteiro (introdução)
+
+### Progressões (PA e PG)  ·  _[Medio]_
+- **Sequências numéricas**
+  - Conceito de sequência
+  - Termo geral de uma sequência
+  - Lei de recorrência
+- **Progressão Aritmética (PA)**
+  - Definição e razão da PA
+  - Fórmula do termo geral
+  - Propriedade dos termos equidistantes e média aritmética
+  - Soma dos termos de uma PA
+  - Relação entre PA e função afim
+- **Progressão Geométrica (PG)**
+  - Definição e razão da PG
+  - Fórmula do termo geral
+  - Propriedade dos termos e média geométrica
+  - Soma dos termos de uma PG finita
+  - Soma da PG infinita e ideia de convergência
+  - Relação entre PG e função exponencial
+- **Aplicações**
+  - Juros simples como PA
+  - Juros compostos como PG
+  - Problemas de contexto com progressões
+
+### Matrizes e Determinantes  ·  _[Medio]_
+- **Matrizes**
+  - Definição e representação de matriz
+  - Tipos e ordem de matrizes
+  - Igualdade de matrizes
+  - Matriz transposta
+  - Matrizes especiais (identidade, nula, diagonal)
+- **Operações com matrizes**
+  - Adição e subtração
+  - Multiplicação por escalar
+  - Multiplicação de matrizes
+  - Propriedades das operações
+  - Matriz inversa (introdução)
+- **Determinantes**
+  - Determinante de ordem 1, 2 e 3
+  - Regra de Sarrus
+  - Propriedades dos determinantes
+  - Teorema de Laplace (introdução)
+  - Determinante e existência da inversa
+- **Sistemas lineares (forma matricial)**
+  - Representação matricial de um sistema
+  - Regra de Cramer
+  - Escalonamento (método de Gauss)
+  - Discussão de sistemas por determinantes
+
+### Números Complexos  ·  _[Medio]_
+- **Introdução aos complexos**
+  - A unidade imaginária i
+  - Motivação (raiz quadrada de número negativo)
+  - Potências de i
+  - O conjunto ℂ dos números complexos
+- **Forma algébrica**
+  - Parte real e parte imaginária
+  - Igualdade de complexos
+  - Adição, subtração e multiplicação
+  - Conjugado de um número complexo
+  - Divisão de complexos
+- **Representação geométrica**
+  - Plano de Argand-Gauss
+  - Afixo de um complexo
+  - Módulo de um número complexo
+  - Argumento de um número complexo
+- **Forma trigonométrica (polar)**
+  - Escrever um complexo na forma trigonométrica
+  - Multiplicação e divisão na forma polar
+  - 1ª fórmula de De Moivre (potenciação)
+  - 2ª fórmula de De Moivre (radiciação)
+  - Raízes n-ésimas e sua representação geométrica
+- **Aplicações**
+  - Equações polinomiais com raízes complexas
+  - Geometria no plano complexo
+
+### Fundamentos da Álgebra Abstrata: Relações e Operações  ·  _[Superior]_
+- **Conjuntos e demonstração**
+  - Revisão de teoria de conjuntos
+  - Quantificadores universal e existencial
+  - Demonstração direta
+  - Demonstração por contrapositiva
+  - Demonstração por absurdo
+  - Princípio da indução matemática
+- **Relações**
+  - Produto cartesiano
+  - Relação binária
+  - Relação de equivalência
+  - Classes de equivalência e conjunto quociente
+  - Relação de ordem
+- **Funções (visão formal)**
+  - Função como relação especial
+  - Injetora, sobrejetora e bijetora (formalização)
+  - Imagem direta e imagem inversa
+  - Composição e função identidade
+- **Operações binárias**
+  - Definição de operação binária
+  - Propriedade de fechamento
+  - Associatividade
+  - Comutatividade
+  - Elemento neutro
+  - Elemento inverso
+  - Tábua de uma operação
+- **Panorama das estruturas algébricas**
+  - O que é uma estrutura algébrica
+  - Motivação para generalizar (por que abstrair)
+  - Exemplos numéricos fundamentais (ℤ, ℚ, ℝ, ℂ)
+
+### Aritmética Modular e Congruências  ·  _[Superior]_
+- **Divisibilidade**
+  - Algoritmo da divisão euclidiana
+  - Relação de divisibilidade
+  - Máximo divisor comum (MDC) e mínimo múltiplo comum (MMC)
+  - Algoritmo de Euclides
+  - Identidade de Bézout
+- **Números primos**
+  - Números primos e compostos
+  - Teorema fundamental da aritmética
+  - Infinitude dos primos
+- **Congruências**
+  - Definição de congruência módulo n
+  - Propriedades das congruências
+  - Aritmética em ℤₙ
+  - Classes residuais
+- **Estruturas e teoremas modulares**
+  - ℤₙ como anel de classes residuais
+  - Elementos invertíveis módulo n
+  - Pequeno teorema de Fermat
+  - Teorema de Euler e função φ
+  - Teorema chinês do resto
+- **Aplicações**
+  - Critérios de divisibilidade
+  - Introdução à criptografia RSA
+
+### Teoria de Grupos  ·  _[Avancado/Pesquisa]_
+- **Definição de grupo**
+  - Axiomas de grupo
+  - Grupos abelianos
+  - Exemplos: (ℤ,+), (ℝ*,·), grupos de simetria
+  - Ordem de um grupo
+- **Subgrupos**
+  - Definição de subgrupo
+  - Critério de subgrupo
+  - Subgrupo gerado por um conjunto
+  - Grupos cíclicos
+  - Ordem de um elemento
+- **Classes laterais e Teorema de Lagrange**
+  - Classes laterais à esquerda e à direita
+  - Teorema de Lagrange
+  - Índice de um subgrupo
+  - Consequências do teorema de Lagrange
+- **Homomorfismos**
+  - Homomorfismo de grupos
+  - Isomorfismo de grupos
+  - Núcleo e imagem
+  - Teorema de Cayley
+- **Subgrupos normais e quociente**
+  - Subgrupo normal
+  - Grupo quociente
+  - Teoremas do isomorfismo
+- **Grupos importantes**
+  - Grupos de permutações (Sₙ)
+  - Grupo alternado
+  - Grupos diedrais
+  - Ação de grupo (introdução)
+  - Teoremas de Sylow (panorama)
+
+### Anéis, Corpos e Polinômios sobre Corpos  ·  _[Avancado/Pesquisa]_
+- **Anéis**
+  - Definição de anel
+  - Anel comutativo e anel com unidade
+  - Exemplos de anéis
+  - Subanéis
+- **Domínios e corpos**
+  - Divisores de zero
+  - Domínio de integridade
+  - Definição de corpo
+  - Característica de um anel/corpo
+- **Ideais e quocientes**
+  - Ideais de um anel
+  - Ideal principal
+  - Anel quociente
+  - Homomorfismos de anéis
+  - Teoremas do isomorfismo para anéis
+- **Ideais primos e maximais**
+  - Ideal primo
+  - Ideal maximal
+  - Relação de ideais com domínios e corpos
+- **Anéis de polinômios**
+  - Anel de polinômios sobre um corpo
+  - Algoritmo da divisão de polinômios
+  - Polinômios irredutíveis
+  - Critério de Eisenstein
+  - Fatoração única (domínios de fatoração única)
+- **Hierarquia de domínios**
+  - Domínio euclidiano
+  - Domínio de ideais principais
+  - Relações DE ⊂ DIP ⊂ DFU
+
+### Extensões de Corpos e Teoria de Galois  ·  _[Avancado/Pesquisa]_
+- **Extensões de corpos**
+  - Definição de extensão de corpo
+  - Grau de uma extensão
+  - Extensão finita e teorema da torre
+  - Elemento algébrico e transcendente
+  - Polinômio minimal
+- **Construções de corpos**
+  - Extensão simples
+  - Corpo de decomposição (splitting field)
+  - Fecho algébrico
+  - Corpos finitos (corpos de Galois)
+- **Grupo de Galois**
+  - Automorfismos de corpo
+  - Grupo de Galois de uma extensão
+  - Extensão normal
+  - Extensão separável
+  - Extensão de Galois
+- **Correspondência de Galois**
+  - Teorema fundamental da teoria de Galois
+  - Correspondência entre subgrupos e corpos intermediários
+- **Aplicações clássicas**
+  - Solubilidade por radicais
+  - Grupos solúveis
+  - Insolubilidade da quíntica (teorema de Abel-Ruffini)
+  - Construções com régua e compasso
+  - Problemas clássicos (duplicação do cubo, trissecção do ângulo, quadratura do círculo)
+  - Construtibilidade de polígonos regulares
+
+## 3. Geometria e Trigonometria
+
+### Fundamentos e Geometria de Posicao no Plano  ·  _[Fundamental]_
+- **Nocoes primitivas e primeiros entes geometricos**
+  - ponto, reta e plano como nocoes primitivas (nao definidas)
+  - semirreta e sentido
+  - segmento de reta e seus extremos
+  - medida (comprimento) de um segmento
+  - congruencia de segmentos
+  - ponto medio de um segmento
+  - posicoes relativas de duas retas no plano (concorrentes, paralelas, coincidentes)
+  - retas perpendiculares e retas obliquas
+  - distancia entre dois pontos (nocao intuitiva)
+- **Angulos e sua medida**
+  - definicao de angulo (regiao entre duas semirretas de mesma origem)
+  - grau, minuto e segundo
+  - medir angulos com transferidor
+  - angulos consecutivos e adjacentes
+  - angulo reto, agudo, obtuso, raso e de uma volta
+  - angulos complementares
+  - angulos suplementares
+  - angulos opostos pelo vertice (congruentes)
+  - bissetriz de um angulo
+  - angulos formados por duas paralelas cortadas por transversal (correspondentes, alternos internos/externos, colaterais)
+
+### Triangulos  ·  _[Fundamental]_
+- **Elementos e classificacao**
+  - vertices, lados e angulos de um triangulo
+  - classificacao quanto aos lados (equilatero, isosceles, escaleno)
+  - classificacao quanto aos angulos (acutangulo, retangulo, obtusangulo)
+  - soma dos angulos internos igual a 180 graus
+  - teorema do angulo externo
+  - desigualdade triangular (condicao de existencia)
+- **Cevianas e pontos notaveis**
+  - mediana e baricentro
+  - propriedade do baricentro (razao 2:1)
+  - altura e ortocentro
+  - bissetriz interna e incentro
+  - mediatriz e circuncentro
+  - triangulo isosceles e suas propriedades de simetria
+- **Congruencia de triangulos**
+  - ideia de congruencia de figuras
+  - caso LLL (lado-lado-lado)
+  - caso LAL (lado-angulo-lado)
+  - caso ALA (angulo-lado-angulo)
+  - caso LAAo (lado-angulo-angulo oposto)
+  - caso especial do triangulo retangulo (cateto-hipotenusa)
+  - uso da congruencia em demonstracoes simples
+
+### Teorema de Pitagoras e Relacoes Metricas no Triangulo Retangulo  ·  _[Fundamental]_
+- **Teorema de Pitagoras**
+  - catetos e hipotenusa
+  - enunciado do teorema (a ao quadrado igual a b ao quadrado mais c ao quadrado)
+  - demonstracao geometrica por areas
+  - rec1proca do teorema de Pitagoras
+  - ternos pitagoricos (3-4-5, 5-12-13)
+  - diagonal do quadrado (l vezes raiz de 2)
+  - altura do triangulo equilatero (l vezes raiz de 3 sobre 2)
+  - aplicacao no calculo de distancias
+- **Relacoes metricas no triangulo retangulo**
+  - projecoes dos catetos sobre a hipotenusa
+  - relacao cateto ao quadrado igual a projecao vezes hipotenusa
+  - relacao altura ao quadrado igual ao produto das projecoes
+  - relacao produto dos catetos igual a hipotenusa vezes altura
+  - relacao 1 sobre h ao quadrado igual a 1 sobre b ao quadrado mais 1 sobre c ao quadrado
+
+### Semelhanca e Proporcionalidade  ·  _[Fundamental]_
+- **Teorema de Tales e proporcionalidade**
+  - razao e proporcao entre segmentos
+  - feixe de retas paralelas
+  - teorema de Tales (segmentos proporcionais)
+  - teorema da bissetriz interna
+  - teorema da bissetriz externa
+- **Semelhanca de figuras**
+  - figuras semelhantes e razao de semelhanca
+  - caso de semelhanca AA (angulo-angulo)
+  - caso de semelhanca LAL
+  - caso de semelhanca LLL
+  - razao de semelhanca versus razao entre perimetros
+  - razao de semelhanca versus razao entre areas (quadrado da razao)
+  - razao de semelhanca versus razao entre volumes (cubo da razao)
+
+### Poligonos e Quadrilateros  ·  _[Fundamental]_
+- **Poligonos em geral**
+  - definicao de poligono
+  - poligono convexo e nao convexo (concavo)
+  - nomenclatura pelo numero de lados
+  - numero de diagonais (n vezes n menos 3, dividido por 2)
+  - soma dos angulos internos ((n menos 2) vezes 180 graus)
+  - soma dos angulos externos (360 graus)
+  - poligono regular
+  - angulo interno e angulo externo de poligono regular
+- **Quadrilateros notaveis**
+  - classificacao dos quadrilateros
+  - trapezio e seus tipos (isosceles, retangulo, escaleno)
+  - paralelogramo e suas propriedades
+  - retangulo
+  - losango
+  - quadrado como caso particular
+  - base media do triangulo
+  - base media do trapezio
+
+### Circunferencia e Circulo  ·  _[Medio]_
+- **Elementos e posicoes relativas**
+  - distincao entre circunferencia e circulo
+  - raio, corda e diametro
+  - arco de circunferencia
+  - posicoes relativas entre reta e circunferencia (secante, tangente, externa)
+  - posicoes relativas entre duas circunferencias
+  - propriedade da tangente (perpendicular ao raio no ponto de contato)
+- **Angulos e segmentos na circunferencia**
+  - angulo central e sua medida
+  - angulo inscrito e teorema do angulo inscrito
+  - arco capaz
+  - quadrilatero inscritivel (angulos opostos suplementares)
+  - potencia de ponto
+  - relacoes metricas em duas cordas
+  - relacoes metricas entre secantes e tangentes
+- **Comprimento e area**
+  - o numero pi
+  - comprimento da circunferencia (2 pi r)
+  - comprimento de um arco
+  - area do circulo (pi r ao quadrado)
+  - area do setor circular
+  - area do segmento circular
+  - area da coroa circular
+
+### Areas e Perimetros de Figuras Planas  ·  _[Fundamental]_
+- **Perimetro**
+  - conceito de perimetro
+  - perimetro de poligonos
+  - perimetro de figuras compostas
+- **Areas de figuras planas**
+  - unidade de area e o metro quadrado
+  - area do retangulo e do quadrado
+  - area do paralelogramo
+  - area do triangulo (base vezes altura sobre 2)
+  - formula de Herao (area por meio dos lados)
+  - area do trapezio
+  - area do losango (produto das diagonais sobre 2)
+  - area de poligono regular usando o apotema
+  - area de figuras compostas por decomposicao
+  - comparacao de areas de figuras semelhantes
+
+### Geometria Espacial: Posicao e Poliedros  ·  _[Medio]_
+- **Geometria de posicao no espaco**
+  - ponto, reta e plano no espaco
+  - determinacao de um plano
+  - posicoes relativas de duas retas (paralelas, concorrentes, reversas)
+  - posicoes relativas entre reta e plano
+  - posicoes relativas entre dois planos
+  - perpendicularidade entre reta e plano
+  - projecao ortogonal sobre um plano
+  - distancias no espaco (ponto-reta, ponto-plano, entre planos)
+  - angulo entre reta e plano
+  - angulo diedro
+- **Poliedros**
+  - definicao de poliedro e poliedro convexo
+  - faces, arestas e vertices
+  - relacao de Euler (V menos A mais F igual a 2)
+  - poliedros de Platao
+  - os cinco solidos platonicos
+  - prismas e sua classificacao
+  - piramides e sua classificacao
+
+### Geometria Espacial: Areas de Superficie e Volumes  ·  _[Medio]_
+- **Prismas e cilindros**
+  - area lateral e area total do prisma
+  - volume do prisma (area da base vezes altura)
+  - cubo (area e volume)
+  - paralelepipedo retangulo (diagonal e volume)
+  - elementos do cilindro
+  - area lateral e total do cilindro
+  - volume do cilindro
+  - cilindro equilatero
+- **Piramides e cones**
+  - area lateral e total da piramide
+  - apotema da piramide
+  - volume da piramide (um terco da base vezes altura)
+  - tronco de piramide
+  - elementos do cone
+  - area lateral e total do cone
+  - volume do cone
+  - cone equilatero
+  - tronco de cone
+- **Esfera e solidos de revolucao**
+  - esfera e seus elementos
+  - area da superficie esferica (4 pi r ao quadrado)
+  - volume da esfera (quatro tercos de pi r ao cubo)
+  - partes da esfera (fuso, cunha, calota)
+  - solidos de revolucao
+  - principio de Cavalieri
+  - inscricao e circunscricao de solidos
+
+### Trigonometria no Triangulo Retangulo  ·  _[Medio]_
+- **Razoes trigonometricas**
+  - ideia de razao trigonometrica como constante da semelhanca
+  - seno de um angulo agudo
+  - cosseno de um angulo agudo
+  - tangente de um angulo agudo
+  - cotangente, secante e cossecante
+  - razoes dos angulos notaveis (30, 45 e 60 graus)
+  - relacao entre seno e cosseno de angulos complementares
+  - resolucao de triangulos retangulos
+  - aplicacoes: angulo de elevacao e de depressao, rampas e alturas
+
+### Circulo Trigonometrico e Funcoes Trigonometricas  ·  _[Medio]_
+- **Medida de arcos e angulos**
+  - arcos e angulos no ciclo
+  - grau e radiano
+  - conversao entre grau e radiano
+  - ciclo (circunferencia) trigonometrico
+  - quadrantes
+  - arcos congruos
+  - determinacao (expressao geral) de arcos
+- **Razoes no ciclo trigonometrico**
+  - seno no eixo vertical
+  - cosseno no eixo horizontal
+  - tangente no eixo das tangentes
+  - sinais das razoes em cada quadrante
+  - reducao ao primeiro quadrante
+  - cotangente, secante e cossecante no ciclo
+- **Funcoes trigonometricas**
+  - funcao seno e seu grafico (senoide)
+  - funcao cosseno e seu grafico
+  - funcao tangente e seu grafico
+  - periodo, amplitude, dominio e imagem
+  - funcoes trigonometricas transformadas (a mais b vezes seno de (cx mais d))
+  - funcoes trigonometricas inversas (arco-seno, arco-cosseno, arco-tangente)
+  - funcoes periodicas na modelagem de fenomenos (mares, ondas, sazonalidade)
+
+### Identidades, Transformacoes e Equacoes Trigonometricas  ·  _[Medio]_
+- **Identidades fundamentais**
+  - relacao fundamental (seno ao quadrado mais cosseno ao quadrado igual a 1)
+  - relacoes derivadas (com secante, cossecante e cotangente)
+  - demonstracao de identidades trigonometricas
+- **Formulas de adicao e transformacao**
+  - seno da soma e da diferenca de arcos
+  - cosseno da soma e da diferenca de arcos
+  - tangente da soma e da diferenca de arcos
+  - formulas do arco duplo
+  - formulas do arco metade
+  - transformacao de soma em produto (prostaferese)
+- **Equacoes e inequacoes trigonometricas**
+  - equacoes do tipo seno de x igual a a
+  - equacoes do tipo cosseno de x igual a a
+  - equacoes do tipo tangente de x igual a a
+  - equacoes trigonometricas gerais (por fatoracao e substituicao)
+  - inequacoes trigonometricas
+
+### Trigonometria em Triangulos Quaisquer  ·  _[Medio]_
+- **Leis dos senos e cossenos**
+  - extensao de seno e cosseno para angulos obtusos
+  - lei dos senos
+  - relacao da lei dos senos com o raio da circunferencia circunscrita
+  - lei dos cossenos
+  - area do triangulo pelo seno (metade de a vezes b vezes seno de C)
+  - resolucao de triangulos quaisquer
+  - aplicacoes em topografia e navegacao
+
+### Geometria Analitica: Ponto e Reta  ·  _[Medio]_
+- **O plano cartesiano**
+  - sistema de coordenadas cartesianas
+  - localizacao de pontos e quadrantes
+  - distancia entre dois pontos
+  - ponto medio de um segmento
+  - baricentro de um triangulo por coordenadas
+  - condicao de alinhamento de tres pontos
+  - area de triangulo por determinante
+- **Estudo da reta**
+  - equacao geral da reta
+  - coeficiente angular (declividade)
+  - equacao reduzida (y igual a m x mais n)
+  - equacao segmentaria
+  - condicao de paralelismo entre retas
+  - condicao de perpendicularidade entre retas
+  - angulo entre duas retas
+  - distancia de ponto a reta
+  - interseccao de retas e posicoes relativas
+
+### Geometria Analitica: Circunferencia e Conicas  ·  _[Medio]_
+- **Circunferencia**
+  - equacao reduzida da circunferencia
+  - equacao geral da circunferencia
+  - obtencao de centro e raio a partir da equacao
+  - posicao de um ponto em relacao a circunferencia
+  - posicoes relativas entre reta e circunferencia
+  - reta tangente a circunferencia
+  - posicoes relativas entre duas circunferencias
+- **Seccoes conicas**
+  - conicas como seccoes de um cone
+  - elipse: definicao, focos e elementos
+  - equacao reduzida da elipse
+  - hiperbole: definicao, focos e elementos
+  - equacao reduzida da hiperbole
+  - assintotas da hiperbole
+  - parabola: definicao, foco e diretriz
+  - equacao reduzida da parabola
+  - excentricidade de uma conica
+  - translacao de eixos e identificacao de conicas
+
+### Vetores no Plano e no Espaco  ·  _[Superior]_
+- **Algebra vetorial**
+  - grandeza escalar versus grandeza vetorial
+  - modulo, direcao e sentido de um vetor
+  - adicao de vetores (regra do paralelogramo e do poligono)
+  - multiplicacao de vetor por escalar
+  - vetores em coordenadas no plano e no espaco
+  - combinacao linear e dependencia linear
+  - base e versores i, j, k
+- **Produtos entre vetores**
+  - produto escalar
+  - angulo entre vetores via produto escalar
+  - projecao de um vetor sobre outro
+  - produto vetorial e sua interpretacao (area)
+  - produto misto e sua interpretacao (volume)
+- **Retas e planos no espaco com vetores**
+  - equacoes da reta no espaco (vetorial, parametrica, simetrica)
+  - equacao geral do plano
+  - vetor normal a um plano
+  - distancia de ponto a plano e de ponto a reta no espaco
+  - angulos entre retas, entre planos e entre reta e plano
+  - posicoes relativas de retas e planos no espaco
+
+### Transformacoes Geometricas  ·  _[Medio]_
+- **Isometrias**
+  - ideia de transformacao geometrica
+  - translacao
+  - reflexao em relacao a uma reta
+  - rotacao em torno de um ponto
+  - simetria central e simetria de reflexao
+  - composicao de isometrias
+  - simetria em padroes: frisos, mosaicos e ladrilhamentos
+- **Homotetia e transformacoes em coordenadas**
+  - homotetia e razao de homotetia
+  - semelhanca como composicao de isometria e homotetia
+  - transformacoes expressas em coordenadas
+  - matriz de uma transformacao linear no plano
+  - matrizes de rotacao e de reflexao
+  - transformacoes afins
+  - pontos fixos e invariantes de uma transformacao
+
+### Geometria Nao-Euclidiana (Introducao)  ·  _[Avancado/Pesquisa]_
+- **Axiomatica e o quinto postulado**
+  - os postulados de Euclides
+  - o quinto postulado (das paralelas)
+  - tentativas historicas de demonstracao do quinto postulado
+  - independencia do postulado das paralelas
+  - geometria absoluta (o que nao depende do quinto postulado)
+- **Geometrias hiperbolica e eliptica**
+  - geometria hiperbolica (ideia intuitiva)
+  - modelo do disco de Poincare
+  - soma dos angulos de um triangulo menor que 180 graus
+  - geometria eliptica e geometria esferica
+  - soma dos angulos de um triangulo maior que 180 graus
+  - geometria sobre a superficie da esfera
+  - nocao de curvatura de uma superficie
+  - aplicacoes: cartografia e relatividade geral
+
+### Topologia Elementar (Introducao)  ·  _[Avancado/Pesquisa]_
+- **Ideias fundamentais**
+  - a ideia de topologia como geometria da borracha
+  - equivalencia topologica (homeomorfismo)
+  - invariantes topologicos
+  - caracteristica de Euler de uma superficie
+  - superficies: esfera, toro e cilindro
+  - faixa de Mobius e garrafa de Klein
+  - orientabilidade de uma superficie
+  - genero de uma superficie
+- **Problemas e teoremas classicos**
+  - as sete pontes de Konigsberg
+  - grafos e o teorema de Euler para grafos
+  - o teorema das quatro cores
+  - conexidade de um espaco
+  - introducao a teoria dos nos
+  - a ideia do teorema do ponto fixo (Brouwer)
+
+## 4. Pré-cálculo, Cálculo e Análise
+
+### Pré-cálculo: funções avançadas e limites intuitivos  ·  _[Medio]_
+- **Conceito e representações de função**
+  - Definição de função como relação entrada-saída determinística
+  - Domínio, contradomínio e imagem de uma função
+  - Notação f(x) e avaliação de funções em pontos
+  - Representações de função: tabela, gráfico, fórmula e diagrama de setas
+  - Teste da reta vertical para reconhecer funções
+  - Funções injetora, sobrejetora e bijetora
+  - Funções par e ímpar e simetria do gráfico
+  - Funções crescente, decrescente e monótona
+- **Álgebra de funções e transformações de gráficos**
+  - Operações com funções: soma, diferença, produto e quociente
+  - Composição de funções e domínio da composta
+  - Função inversa e sua interpretação gráfica (reflexão na reta y=x)
+  - Translações verticais e horizontais de gráficos
+  - Reflexões de gráficos em relação aos eixos
+  - Dilatações e contrações (escalonamento) de gráficos
+- **Funções polinomiais e racionais**
+  - Função afim, coeficiente angular e coeficiente linear
+  - Função quadrática: vértice, eixo de simetria e concavidade
+  - Raízes e forma fatorada de um polinômio
+  - Comportamento nas extremidades segundo grau e coeficiente líder
+  - Função racional, restrições de domínio e assíntotas verticais e horizontais
+  - Divisão de polinômios e teorema do resto
+- **Funções exponenciais e logarítmicas**
+  - Função exponencial e crescimento multiplicativo
+  - Número de Euler (e) como base natural
+  - Logaritmo como função inversa da exponencial
+  - Propriedades operatórias dos logaritmos
+  - Mudança de base de logaritmos
+  - Modelos de crescimento e decaimento exponencial
+- **Trigonometria e funções trigonométricas**
+  - Medida de ângulos em radianos e conversão com graus
+  - Círculo trigonométrico e definição de seno e cosseno
+  - Funções tangente, secante, cossecante e cotangente
+  - Identidade trigonométrica fundamental e identidades derivadas
+  - Fórmulas de soma, subtração, arco duplo e arco metade
+  - Gráficos trigonométricos: amplitude, período e defasagem
+  - Funções trigonométricas inversas (arco-seno, arco-cosseno, arco-tangente)
+- **Noção intuitiva de limite**
+  - Ideia de aproximação e tendência de valores
+  - Estimativa de limite por tabela de valores numéricos
+  - Comportamento assintótico e noção intuitiva de infinito
+  - Continuidade intuitiva (traçar o gráfico sem levantar o lápis)
+
+### Limites e continuidade  ·  _[Superior]_
+- **Definição de limite**
+  - Limite intuitivo de uma função em um ponto
+  - Limites laterais à esquerda e à direita
+  - Existência do limite pela igualdade dos limites laterais
+  - Definição formal épsilon-delta de limite
+  - Interpretação geométrica da definição épsilon-delta
+  - Unicidade do limite
+- **Cálculo de limites**
+  - Propriedades algébricas dos limites (leis dos limites)
+  - Limite de função polinomial e racional por substituição direta
+  - Indeterminação 0/0 resolvida por fatoração
+  - Racionalização para remover indeterminações
+  - Teorema do confronto (sanduíche)
+  - Limite trigonométrico fundamental sen(x)/x → 1
+- **Limites infinitos e no infinito**
+  - Limites infinitos e assíntotas verticais
+  - Limites no infinito e assíntotas horizontais
+  - Comparação de taxas de crescimento (polinomial, exponencial, logarítmica)
+  - Formas indeterminadas ∞−∞ e ∞/∞
+  - Limite fundamental (1+1/n)^n e definição do número e
+- **Continuidade**
+  - Definição de continuidade em um ponto
+  - Continuidade em um intervalo
+  - Tipos de descontinuidade: removível, de salto e infinita
+  - Álgebra de funções contínuas e continuidade da composta
+  - Teorema do valor intermediário
+  - Teorema de Weierstrass (máximo e mínimo em intervalo fechado)
+
+### Derivadas e aplicações  ·  _[Superior]_
+- **Conceito de derivada**
+  - Taxa de variação média e reta secante
+  - Derivada como limite do quociente de Newton (razão incremental)
+  - Reta tangente e coeficiente angular
+  - Derivada como taxa de variação instantânea
+  - Relação entre derivabilidade e continuidade
+  - Notações de derivada (Leibniz, Lagrange e Newton)
+- **Regras de derivação**
+  - Derivada de constante e regra da potência
+  - Regra da soma e da multiplicação por escalar
+  - Regra do produto
+  - Regra do quociente
+  - Regra da cadeia
+  - Derivadas das funções trigonométricas
+  - Derivadas da exponencial e do logaritmo
+  - Derivadas das funções trigonométricas inversas
+- **Técnicas de derivação**
+  - Derivação implícita
+  - Derivação logarítmica
+  - Derivadas de ordem superior
+  - Derivada da função inversa
+- **Aplicações da derivada**
+  - Crescimento e decrescimento pelo sinal da derivada
+  - Pontos críticos e extremos locais
+  - Teste da primeira derivada
+  - Concavidade e teste da segunda derivada
+  - Pontos de inflexão
+  - Esboço de gráficos usando derivadas
+  - Problemas de otimização (máximos e mínimos aplicados)
+  - Taxas relacionadas
+  - Aproximação linear e diferencial
+  - Regra de L'Hôpital para indeterminações
+- **Teoremas fundamentais das derivadas**
+  - Teorema de Fermat (extremo em ponto interior)
+  - Teorema de Rolle
+  - Teorema do valor médio de Lagrange
+  - Consequências do TVM (funções com derivada nula são constantes)
+
+### Integrais (definida e indefinida) e aplicações  ·  _[Superior]_
+- **Integral indefinida (antiderivada)**
+  - Conceito de primitiva ou antiderivada
+  - Integral indefinida e constante de integração
+  - Integrais imediatas (tabela básica)
+  - Linearidade da integral
+- **Integral definida**
+  - Problema da área sob a curva
+  - Somas de Riemann e partições do intervalo
+  - Definição da integral definida como limite de somas de Riemann
+  - Propriedades da integral definida
+  - Interpretação geométrica como área com sinal
+- **Teorema fundamental do cálculo**
+  - Função área e primeira parte do TFC
+  - Segunda parte do TFC (avaliação por primitivas)
+  - Teorema do valor médio para integrais
+  - Derivada de integral com limite variável (regra de Leibniz)
+- **Aplicações da integral**
+  - Área entre curvas
+  - Volume por seções transversais
+  - Volume de sólidos de revolução por discos e anéis
+  - Volume por cascas cilíndricas
+  - Comprimento de arco de uma curva
+  - Área de superfície de revolução
+  - Valor médio de uma função
+  - Trabalho e aplicações físicas
+  - Centro de massa e centroide
+
+### Técnicas de integração  ·  _[Superior]_
+- **Métodos fundamentais**
+  - Integração por substituição (mudança de variável)
+  - Integração por partes
+  - Ajuste de limites na substituição em integral definida
+- **Integrais de classes específicas de funções**
+  - Integrais de potências de seno e cosseno
+  - Integrais com produtos de funções trigonométricas
+  - Substituição trigonométrica
+  - Decomposição em frações parciais
+  - Integração de funções racionais com denominador irredutível
+- **Integrais impróprias e integração numérica**
+  - Integrais impróprias com limites infinitos
+  - Integrais impróprias com integrando descontínuo
+  - Critérios de convergência de integrais impróprias (comparação)
+  - Regra do trapézio
+  - Regra de Simpson
+
+### Sequências e séries  ·  _[Superior]_
+- **Sequências**
+  - Definição de sequência e notação
+  - Limite de sequência e convergência
+  - Sequências monótonas e limitadas
+  - Teorema da sequência monótona limitada
+  - Subsequências
+- **Séries numéricas**
+  - Definição de série e sequência de somas parciais
+  - Convergência de série e valor da soma
+  - Série geométrica e critério de convergência
+  - Série harmônica e sua divergência
+  - Teste da divergência (limite do termo geral)
+  - Séries telescópicas
+- **Testes de convergência**
+  - Teste da integral
+  - p-séries
+  - Teste da comparação direta
+  - Teste da comparação no limite
+  - Teste da razão (d'Alembert)
+  - Teste da raiz (Cauchy)
+  - Teste da série alternada (Leibniz)
+  - Convergência absoluta e convergência condicional
+- **Séries de potências e de Taylor**
+  - Definição de série de potências
+  - Raio e intervalo de convergência
+  - Derivação e integração termo a termo de séries de potências
+  - Séries de Taylor e de Maclaurin
+  - Fórmula de Taylor com resto (Lagrange)
+  - Séries das funções elementares (e^x, sen x, cos x, ln(1+x))
+  - Aproximação de funções por polinômios de Taylor
+
+### Cálculo multivariável  ·  _[Superior]_
+- **Geometria do espaço e funções de várias variáveis**
+  - Vetores no espaço e operações vetoriais
+  - Produto escalar e ângulo entre vetores
+  - Produto vetorial e interpretação geométrica
+  - Retas e planos no espaço tridimensional
+  - Funções de duas ou mais variáveis
+  - Curvas de nível e superfícies de nível
+  - Superfícies quádricas
+- **Limites, continuidade e derivadas parciais**
+  - Limite e continuidade de funções de várias variáveis
+  - Derivadas parciais e sua interpretação
+  - Plano tangente e diferenciabilidade
+  - Regra da cadeia para várias variáveis
+  - Derivada direcional
+  - Vetor gradiente e sua interpretação geométrica
+  - Direção de maior crescimento dada pelo gradiente
+- **Otimização em várias variáveis**
+  - Pontos críticos de funções de várias variáveis
+  - Matriz Hessiana e teste da segunda derivada
+  - Máximos, mínimos locais e pontos de sela
+  - Multiplicadores de Lagrange
+  - Otimização com restrições
+- **Integrais múltiplas**
+  - Integral dupla sobre retângulos
+  - Integral dupla sobre regiões gerais
+  - Integral dupla em coordenadas polares
+  - Integral tripla
+  - Coordenadas cilíndricas e esféricas
+  - Jacobiano e mudança de variáveis
+  - Aplicações: massa, centro de massa e momentos
+- **Cálculo vetorial e teoremas integrais**
+  - Campos vetoriais
+  - Integral de linha de campo escalar e de campo vetorial
+  - Trabalho e circulação
+  - Campos conservativos e função potencial
+  - Teorema fundamental das integrais de linha
+  - Divergente e rotacional de um campo
+  - Teorema de Green
+  - Integral de superfície e fluxo
+  - Teorema de Stokes
+  - Teorema da divergência (Gauss)
+
+### Equações diferenciais (ODE e introdução a PDE)  ·  _[Superior]_
+- **Introdução às equações diferenciais ordinárias**
+  - Conceito de equação diferencial e ordem
+  - Solução geral e solução particular
+  - Problema de valor inicial
+  - Campo de direções e interpretação geométrica
+  - Verificação de que uma função é solução
+- **EDOs de primeira ordem**
+  - Equações de variáveis separáveis
+  - Equações lineares de primeira ordem e fator integrante
+  - Equações exatas
+  - Equações homogêneas e substituições
+  - Modelos: crescimento populacional e resfriamento de Newton
+  - Teorema de existência e unicidade (Picard, ideia)
+- **EDOs lineares de segunda ordem**
+  - EDO linear homogênea de coeficientes constantes
+  - Equação característica e classificação das raízes
+  - Princípio da superposição e Wronskiano
+  - Método dos coeficientes indeterminados
+  - Método de variação de parâmetros
+  - Aplicações: oscilador harmônico, amortecimento e ressonância
+- **Métodos de séries e transformada de Laplace**
+  - Solução de EDO por séries de potências
+  - Transformada de Laplace e transformada inversa
+  - Resolução de problema de valor inicial via Laplace
+- **Introdução às equações diferenciais parciais**
+  - Conceito de equação diferencial parcial
+  - Método de separação de variáveis
+  - Séries de Fourier (introdução)
+  - Equação do calor (introdução)
+  - Equação da onda (introdução)
+
+### Análise real  ·  _[Avancado/Pesquisa]_
+- **Fundamentos e números reais**
+  - Corpo ordenado e axiomas dos números reais
+  - Supremo e ínfimo de um conjunto
+  - Axioma do supremo (completude dos reais)
+  - Propriedade arquimediana
+  - Densidade dos racionais e dos irracionais
+  - Valor absoluto e desigualdades
+  - Conjuntos enumeráveis e não-enumeráveis (diagonal de Cantor)
+- **Sequências e limites com rigor**
+  - Definição rigorosa de limite de sequência
+  - Unicidade e álgebra de limites
+  - Sequências monótonas e limitadas com rigor
+  - Teorema de Bolzano-Weierstrass
+  - Sequências de Cauchy e completude
+  - Limite superior e limite inferior (lim sup e lim inf)
+- **Topologia da reta**
+  - Conjuntos abertos e conjuntos fechados
+  - Pontos de acumulação e pontos isolados
+  - Fecho, interior e fronteira de um conjunto
+  - Conjuntos compactos e teorema de Heine-Borel
+  - Conjuntos conexos na reta
+  - Conjunto de Cantor
+- **Continuidade e diferenciação com rigor**
+  - Definição rigorosa de limite de função
+  - Continuidade e caracterização por sequências
+  - Continuidade uniforme
+  - Continuidade e compacidade
+  - Derivada com rigor e teoremas do valor médio
+  - Teorema de Taylor com demonstração rigorosa
+- **Integral de Riemann**
+  - Somas superiores e inferiores de Darboux
+  - Critério de integrabilidade de Riemann
+  - Propriedades da integral de Riemann
+  - Teorema fundamental do cálculo (versão rigorosa)
+  - Conjuntos de medida nula e critério de Lebesgue para integrabilidade
+- **Sequências e séries de funções**
+  - Convergência pontual e convergência uniforme
+  - Teste M de Weierstrass
+  - Continuidade, integração e derivação de limites uniformes
+  - Séries de potências e analiticidade
+- **Introdução à medida e integral de Lebesgue**
+  - Motivação: limitações da integral de Riemann
+  - Medida exterior e conjuntos mensuráveis
+  - Medida de Lebesgue
+  - Funções mensuráveis
+  - Integral de Lebesgue
+  - Teoremas de convergência (Fatou e convergência dominada)
+
+### Análise complexa (introdução)  ·  _[Avancado/Pesquisa]_
+- **Números complexos**
+  - Definição e forma algébrica dos números complexos
+  - Plano complexo (de Argand) e módulo
+  - Conjugado e suas propriedades
+  - Forma polar e forma exponencial (fórmula de Euler)
+  - Potências e raízes (fórmula de De Moivre)
+- **Funções complexas e diferenciabilidade**
+  - Funções de variável complexa
+  - Limite e continuidade no plano complexo
+  - Derivada complexa e diferenciabilidade
+  - Equações de Cauchy-Riemann
+  - Funções holomorfas (analíticas)
+  - Funções harmônicas e conjugado harmônico
+- **Funções elementares complexas**
+  - Exponencial complexa
+  - Funções trigonométricas e hiperbólicas complexas
+  - Logaritmo complexo e ramos
+  - Potências complexas
+- **Integração no plano complexo**
+  - Integral de contorno
+  - Teorema de Cauchy-Goursat
+  - Fórmula integral de Cauchy
+  - Fórmula de Cauchy para derivadas
+  - Teorema de Liouville e teorema fundamental da álgebra
+- **Séries e resíduos**
+  - Séries de Taylor no plano complexo
+  - Séries de Laurent
+  - Classificação de singularidades (removível, polo, essencial)
+  - Resíduos e teorema dos resíduos
+  - Cálculo de integrais reais pelo método dos resíduos
+
+## 5. Matematica Discreta, Algebra Linear e Logica
+
+### Logica Proposicional  ·  _[Medio]_
+- **Proposicoes e Conectivos Logicos**
+  - Proposicao (sentenca com valor-verdade)
+  - Valores-verdade (verdadeiro/falso)
+  - Negacao
+  - Conjuncao (e)
+  - Disjuncao inclusiva (ou)
+  - Disjuncao exclusiva (ou exclusivo)
+  - Condicional (implicacao)
+  - Bicondicional (se e somente se)
+  - Precedencia dos conectivos
+  - Traducao de linguagem natural para formulas
+- **Tabelas-Verdade**
+  - Construcao de tabelas-verdade
+  - Tabela-verdade da negacao
+  - Tabela-verdade da conjuncao
+  - Tabela-verdade da disjuncao
+  - Tabela-verdade da condicional
+  - Tabela-verdade do bicondicional
+  - Numero de linhas (2 elevado a n)
+  - Avaliacao de formulas compostas
+- **Classificacao de Formulas**
+  - Tautologia
+  - Contradicao
+  - Contingencia
+  - Satisfatibilidade
+  - Verificacao por tabela-verdade
+- **Equivalencias Logicas**
+  - Equivalencia logica
+  - Leis de De Morgan
+  - Leis comutativas
+  - Leis associativas
+  - Leis distributivas
+  - Lei da dupla negacao
+  - Leis de identidade e dominacao
+  - Leis idempotentes
+  - Equivalencia da implicacao (p implica q equivale a nao-p ou q)
+  - Contrapositiva
+  - Reciproca e inversa
+- **Formas Normais e Circuitos Logicos**
+  - Literal
+  - Forma normal disjuntiva (FND)
+  - Forma normal conjuntiva (FNC)
+  - Conjuntos completos de conectivos
+  - NAND e NOR como conectivos universais
+  - Portas logicas e circuitos
+  - Simplificacao de expressoes booleanas
+- **Argumentos e Regras de Inferencia Proposicionais**
+  - Argumento valido
+  - Premissas e conclusao
+  - Modus ponens
+  - Modus tollens
+  - Silogismo hipotetico
+  - Silogismo disjuntivo
+  - Regra da adicao e da simplificacao
+  - Falacia da afirmacao do consequente
+  - Falacia da negacao do antecedente
+
+### Logica de Predicados (Primeira Ordem)  ·  _[Superior]_
+- **Predicados e Quantificadores**
+  - Predicado e variavel
+  - Dominio do discurso (universo)
+  - Quantificador universal (para todo)
+  - Quantificador existencial (existe)
+  - Quantificador de existencia unica
+  - Valor-verdade de proposicoes quantificadas
+  - Contraexemplo para refutar universais
+- **Quantificadores Aninhados**
+  - Quantificadores multiplos
+  - Ordem dos quantificadores (para-todo-existe vs existe-para-todo)
+  - Traducao de sentencas com quantificadores aninhados
+  - Escopo de quantificador
+  - Variaveis livres e ligadas
+- **Negacao de Sentencas Quantificadas**
+  - Negacao do quantificador universal
+  - Negacao do quantificador existencial
+  - Leis de De Morgan para quantificadores
+  - Negacao de quantificadores aninhados
+- **Regras de Inferencia com Quantificadores**
+  - Instanciacao universal
+  - Generalizacao universal
+  - Instanciacao existencial
+  - Generalizacao existencial
+  - Silogismos categoricos
+- **Linguagem e Semantica de Primeira Ordem**
+  - Termos, funcoes e constantes
+  - Formulas bem-formadas
+  - Assinatura (simbolos nao-logicos)
+  - Interpretacao e modelo
+  - Satisfacao de uma formula (semantica de Tarski)
+
+### Metodos de Demonstracao Matematica  ·  _[Superior]_
+- **Fundamentos da Demonstracao**
+  - Teorema, lema, corolario e conjectura
+  - Axioma e definicao
+  - Hipotese e tese
+  - Demonstracao direta
+  - Estrutura de uma prova rigorosa
+  - Refutacao por contraexemplo
+- **Contraposicao e Contradicao**
+  - Prova por contrapositiva
+  - Prova por contradicao (reducao ao absurdo)
+  - Irracionalidade da raiz de 2
+  - Infinitude dos primos (Euclides)
+- **Inducao Matematica**
+  - Principio da inducao finita
+  - Caso base
+  - Passo indutivo e hipotese de inducao
+  - Inducao forte (completa)
+  - Equivalencia entre inducao fraca e forte
+  - Principio da boa ordenacao
+  - Erros comuns em provas por inducao
+- **Tecnicas Adicionais de Prova**
+  - Prova por casos (exaustao)
+  - Prova de existencia construtiva
+  - Prova de existencia nao-construtiva
+  - Prova de unicidade
+  - Prova de bicondicional (ida e volta)
+  - Prova de equivalencias encadeadas (TFAE)
+  - Metodo da descida infinita
+- **Provas com Quantificadores**
+  - Provar sentencas universais
+  - Provar sentencas existenciais
+  - Refutacao de universais por contraexemplo
+  - Provas envolvendo se e somente se
+
+### Logica Matematica Avancada e Metamatematica  ·  _[Avancado/Pesquisa]_
+- **Sistemas Dedutivos**
+  - Deducao natural
+  - Calculo de sequentes
+  - Sistemas axiomaticos (estilo Hilbert)
+  - Consequencia sintatica versus semantica
+  - Consistencia de uma teoria
+- **Metateoremas da Logica de Primeira Ordem**
+  - Correcao (soundness)
+  - Teorema da completude de Godel
+  - Teorema da compacidade
+  - Teorema de Lowenheim-Skolem
+  - Teorema da deducao
+- **Introducao a Teoria de Modelos**
+  - Estruturas e satisfatibilidade
+  - Equivalencia elementar
+  - Modelos e submodelos
+  - Teorias e axiomatizacoes
+- **Incompletude e Computabilidade**
+  - Teoremas da incompletude de Godel
+  - Aritmetica de Peano
+  - Problema da decisao (Entscheidungsproblem)
+  - Indecidibilidade da logica de primeira ordem
+  - Codificacao de Godel (numeracao)
+- **Outras Logicas**
+  - Logica intuicionista
+  - Logica modal
+  - Logica temporal
+  - Logica de ordem superior
+  - Completude e compacidade da logica proposicional
+
+### Teoria Elementar dos Conjuntos  ·  _[Fundamental]_
+- **Conceitos Basicos**
+  - Conjunto e elemento
+  - Pertinencia
+  - Notacao por extensao e por compreensao
+  - Conjunto vazio
+  - Conjuntos finitos e infinitos
+  - Igualdade de conjuntos
+  - Diagramas de Venn
+- **Subconjuntos e Conjunto Potencia**
+  - Subconjunto e subconjunto proprio
+  - Conjunto universo
+  - Conjunto das partes (potencia)
+  - Cardinalidade de conjunto finito
+  - Numero de subconjuntos (2 elevado a n)
+- **Operacoes com Conjuntos**
+  - Uniao
+  - Interseccao
+  - Diferenca
+  - Complemento
+  - Diferenca simetrica
+  - Conjuntos disjuntos
+  - Propriedades das operacoes (comutativa, associativa, distributiva)
+  - Leis de De Morgan para conjuntos
+- **Produto Cartesiano**
+  - Par ordenado
+  - Produto cartesiano
+  - Cardinalidade do produto cartesiano
+  - n-uplas ordenadas
+- **Conjuntos Numericos**
+  - Naturais, inteiros, racionais e reais
+  - Intervalos reais
+  - Reta numerica
+  - Relacoes de inclusao entre conjuntos numericos
+
+### Cardinalidade e Infinito  ·  _[Superior]_
+- **Equipotencia**
+  - Bijecao e cardinalidade
+  - Conjuntos equipotentes
+  - Comparacao de cardinalidades
+- **Conjuntos Enumeraveis**
+  - Conjunto enumeravel (contavel)
+  - Enumerabilidade dos inteiros
+  - Enumerabilidade dos racionais
+  - Uniao contavel de conjuntos contaveis
+- **Nao-Enumerabilidade**
+  - Argumento diagonal de Cantor
+  - Nao-enumerabilidade dos reais
+  - Cardinalidade do continuo
+  - Teorema de Cantor (partes tem cardinalidade maior)
+- **Aritmetica Cardinal**
+  - Numeros cardinais
+  - Aleph-zero e cardinalidade do continuo
+  - Teorema de Cantor-Schroder-Bernstein
+  - Hipotese do continuo (mencao)
+
+### Relacoes  ·  _[Superior]_
+- **Relacoes Binarias**
+  - Relacao binaria como subconjunto do produto cartesiano
+  - Dominio e imagem de uma relacao
+  - Relacao inversa
+  - Composicao de relacoes
+  - Representacao por matriz e por digrafo
+- **Propriedades de Relacoes**
+  - Reflexividade
+  - Simetria
+  - Antissimetria
+  - Transitividade
+  - Irreflexividade
+  - Fecho reflexivo, simetrico e transitivo
+- **Relacoes de Equivalencia**
+  - Definicao de relacao de equivalencia
+  - Classe de equivalencia
+  - Particao de um conjunto
+  - Teorema fundamental das relacoes de equivalencia
+  - Conjunto quociente
+- **Relacoes de Ordem**
+  - Ordem parcial
+  - Ordem total (linear)
+  - Ordem estrita
+  - Elementos comparaveis
+  - Boa ordenacao
+- **Relacoes n-arias**
+  - Relacao n-aria
+  - Modelo relacional de bancos de dados
+  - Operacoes de projecao e selecao
+
+### Funcoes e Aplicacoes  ·  _[Superior]_
+- **Conceito de Funcao**
+  - Funcao como relacao especial
+  - Dominio, contradominio e imagem
+  - Notacao de funcao
+  - Funcao bem-definida
+  - Grafico de uma funcao
+- **Tipos de Funcoes**
+  - Funcao injetora
+  - Funcao sobrejetora
+  - Funcao bijetora
+  - Funcao identidade
+  - Funcao constante
+- **Composicao e Inversa**
+  - Composicao de funcoes
+  - Associatividade da composicao
+  - Funcao inversa
+  - Condicao de invertibilidade
+  - Inversa da composicao
+- **Imagem e Pre-Imagem**
+  - Imagem direta de um conjunto
+  - Imagem inversa (pre-imagem)
+  - Propriedades de imagem e pre-imagem
+- **Funcoes Especiais em Matematica Discreta**
+  - Funcao piso e funcao teto
+  - Funcao modulo (resto)
+  - Sequencias como funcoes
+  - Funcoes caracteristicas
+  - Funcoes definidas recursivamente
+
+### Ordens Parciais, Reticulados e Algebra de Boole  ·  _[Superior]_
+- **Conjuntos Parcialmente Ordenados (Posets)**
+  - Poset
+  - Diagrama de Hasse
+  - Elementos maximais e minimais
+  - Maximo e minimo
+  - Cotas superiores e inferiores
+  - Supremo e infimo
+- **Reticulados**
+  - Reticulado (lattice)
+  - Reticulado como estrutura algebrica
+  - Reticulados distributivos
+  - Reticulados complementados
+  - Reticulados limitados
+- **Algebra de Boole**
+  - Algebra booleana (axiomas)
+  - Funcoes booleanas
+  - Principio da dualidade
+  - Mapas de Karnaugh
+  - Aplicacao a circuitos digitais
+- **Ordenacao Topologica**
+  - Ordenacao topologica de um poset
+  - Extensao linear de uma ordem parcial
+  - Aplicacao em escalonamento de tarefas
+
+### Principios Fundamentais de Contagem  ·  _[Medio]_
+- **Principios Basicos**
+  - Principio aditivo
+  - Principio multiplicativo
+  - Diagrama de arvore
+  - Contagem com restricoes
+- **Permutacoes**
+  - Fatorial
+  - Permutacao simples
+  - Permutacao com repeticao
+  - Permutacao circular
+  - Arranjos
+- **Combinacoes**
+  - Combinacao simples
+  - Coeficiente binomial
+  - Combinacao com repeticao
+  - Diferenca entre arranjo e combinacao
+- **Teorema Binomial**
+  - Binomio de Newton
+  - Triangulo de Pascal
+  - Identidade de Pascal
+  - Propriedades dos coeficientes binomiais
+  - Teorema multinomial
+
+### Combinatoria Enumerativa Avancada  ·  _[Superior]_
+- **Principio da Inclusao-Exclusao**
+  - Inclusao-exclusao para dois e tres conjuntos
+  - Formula geral de inclusao-exclusao
+  - Contagem de funcoes sobrejetoras
+  - Desarranjos (permutacoes caoticas)
+  - Funcao phi de Euler via inclusao-exclusao
+- **Identidades Combinatorias**
+  - Prova combinatoria (dupla contagem)
+  - Identidade de Vandermonde
+  - Identidade do hockey-stick
+  - Somas de coeficientes binomiais
+- **Numeros Combinatorios Especiais**
+  - Numeros de Catalan
+  - Numeros de Stirling de primeira especie
+  - Numeros de Stirling de segunda especie
+  - Numeros de Bell
+  - Particoes de um inteiro
+  - Particoes de um conjunto
+- **Distribuicoes e Modelos de Contagem**
+  - Modelo de bolas e urnas
+  - Distribuicao de objetos identicos e distintos
+  - Composicoes de um inteiro
+  - Contagem por classes de equivalencia
+- **Contagem sob Simetria**
+  - Acao de grupo em contagem
+  - Lema de Burnside
+  - Teorema de enumeracao de Polya
+  - Indice de ciclos
+
+### Principio da Casa dos Pombos (Dirichlet)  ·  _[Superior]_
+- **Principio Basico**
+  - Enunciado do principio da casa dos pombos
+  - Formulacao em termos de funcoes
+  - Aplicacoes elementares (aniversarios, meias)
+- **Principio Generalizado**
+  - Principio generalizado (funcao teto)
+  - Distribuicao de objetos em caixas
+  - Aplicacoes a somas e sequencias
+- **Aplicacoes Avancadas**
+  - Subsequencias monotonas (Erdos-Szekeres)
+  - Aplicacoes em teoria dos numeros
+  - Aplicacoes em geometria combinatoria
+  - Metodo probabilistico (mencao)
+
+### Relacoes de Recorrencia  ·  _[Superior]_
+- **Sequencias e Definicoes Recursivas**
+  - Sequencia
+  - Definicao recursiva versus formula fechada
+  - Recorrencia de primeira ordem
+  - Progressoes aritmeticas e geometricas como recorrencias
+- **Recorrencias Lineares Homogeneas**
+  - Recorrencia linear homogenea com coeficientes constantes
+  - Equacao caracteristica
+  - Caso de raizes distintas
+  - Caso de raizes repetidas
+  - Sequencia de Fibonacci e razao aurea
+- **Recorrencias Lineares Nao-Homogeneas**
+  - Solucao particular
+  - Solucao geral (homogenea mais particular)
+  - Metodo dos coeficientes a determinar
+- **Resolucao por Iteracao e Substituicao**
+  - Metodo da substituicao (desenrolar a recorrencia)
+  - Metodo da arvore de recursao
+  - Somatorios telescopicos
+- **Recorrencias de Dividir-para-Conquistar**
+  - Recorrencia de dividir-para-conquistar
+  - Teorema Mestre
+  - Os tres casos do Teorema Mestre
+  - Aplicacao a analise de algoritmos
+
+### Funcoes Geradoras  ·  _[Superior]_
+- **Funcoes Geradoras Ordinarias**
+  - Serie formal de potencias
+  - Funcao geradora ordinaria
+  - Operacoes com funcoes geradoras
+  - Serie geometrica como funcao geradora
+  - Teorema binomial generalizado
+- **Aplicacoes a Contagem e Recorrencias**
+  - Resolver recorrencias via funcoes geradoras
+  - Contar particoes via funcoes geradoras
+  - Fracoes parciais para extrair coeficientes
+  - Convolucao e produto de funcoes geradoras
+- **Funcoes Geradoras Exponenciais**
+  - Funcao geradora exponencial
+  - Funcoes geradoras exponenciais e permutacoes
+  - Numeros de Bell via funcao geradora exponencial
+  - Produto de funcoes geradoras exponenciais (estruturas rotuladas)
+
+### Fundamentos de Teoria dos Grafos  ·  _[Superior]_
+- **Conceitos Basicos de Grafos**
+  - Grafo (vertices e arestas)
+  - Grafo simples versus multigrafo
+  - Lacos e arestas paralelas
+  - Grafo direcionado (digrafo)
+  - Grafo ponderado
+  - Grau de um vertice
+  - Lema do aperto de maos (soma dos graus)
+- **Tipos de Grafos**
+  - Grafo completo
+  - Grafo bipartido
+  - Grafo bipartido completo
+  - Ciclo
+  - Caminho
+  - Grafo regular
+  - Grafo nulo e trivial
+  - Hipercubo
+- **Representacao de Grafos**
+  - Matriz de adjacencia
+  - Lista de adjacencia
+  - Matriz de incidencia
+  - Isomorfismo de grafos
+  - Invariantes de isomorfismo
+- **Subgrafos e Operacoes**
+  - Subgrafo
+  - Subgrafo induzido
+  - Grafo complementar
+  - Uniao e juncao de grafos
+  - Contracao de aresta
+
+### Percursos, Conectividade e Ciclos  ·  _[Superior]_
+- **Caminhos e Conectividade**
+  - Passeio, trilha e caminho
+  - Ciclo
+  - Conexidade
+  - Componentes conexas
+  - Grafo fortemente conexo (digrafos)
+  - Vertices e arestas de corte
+  - Conectividade de vertices e de arestas
+- **Grafos Eulerianos**
+  - Trilha e circuito eulerianos
+  - Teorema de Euler (condicao de existencia)
+  - Algoritmo de Fleury
+  - Problema das pontes de Konigsberg
+- **Grafos Hamiltonianos**
+  - Caminho e ciclo hamiltoniano
+  - Teorema de Dirac
+  - Teorema de Ore
+  - Problema do caixeiro viajante (mencao)
+  - Dureza NP (mencao)
+- **Caminhos Minimos e Distancia**
+  - Distancia em grafos
+  - Diametro e raio
+  - Busca em largura para caminhos minimos
+  - Caminhos de custo minimo em grafos ponderados
+
+### Arvores e Florestas  ·  _[Superior]_
+- **Fundamentos de Arvores**
+  - Arvore (grafo conexo aciclico)
+  - Floresta
+  - Folha e vertice interno
+  - Propriedade n vertices e n menos 1 arestas
+  - Caracterizacoes equivalentes de arvore
+- **Arvores Enraizadas**
+  - Arvore enraizada
+  - Pai, filho, ancestral e descendente
+  - Altura e profundidade
+  - Arvore m-aria
+  - Arvore binaria
+- **Arvores Geradoras**
+  - Arvore geradora (spanning tree)
+  - Formula de Cayley (numero de arvores geradoras)
+  - Teorema matriz-arvore de Kirchhoff
+  - Arvore geradora minima
+  - Algoritmos de Kruskal e de Prim
+- **Percursos em Arvores**
+  - Percurso em pre-ordem
+  - Percurso em ordem simetrica (in-ordem)
+  - Percurso em pos-ordem
+  - Aplicacoes (expressoes e codigo de Huffman)
+
+### Planaridade e Coloracao de Grafos  ·  _[Superior]_
+- **Grafos Planares**
+  - Grafo planar
+  - Representacao plana
+  - Faces e regioes
+  - Formula de Euler (V menos E mais F igual a 2)
+  - Grafos nao-planares K5 e K3,3
+  - Teorema de Kuratowski
+  - Teorema de Wagner
+- **Coloracao de Vertices**
+  - Coloracao propria de vertices
+  - Numero cromatico
+  - Teorema das quatro cores
+  - Teorema das cinco cores
+  - Grafos bipartidos e 2-coloracao
+  - Polinomio cromatico
+- **Coloracao de Arestas e Emparelhamentos**
+  - Coloracao de arestas
+  - Indice cromatico
+  - Teorema de Vizing
+  - Emparelhamento (matching)
+  - Emparelhamento perfeito
+  - Teorema de Hall (casamentos)
+  - Teorema de Konig
+
+### Topicos Avancados em Teoria dos Grafos  ·  _[Avancado/Pesquisa]_
+- **Fluxos em Redes**
+  - Rede de fluxo
+  - Fluxo maximo
+  - Corte minimo
+  - Teorema fluxo-maximo corte-minimo
+  - Algoritmo de Ford-Fulkerson
+- **Teoria Espectral de Grafos**
+  - Espectro da matriz de adjacencia
+  - Matriz laplaciana
+  - Conectividade algebrica (valor de Fiedler)
+  - Relacao entre autovalores e propriedades do grafo
+  - Grafos expansores
+- **Teoria de Ramsey e Grafos Extremais**
+  - Numeros de Ramsey
+  - Teorema de Ramsey
+  - Teorema de Turan
+  - Grafos extremais
+- **Grafos Aleatorios e Redes Complexas**
+  - Modelo de Erdos-Renyi
+  - Transicao de fase de conectividade
+  - Grafos livres de escala
+  - Redes complexas
+
+### Divisibilidade e Numeros Primos  ·  _[Fundamental]_
+- **Divisibilidade**
+  - Relacao de divisibilidade
+  - Algoritmo da divisao (quociente e resto)
+  - Propriedades da divisibilidade
+  - Criterios de divisibilidade
+- **Primos e Fatoracao**
+  - Numero primo e numero composto
+  - Crivo de Eratostenes
+  - Teorema fundamental da aritmetica
+  - Fatoracao em primos
+  - Infinitude dos primos
+- **MDC e MMC**
+  - Maximo divisor comum
+  - Algoritmo de Euclides
+  - Minimo multiplo comum
+  - Relacao entre MDC e MMC
+  - Numeros coprimos
+  - Identidade de Bezout
+  - Algoritmo de Euclides estendido
+
+### Congruencias e Aritmetica Modular  ·  _[Superior]_
+- **Congruencias**
+  - Congruencia modulo n
+  - Classes de residuos
+  - Aritmetica modular (soma e produto)
+  - Propriedades das congruencias
+  - Aritmetica do relogio
+- **Equacoes e Sistemas Modulares**
+  - Equacao linear de congruencia
+  - Inverso multiplicativo modular
+  - Sistemas de congruencias
+  - Teorema Chines do Resto
+- **Teoremas Fundamentais**
+  - Pequeno Teorema de Fermat
+  - Funcao phi de Euler
+  - Teorema de Euler
+  - Teorema de Wilson
+- **Aplicacoes da Aritmetica Modular**
+  - Exponenciacao modular rapida
+  - Aritmetica modular em funcoes de hash
+  - Digitos verificadores (CPF, ISBN)
+  - Introducao ao RSA
+
+### Teoria dos Numeros Avancada e Aplicacoes  ·  _[Avancado/Pesquisa]_
+- **Residuos Quadraticos**
+  - Residuo quadratico
+  - Simbolo de Legendre
+  - Criterio de Euler
+  - Lei da reciprocidade quadratica
+  - Simbolo de Jacobi
+- **Raizes Primitivas e Ordem**
+  - Ordem multiplicativa
+  - Raiz primitiva
+  - Grupo multiplicativo modulo n
+  - Problema do logaritmo discreto
+- **Funcoes Aritmeticas**
+  - Funcoes multiplicativas
+  - Funcao de Mobius
+  - Formula de inversao de Mobius
+  - Funcao divisor e soma de divisores
+- **Topicos Analiticos e Aplicados**
+  - Teorema dos numeros primos (enunciado)
+  - Distribuicao dos primos
+  - Testes de primalidade (Miller-Rabin)
+  - Criptografia de chave publica (RSA e Diffie-Hellman)
+  - Curvas elipticas (introducao)
+
+### Vetores e Geometria Vetorial  ·  _[Medio]_
+- **Vetores no Plano e no Espaco**
+  - Vetor (grandeza com direcao e sentido)
+  - Representacao por coordenadas
+  - Vetores no plano e no espaco
+  - Vetor nulo e vetores unitarios
+  - Modulo (norma) de um vetor
+- **Operacoes com Vetores**
+  - Adicao de vetores
+  - Multiplicacao por escalar
+  - Regra do paralelogramo
+  - Subtracao de vetores
+  - Combinacao linear de vetores
+  - Vetores paralelos
+- **Produto Escalar**
+  - Produto escalar (produto interno)
+  - Angulo entre vetores
+  - Ortogonalidade (produto escalar nulo)
+  - Projecao de um vetor sobre outro
+  - Desigualdade de Cauchy-Schwarz
+- **Produto Vetorial e Produto Misto**
+  - Produto vetorial
+  - Area do paralelogramo
+  - Produto misto
+  - Volume do paralelepipedo
+  - Equacoes de retas e planos
+
+### Matrizes e Operacoes Matriciais  ·  _[Medio]_
+- **Conceito de Matriz**
+  - Matriz m por n
+  - Elemento generico de uma matriz
+  - Matriz linha e matriz coluna
+  - Matriz quadrada
+  - Diagonal principal
+  - Matrizes especiais (nula, identidade, diagonal, triangular)
+- **Operacoes com Matrizes**
+  - Igualdade de matrizes
+  - Adicao de matrizes
+  - Multiplicacao por escalar
+  - Multiplicacao de matrizes
+  - Nao-comutatividade do produto
+  - Potencia de matriz
+- **Transposicao e Tipos de Matrizes**
+  - Matriz transposta
+  - Matriz simetrica
+  - Matriz antissimetrica
+  - Traco de uma matriz
+  - Matriz ortogonal (introducao)
+- **Matriz Inversa**
+  - Matriz inversivel
+  - Definicao de matriz inversa
+  - Calculo da inversa de matriz 2 por 2
+  - Propriedades da inversa
+  - Matriz singular
+
+### Sistemas de Equacoes Lineares  ·  _[Medio]_
+- **Sistemas Lineares e Solucoes**
+  - Equacao linear
+  - Sistema de equacoes lineares
+  - Solucao de um sistema
+  - Sistema possivel determinado, indeterminado e impossivel
+  - Interpretacao geometrica (interseccao de retas e planos)
+- **Metodos de Resolucao**
+  - Metodo da substituicao
+  - Metodo da adicao/eliminacao
+  - Regra de Cramer
+  - Eliminacao de Gauss
+  - Matriz aumentada
+  - Operacoes elementares por linha
+- **Forma Escalonada**
+  - Forma escalonada por linhas
+  - Forma escalonada reduzida (RREF)
+  - Eliminacao de Gauss-Jordan
+  - Pivo
+  - Variaveis livres e variaveis dependentes
+- **Sistemas Homogeneos e Posto**
+  - Sistema homogeneo
+  - Solucao trivial e nao-trivial
+  - Conjunto solucao
+  - Posto (rank) de uma matriz
+  - Teorema de Rouche-Capelli
+
+### Determinantes  ·  _[Medio]_
+- **Conceito e Calculo de Determinantes**
+  - Determinante de matriz 2 por 2
+  - Determinante de matriz 3 por 3 (Regra de Sarrus)
+  - Menor complementar e cofator
+  - Expansao de Laplace
+  - Determinante de matriz triangular
+- **Propriedades dos Determinantes**
+  - Efeito das operacoes elementares no determinante
+  - Determinante do produto
+  - Determinante da transposta
+  - Determinante da inversa
+  - Determinante e independencia linear
+- **Aplicacoes dos Determinantes**
+  - Calculo da inversa por matriz adjunta
+  - Regra de Cramer via determinantes
+  - Determinante como area e volume orientados
+  - Definicao axiomatica do determinante
+
+### Espacos Vetoriais  ·  _[Superior]_
+- **Estrutura de Espaco Vetorial**
+  - Axiomas de espaco vetorial
+  - Exemplos (R elevado a n, polinomios, matrizes, funcoes)
+  - Subespaco vetorial
+  - Interseccao e soma de subespacos
+  - Soma direta
+- **Combinacoes Lineares e Geracao**
+  - Combinacao linear
+  - Espaco gerado (span)
+  - Conjunto gerador
+  - Dependencia e independencia linear
+  - Determinar independencia via sistema linear
+- **Base e Dimensao**
+  - Base de um espaco vetorial
+  - Dimensao
+  - Coordenadas em relacao a uma base
+  - Base canonica
+  - Teorema da troca (Steinitz)
+  - Mudanca de base
+- **Espacos Associados a uma Matriz**
+  - Espaco coluna
+  - Espaco linha
+  - Espaco nulo (kernel)
+  - Posto e nulidade
+  - Teorema do posto-nulidade
+
+### Transformacoes Lineares  ·  _[Superior]_
+- **Conceito de Transformacao Linear**
+  - Definicao de transformacao linear
+  - Preservacao de soma e de multiplicacao por escalar
+  - Exemplos geometricos (rotacao, reflexao, projecao, cisalhamento)
+  - Transformacao nula e transformacao identidade
+- **Nucleo e Imagem**
+  - Nucleo (kernel)
+  - Imagem
+  - Injetividade via nucleo
+  - Sobrejetividade via imagem
+  - Teorema do nucleo e da imagem (dimensoes)
+  - Isomorfismo de espacos vetoriais
+- **Representacao Matricial**
+  - Matriz de uma transformacao linear
+  - Matriz em relacao a bases dadas
+  - Composicao de transformacoes e produto de matrizes
+  - Transformacao inversa
+  - Matrizes semelhantes e mudanca de base
+- **Algebra das Transformacoes Lineares**
+  - Soma e multiplo de transformacoes
+  - Espaco das transformacoes lineares
+  - Funcionais lineares e espaco dual (introducao)
+
+### Produto Interno, Ortogonalidade e Projecoes  ·  _[Superior]_
+- **Espacos com Produto Interno**
+  - Produto interno (axiomas)
+  - Norma induzida pelo produto interno
+  - Desigualdade de Cauchy-Schwarz
+  - Desigualdade triangular
+  - Angulo e ortogonalidade
+  - Espacos euclidianos e unitarios
+- **Conjuntos Ortogonais**
+  - Vetores ortogonais e ortonormais
+  - Base ortonormal
+  - Complemento ortogonal
+  - Coordenadas em base ortonormal
+- **Ortogonalizacao e Projecoes**
+  - Processo de Gram-Schmidt
+  - Projecao ortogonal sobre um subespaco
+  - Teorema da decomposicao ortogonal
+  - Melhor aproximacao
+- **Minimos Quadrados**
+  - Problema de minimos quadrados
+  - Equacoes normais
+  - Ajuste de curvas (regressao linear)
+  - Pseudo-inversa (introducao)
+
+### Autovalores, Autovetores e Diagonalizacao  ·  _[Superior]_
+- **Autovalores e Autovetores**
+  - Autovalor e autovetor
+  - Equacao caracteristica Av igual a lambda v
+  - Polinomio caracteristico
+  - Calculo de autovalores
+  - Autoespaco
+  - Multiplicidade algebrica e geometrica
+- **Diagonalizacao**
+  - Matriz diagonalizavel
+  - Semelhanca de matrizes
+  - Criterio de diagonalizabilidade
+  - Diagonalizacao e potencias de matriz
+  - Aplicacao a recorrencias lineares
+- **Teorema Espectral**
+  - Autovalores reais de matrizes simetricas
+  - Diagonalizacao ortogonal
+  - Teorema espectral para matrizes simetricas
+  - Matrizes definidas positivas
+- **Aplicacoes de Autovalores**
+  - Cadeias de Markov e vetor estacionario
+  - Sistemas de equacoes diferenciais lineares
+  - PageRank (introducao)
+  - Analise de componentes principais (PCA, introducao)
+
+### Decomposicoes Matriciais (LU, QR, SVD, Espectral)  ·  _[Superior]_
+- **Decomposicao LU e Cholesky**
+  - Fatoracao LU
+  - Pivoteamento (PA igual a LU)
+  - Resolucao de sistemas via LU
+  - Fatoracao de Cholesky
+- **Decomposicao QR**
+  - Fatoracao QR
+  - QR via Gram-Schmidt
+  - Reflexoes de Householder
+  - Rotacoes de Givens
+  - QR aplicada a minimos quadrados
+- **Decomposicao em Valores Singulares (SVD)**
+  - Valores singulares
+  - Fatoracao SVD (U Sigma V transposta)
+  - Interpretacao geometrica da SVD
+  - Posto via SVD
+  - Aproximacao de baixo posto (Eckart-Young)
+  - Pseudo-inversa de Moore-Penrose
+- **Outras Decomposicoes**
+  - Decomposicao espectral (autovalores)
+  - Decomposicao de Schur
+  - Decomposicao polar
+
+### Formas Canonicas, Formas Quadraticas e Topicos Avancados  ·  _[Avancado/Pesquisa]_
+- **Forma Canonica de Jordan**
+  - Matriz nao-diagonalizavel
+  - Autovetores generalizados
+  - Bloco de Jordan
+  - Forma canonica de Jordan
+  - Teorema de Cayley-Hamilton
+  - Polinomio minimal
+- **Formas Quadraticas**
+  - Forma quadratica
+  - Matriz associada a forma quadratica
+  - Diagonalizacao de formas quadraticas
+  - Lei da inercia de Sylvester
+  - Classificacao (definida, indefinida)
+  - Conicas e quadricas
+- **Estruturas Algebricas Avancadas**
+  - Espaco dual e bidual
+  - Formas bilineares
+  - Produto tensorial (introducao)
+  - Espacos vetoriais sobre corpos gerais
+  - Modulos (introducao)
+
+### Algebra Linear Numerica e Computacional  ·  _[Avancado/Pesquisa]_
+- **Condicionamento e Estabilidade**
+  - Numero de condicao
+  - Estabilidade numerica
+  - Erros de arredondamento
+  - Normas de matrizes
+- **Metodos Iterativos para Sistemas**
+  - Metodo de Jacobi
+  - Metodo de Gauss-Seidel
+  - Metodo do gradiente conjugado
+  - Metodos de subespaco de Krylov
+- **Calculo Numerico de Autovalores**
+  - Metodo das potencias
+  - Algoritmo QR para autovalores
+  - Deflacao
+  - Iteracao inversa
+- **Algebra Linear em Larga Escala**
+  - Matrizes esparsas
+  - SVD truncada
+  - Aplicacoes em aprendizado de maquina
+  - SVD aleatorizada (randomized SVD)
+
+## 6. Probabilidade e Estatistica
+
+### Pensamento Estatistico e Interpretacao de Dados  ·  _[Fundamental]_
+- **O que e estatistica**
+  - diferenca entre dado, informacao e conhecimento
+  - variabilidade como ideia central da estatistica
+  - intuicao de populacao versus amostra
+  - estatistica descritiva versus estatistica inferencial
+  - por que coletamos e resumimos dados
+- **Tipos de dados e variaveis**
+  - variavel qualitativa nominal
+  - variavel qualitativa ordinal
+  - variavel quantitativa discreta
+  - variavel quantitativa continua
+  - escalas de medida (nominal, ordinal, intervalar, razao)
+- **Leitura critica de estatisticas**
+  - correlacao nao implica causalidade
+  - amostras enviesadas e nao representativas
+  - graficos enganosos (eixos truncados, escalas distorcidas)
+  - interpretar porcentagens, proporcoes e taxas
+  - falacias comuns ao usar medias
+  - paradoxo de Simpson (intuicao)
+
+### Estatistica Descritiva  ·  _[Fundamental]_
+- **Organizacao de dados**
+  - rol (ordenacao dos dados)
+  - tabela de frequencia simples
+  - frequencia absoluta
+  - frequencia relativa e percentual
+  - frequencia acumulada
+  - agrupamento em classes e intervalos
+  - amplitude de classe e ponto medio
+- **Representacao grafica**
+  - grafico de barras e de colunas
+  - grafico de setores (pizza)
+  - histograma
+  - poligono de frequencia
+  - grafico de linhas (series temporais)
+  - pictograma
+  - ogiva (frequencia acumulada)
+  - escolha do grafico adequado ao tipo de dado
+- **Medidas de tendencia central**
+  - media aritmetica
+  - media ponderada
+  - mediana
+  - moda
+  - media e mediana para dados agrupados
+  - relacao entre media, mediana e moda na assimetria
+- **Medidas de dispersao**
+  - amplitude total
+  - desvio em relacao a media
+  - variancia amostral e populacional
+  - desvio padrao
+  - coeficiente de variacao
+  - interpretacao pratica da dispersao
+- **Medidas separatrizes e de posicao**
+  - quartis
+  - decis
+  - percentis
+  - amplitude interquartil (IQR)
+  - boxplot (diagrama de caixa)
+  - identificacao de outliers
+- **Forma da distribuicao**
+  - assimetria (skewness)
+  - curtose
+  - distribuicao simetrica versus assimetrica
+- **Analise exploratoria bivariada**
+  - tabela de contingencia (dupla entrada)
+  - diagrama de dispersao
+  - covariancia (intuicao descritiva)
+  - coeficiente de correlacao de Pearson (descritivo)
+  - interpretacao do sinal e da forca da associacao
+
+### Contagem e Analise Combinatoria  ·  _[Medio]_
+- **Principios de contagem**
+  - principio fundamental da contagem (multiplicativo)
+  - principio aditivo
+  - diagrama de arvore
+  - principio da inclusao-exclusao (basico)
+- **Arranjos, permutacoes e combinacoes**
+  - fatorial
+  - permutacao simples
+  - permutacao com repeticao
+  - arranjo simples
+  - combinacao simples
+  - diferenca entre arranjo e combinacao (importa a ordem?)
+- **Aplicacoes a probabilidade**
+  - contagem de casos favoraveis e casos possiveis
+  - coeficientes binomiais
+  - binomio de Newton
+  - triangulo de Pascal
+
+### Probabilidade  ·  _[Medio]_
+- **Conceitos fundamentais**
+  - experimento aleatorio
+  - espaco amostral
+  - evento
+  - evento simples e evento composto
+  - evento certo, impossivel e complementar
+  - operacoes com eventos (uniao, intersecao, complemento)
+- **Definicoes de probabilidade**
+  - definicao classica (Laplace)
+  - definicao frequentista
+  - definicao subjetiva
+  - axiomas de Kolmogorov
+  - propriedades basicas da probabilidade
+- **Regras de probabilidade**
+  - regra da adicao
+  - probabilidade do evento complementar
+  - eventos mutuamente exclusivos
+  - regra da multiplicacao
+- **Probabilidade condicional e independencia**
+  - probabilidade condicional
+  - eventos independentes
+  - regra do produto para eventos independentes
+  - arvore de probabilidades
+- **Teorema de Bayes**
+  - particao do espaco amostral
+  - teorema da probabilidade total
+  - teorema de Bayes
+  - interpretacao priori e posteriori
+  - aplicacao a testes diagnosticos (falso positivo, valor preditivo)
+
+### Variaveis Aleatorias e Esperanca  ·  _[Superior]_
+- **Conceito de variavel aleatoria**
+  - variavel aleatoria
+  - variavel aleatoria discreta versus continua
+  - funcao massa de probabilidade (fmp)
+  - funcao densidade de probabilidade (fdp)
+  - funcao de distribuicao acumulada (FDA)
+- **Esperanca e momentos**
+  - esperanca (valor esperado) de VA discreta
+  - esperanca de VA continua
+  - linearidade da esperanca
+  - esperanca de funcao de VA
+  - variancia e desvio padrao de VA
+  - propriedades da variancia
+  - momentos e momentos centrais
+  - funcao geradora de momentos
+- **Transformacoes de variaveis aleatorias**
+  - transformacao de VA discreta
+  - transformacao de VA continua (metodo da FDA)
+  - padronizacao (escore z)
+  - jacobiano em transformacao de VA continua
+- **Vetores aleatorios**
+  - distribuicao conjunta
+  - distribuicoes marginais
+  - distribuicao condicional
+  - independencia de variaveis aleatorias
+  - covariancia entre VAs
+  - coeficiente de correlacao entre VAs
+  - esperanca condicional
+  - lei da esperanca total e da variancia total
+
+### Distribuicoes de Probabilidade Discretas  ·  _[Superior]_
+- **Distribuicoes discretas fundamentais**
+  - distribuicao uniforme discreta
+  - distribuicao de Bernoulli
+  - distribuicao binomial
+  - distribuicao geometrica
+  - distribuicao binomial negativa
+  - distribuicao hipergeometrica
+  - distribuicao de Poisson
+  - aproximacao da binomial pela Poisson
+  - escolha da distribuicao adequada (modelagem)
+
+### Distribuicoes de Probabilidade Continuas  ·  _[Superior]_
+- **Distribuicoes continuas fundamentais**
+  - distribuicao uniforme continua
+  - distribuicao exponencial
+  - propriedade da falta de memoria (exponencial)
+  - distribuicao normal (Gaussiana)
+  - distribuicao normal padrao
+  - calculo de probabilidades com a tabela Z
+  - distribuicao gama
+  - distribuicao beta
+- **Distribuicoes amostrais teoricas**
+  - distribuicao qui-quadrado
+  - distribuicao t de Student
+  - distribuicao F de Snedecor
+  - aproximacao normal da binomial (correcao de continuidade)
+
+### Teoremas Limite  ·  _[Superior]_
+- **Desigualdades e convergencia**
+  - desigualdade de Markov
+  - desigualdade de Chebyshev
+  - convergencia em probabilidade
+  - convergencia quase certa
+  - convergencia em distribuicao
+- **Leis fundamentais dos limites**
+  - lei fraca dos grandes numeros
+  - lei forte dos grandes numeros
+  - teorema central do limite (TCL)
+  - aplicacao do TCL a somas e medias amostrais
+  - interpretacao intuitiva do TCL (por que a normal aparece)
+
+### Amostragem e Distribuicoes Amostrais  ·  _[Superior]_
+- **Conceitos e tecnicas de amostragem**
+  - populacao e amostra
+  - parametro versus estatistica
+  - amostragem aleatoria simples
+  - amostragem estratificada
+  - amostragem sistematica
+  - amostragem por conglomerados
+  - amostragem por conveniencia (nao probabilistica)
+  - vies de selecao
+- **Distribuicoes amostrais**
+  - distribuicao amostral da media
+  - erro padrao da media
+  - teorema central do limite aplicado a amostragem
+  - distribuicao amostral da proporcao
+  - determinacao do tamanho da amostra
+
+### Estimacao e Intervalos de Confianca  ·  _[Superior]_
+- **Estimacao pontual**
+  - estimador versus estimativa
+  - vies de um estimador
+  - consistencia
+  - eficiencia
+  - erro quadratico medio (EQM)
+  - metodo dos momentos
+  - metodo da maxima verossimilhanca
+- **Intervalos de confianca**
+  - conceito de intervalo de confianca
+  - nivel de confianca
+  - IC para media com variancia conhecida (z)
+  - IC para media com variancia desconhecida (t)
+  - IC para proporcao
+  - IC para variancia
+  - IC para diferenca de medias
+  - margem de erro
+  - interpretacao correta de um intervalo de confianca
+
+### Testes de Hipoteses  ·  _[Superior]_
+- **Estrutura de um teste de hipoteses**
+  - hipotese nula e hipotese alternativa
+  - teste unilateral e bilateral
+  - estatistica de teste
+  - regiao de rejeicao e valor critico
+  - erro tipo I e erro tipo II
+  - nivel de significancia (alfa)
+  - p-valor
+  - poder do teste
+  - interpretacao e uso indevido do p-valor
+- **Testes parametricos classicos**
+  - teste z para media
+  - teste t para uma amostra
+  - teste t para duas amostras independentes
+  - teste t pareado
+  - teste para uma proporcao
+  - teste para diferenca de proporcoes
+  - teste F para razao de variancias
+- **Testes qui-quadrado e nao parametricos**
+  - teste qui-quadrado de aderencia (bondade de ajuste)
+  - teste qui-quadrado de independencia
+  - teste de Mann-Whitney
+  - teste de Wilcoxon (postos com sinais)
+  - teste de Kruskal-Wallis
+
+### Regressao e Correlacao  ·  _[Superior]_
+- **Correlacao**
+  - coeficiente de correlacao de Pearson
+  - teste de significancia da correlacao
+  - coeficiente de correlacao de Spearman
+  - correlacao versus causalidade (revisitado)
+- **Regressao linear simples**
+  - modelo de regressao linear simples
+  - metodo dos minimos quadrados
+  - interpretacao da inclinacao e do intercepto
+  - coeficiente de determinacao (R quadrado)
+  - inferencia sobre os coeficientes
+  - predicao e intervalos de predicao
+- **Regressao multipla e diagnostico**
+  - regressao linear multipla
+  - multicolinearidade
+  - analise de residuos
+  - pressupostos do modelo linear (linearidade, homocedasticidade, normalidade, independencia)
+  - introducao a regressao logistica
+
+### Analise de Variancia (ANOVA)  ·  _[Superior]_
+- **ANOVA de um fator**
+  - comparacao de multiplas medias
+  - particao da variancia (entre grupos e dentro dos grupos)
+  - somas de quadrados (SQ total, SQ entre, SQ dentro)
+  - estatistica F na ANOVA
+  - pressupostos da ANOVA
+- **Extensoes da ANOVA**
+  - comparacoes multiplas (Tukey, Bonferroni)
+  - ANOVA de dois fatores
+  - interacao entre fatores
+
+### Estatistica Bayesiana  ·  _[Superior]_
+- **Paradigma bayesiano**
+  - probabilidade subjetiva
+  - distribuicao a priori
+  - funcao de verossimilhanca
+  - distribuicao a posteriori
+  - teorema de Bayes para parametros
+  - comparacao frequentista versus bayesiano
+- **Inferencia bayesiana**
+  - prioris conjugadas
+  - priori nao informativa
+  - estimacao bayesiana pontual (media e moda a posteriori)
+  - intervalo de credibilidade
+  - introducao a MCMC (Monte Carlo via cadeias de Markov)
+
+### Processos Estocasticos e Cadeias de Markov  ·  _[Avancado/Pesquisa]_
+- **Introducao a processos estocasticos**
+  - conceito de processo estocastico
+  - tempo discreto versus tempo continuo
+  - espaco de estados
+- **Cadeias de Markov em tempo discreto**
+  - propriedade de Markov (falta de memoria)
+  - matriz de transicao
+  - probabilidades de transicao em n passos (Chapman-Kolmogorov)
+  - classificacao de estados (recorrente, transitorio, absorvente)
+  - distribuicao estacionaria
+  - cadeias regulares e ergodicas
+- **Processos em tempo continuo**
+  - processo de Poisson
+  - processos de nascimento e morte
+  - introducao a teoria de filas
+
+## 7. Matematica Avancada (Pura e Aplicada)
+
+### Teoria dos Numeros (Avancada)  ·  _[Avancado/Pesquisa]_
+- **Teoria Elementar dos Numeros**
+  - divisibilidade e algoritmo de Euclides
+  - congruencias modulares
+  - teorema chines do resto
+  - funcao phi de Euler
+  - pequeno teorema de Fermat e teorema de Euler
+  - raizes primitivas e ordem multiplicativa
+  - residuos quadraticos
+  - simbolo de Legendre
+  - lei da reciprocidade quadratica
+  - simbolo de Jacobi
+- **Funcoes Aritmeticas**
+  - funcao multiplicativa
+  - funcao de Mobius
+  - formula de inversao de Mobius
+  - funcoes sigma e tau (divisores)
+  - convolucao de Dirichlet
+  - ordem media de funcoes aritmeticas
+- **Teoria Analitica dos Numeros**
+  - series de Dirichlet
+  - funcao zeta de Riemann
+  - produto de Euler
+  - teorema dos numeros primos (enunciado)
+  - caracteres de Dirichlet
+  - teorema de Dirichlet sobre progressoes aritmeticas
+  - hipotese de Riemann (enunciado e significado)
+  - funcao de contagem de primos
+- **Teoria Algebrica dos Numeros**
+  - inteiros algebricos
+  - corpos de numeros
+  - anel de inteiros
+  - ideais fracionarios
+  - fatoracao unica de ideais
+  - grupo de classes de ideais
+  - teorema das unidades de Dirichlet
+  - ramificacao e discriminante
+- **Curvas Elipticas**
+  - equacao de Weierstrass
+  - lei de grupo geometrica
+  - pontos de torcao
+  - teorema de Mordell-Weil (posto)
+  - curvas elipticas sobre corpos finitos
+  - contagem de pontos
+- **Aproximacao e Equacoes Diofantinas**
+  - fracoes continuas
+  - convergentes e melhor aproximacao
+  - equacao de Pell
+  - teorema de Roth (aproximacao)
+  - equacoes diofantinas lineares
+  - panorama do Ultimo Teorema de Fermat
+
+### Algebra Abstrata (Grupos, Aneis e Corpos)  ·  _[Superior]_
+- **Teoria dos Grupos**
+  - definicao de grupo e exemplos
+  - subgrupos
+  - classes laterais e teorema de Lagrange
+  - subgrupos normais e grupo quociente
+  - homomorfismos de grupo
+  - teoremas de isomorfismo
+  - grupos ciclicos
+  - grupo simetrico e ciclos
+  - acao de grupo
+  - teorema orbita-estabilizador
+  - teoremas de Sylow
+  - grupos abelianos finitamente gerados
+  - series de composicao
+  - grupos soluveis e nilpotentes
+- **Teoria dos Aneis**
+  - definicao de anel e exemplos
+  - ideais e anel quociente
+  - homomorfismos de anel
+  - dominio de integridade
+  - corpo de fracoes
+  - aneis de polinomios
+  - dominios euclidianos, DIP e DFU
+  - ideais primos e maximais
+  - criterio de Eisenstein
+- **Modulos**
+  - definicao de modulo sobre anel
+  - submodulos e quociente
+  - modulos livres e bases
+  - modulos sobre um DIP
+  - teorema de estrutura para modulos f.g.
+  - sequencias exatas curtas
+- **Teoria dos Corpos e de Galois**
+  - extensoes de corpos e grau
+  - elementos algebricos e transcendentes
+  - corpo de decomposicao
+  - corpos finitos
+  - extensoes normais e separaveis
+  - grupo de Galois
+  - correspondencia de Galois
+  - solubilidade por radicais
+  - construtibilidade com regua e compasso
+- **Algebra Comutativa (Introducao)**
+  - aneis e modulos noetherianos
+  - teorema da base de Hilbert
+  - localizacao
+  - Nullstellensatz de Hilbert (enunciado)
+  - espectro primo
+
+### Topologia Geral  ·  _[Superior]_
+- **Espacos Topologicos**
+  - definicao de topologia
+  - abertos e fechados
+  - base e sub-base
+  - vizinhancas
+  - interior, fecho e fronteira
+  - pontos de acumulacao
+  - topologia de subespaco
+  - topologia produto
+  - topologia quociente
+- **Continuidade e Homeomorfismos**
+  - funcao continua (definicao topologica)
+  - homeomorfismo
+  - invariantes topologicos
+  - topologia inicial e final
+  - convergencia de sequencias e redes
+- **Axiomas de Separacao**
+  - espacos T0, T1 e Hausdorff (T2)
+  - espacos regulares e normais
+  - lema de Urysohn
+  - teorema de extensao de Tietze
+- **Compacidade**
+  - cobertura aberta e subcobertura
+  - definicao de compacto
+  - teorema de Heine-Borel
+  - compacidade sequencial
+  - compacidade local
+  - teorema de Tychonoff
+  - compactificacao
+- **Conexidade**
+  - espaco conexo
+  - componentes conexas
+  - conexo por caminhos
+  - conexidade local
+- **Metrizacao e Enumerabilidade**
+  - primeiro e segundo axioma de enumerabilidade
+  - espaco separavel
+  - espacos metricos
+  - completude
+  - teorema de Baire
+  - teorema de metrizacao de Urysohn
+
+### Topologia Algebrica  ·  _[Avancado/Pesquisa]_
+- **Homotopia**
+  - homotopia de aplicacoes
+  - homotopia de caminhos
+  - equivalencia homotopica
+  - retracao e retracao por deformacao
+  - espaco contractil
+- **Grupo Fundamental**
+  - definicao do grupo fundamental (pi-1)
+  - dependencia do ponto-base
+  - grupo fundamental do circulo
+  - teorema de Seifert-van Kampen
+  - aplicacoes (teorema do ponto fixo de Brouwer)
+- **Espacos de Recobrimento**
+  - aplicacao de recobrimento
+  - levantamento de caminhos e homotopias
+  - recobrimento universal
+  - correspondencia entre recobrimentos e subgrupos
+- **Homologia**
+  - complexos simpliciais
+  - homologia simplicial
+  - homologia singular
+  - complexos de cadeias e operador bordo
+  - sequencia exata longa
+  - homologia celular (CW)
+  - numeros de Betti
+- **Cohomologia e Dualidade**
+  - cohomologia singular
+  - produto cup
+  - dualidade de Poincare
+  - caracteristica de Euler
+- **Superficies**
+  - classificacao de superficies compactas
+  - soma conexa
+  - orientabilidade
+  - genero
+
+### Analise Real e Teoria da Medida  ·  _[Superior]_
+- **Analise Real Rigorosa**
+  - construcao dos numeros reais
+  - supremo e infimo
+  - sequencias e limites
+  - criterio de Cauchy
+  - series e convergencia
+  - continuidade uniforme
+  - teorema de Bolzano-Weierstrass
+  - convergencia uniforme de funcoes
+- **Medida de Lebesgue**
+  - sigma-algebra
+  - medida exterior
+  - conjuntos mensuraveis
+  - medida de Lebesgue na reta
+  - conjunto de Vitali (nao-mensuravel)
+  - conjuntos de medida nula
+- **Integracao de Lebesgue**
+  - funcoes mensuraveis
+  - funcoes simples
+  - integral de Lebesgue
+  - teorema da convergencia monotona
+  - lema de Fatou
+  - teorema da convergencia dominada
+  - comparacao com integral de Riemann
+- **Espacos Lp**
+  - norma Lp
+  - desigualdade de Holder
+  - desigualdade de Minkowski
+  - completude de Lp (Riesz-Fischer)
+  - densidade e aproximacao
+- **Teoria Abstrata da Medida**
+  - espaco de medida
+  - medidas com sinal
+  - decomposicao de Hahn e Jordan
+  - teorema de Radon-Nikodym
+  - teorema de Fubini-Tonelli
+  - medida produto
+- **Probabilidade Medida-Teorica**
+  - espaco de probabilidade
+  - variavel aleatoria como funcao mensuravel
+  - esperanca como integral
+  - independencia
+  - lei dos grandes numeros
+  - teorema central do limite (visao)
+  - martingales (introducao)
+
+### Analise Funcional  ·  _[Avancado/Pesquisa]_
+- **Espacos Normados e de Banach**
+  - espaco vetorial normado
+  - espaco de Banach (completude)
+  - operadores lineares limitados
+  - norma de operador
+  - espaco dual
+  - funcionais lineares continuos
+- **Espacos de Hilbert**
+  - produto interno
+  - ortogonalidade
+  - desigualdade de Cauchy-Schwarz
+  - bases ortonormais
+  - teorema da projecao
+  - teorema de representacao de Riesz
+  - series de Fourier abstratas
+- **Teoremas Fundamentais**
+  - teorema de Hahn-Banach
+  - principio da limitacao uniforme (Banach-Steinhaus)
+  - teorema da aplicacao aberta
+  - teorema do grafico fechado
+- **Teoria Espectral**
+  - espectro de um operador
+  - operadores compactos
+  - operadores auto-adjuntos
+  - teorema espectral
+  - alternativa de Fredholm
+- **Topologias Fracas**
+  - topologia fraca
+  - topologia fraca-*
+  - teorema de Banach-Alaoglu
+  - reflexividade
+  - convergencia fraca
+- **Distribuicoes e Sobolev (Introducao)**
+  - funcoes teste
+  - distribuicoes (funcoes generalizadas)
+  - derivada fraca
+  - espacos de Sobolev
+  - imersoes de Sobolev (enunciado)
+
+### Teoria das Categorias  ·  _[Avancado/Pesquisa]_
+- **Categorias, Funtores e Transformacoes Naturais**
+  - definicao de categoria (objetos e morfismos)
+  - isomorfismo, mono e epi
+  - funtor covariante
+  - funtor contravariante
+  - transformacao natural
+  - isomorfismo natural
+  - categoria oposta
+- **Construcoes Universais**
+  - objeto inicial e terminal
+  - produto e coproduto
+  - propriedade universal
+  - limite e colimite
+  - pullback e pushout
+  - equalizadores
+- **Adjuncoes**
+  - funtores adjuntos
+  - unidade e counidade
+  - exemplo livre-esquecimento
+  - preservacao de limites por adjuntos
+- **Lema de Yoneda**
+  - funtores representaveis
+  - mergulho de Yoneda
+  - lema de Yoneda (enunciado e intuicao)
+- **Categorias Abelianas e Algebra Homologica**
+  - funtores exatos
+  - sequencias exatas
+  - funtores derivados
+  - Tor e Ext (visao)
+  - diagram chasing
+- **Monoides e Monadas (Introducao)**
+  - categoria monoidal
+  - monada
+  - aplicacoes em computacao
+
+### Logica Matematica e Fundamentos  ·  _[Superior]_
+- **Logica Proposicional**
+  - conectivos logicos
+  - tabelas-verdade
+  - tautologia e contradicao
+  - equivalencia logica
+  - formas normais (FNC/FND)
+  - consequencia semantica
+  - completude e consistencia
+- **Logica de Primeira Ordem**
+  - quantificadores
+  - estruturas e interpretacoes
+  - satisfacao e verdade
+  - teorema da completude de Godel
+  - teorema da compacidade
+  - teorema de Lowenheim-Skolem
+- **Teoria dos Conjuntos ZFC**
+  - paradoxo de Russell
+  - axiomas de Zermelo-Fraenkel
+  - axioma da escolha
+  - numeros ordinais
+  - numeros cardinais
+  - aritmetica cardinal
+  - hipotese do continuo
+  - boa ordenacao
+- **Computabilidade**
+  - maquina de Turing
+  - funcoes recursivas
+  - tese de Church-Turing
+  - problema da parada
+  - indecidibilidade
+  - reducoes entre problemas
+- **Teoremas de Incompletude**
+  - sistemas formais e axiomatizacao
+  - aritmetica de Peano
+  - numeracao de Godel
+  - primeiro teorema de incompletude
+  - segundo teorema de incompletude
+  - consequencias filosoficas
+- **Teoria dos Modelos e da Prova (Introducao)**
+  - modelos e categoricidade
+  - teorias completas
+  - deducao natural
+  - calculo de sequentes
+  - eliminacao de corte
+
+### Otimizacao (Linear, Convexa e Nao-Linear)  ·  _[Superior]_
+- **Programacao Linear**
+  - forma padrao de um PL
+  - poliedros e vertices
+  - solucoes basicas viaveis
+  - metodo simplex
+  - dualidade em PL
+  - teorema forte da dualidade
+  - folga complementar
+  - analise de sensibilidade
+- **Analise Convexa**
+  - conjuntos convexos
+  - funcoes convexas
+  - envoltoria convexa
+  - hiperplanos de separacao
+  - subgradiente
+  - conjugada de Fenchel
+  - cones convexos
+- **Otimizacao Convexa**
+  - problema convexo
+  - dualidade de Lagrange
+  - gap de dualidade
+  - condicoes KKT
+  - programacao cone de segunda ordem (SOCP)
+  - programacao semidefinida (SDP)
+- **Otimizacao Nao-Linear Irrestrita**
+  - condicoes de otimalidade (gradiente/hessiano)
+  - metodo do gradiente descendente
+  - metodo de Newton
+  - metodos quasi-Newton (BFGS)
+  - busca de linha
+  - regiao de confianca
+  - taxa de convergencia
+- **Otimizacao com Restricoes**
+  - multiplicadores de Lagrange
+  - metodos de penalidade
+  - metodos de barreira
+  - metodos de ponto interior
+  - programacao quadratica sequencial
+- **Otimizacao Nao-Suave e Estocastica**
+  - metodo do subgradiente
+  - gradiente estocastico (SGD)
+  - metodos proximais
+  - operador proximal
+  - ADMM
+- **Otimizacao Inteira e Combinatoria**
+  - programacao inteira
+  - relaxacao linear
+  - branch-and-bound
+  - planos de corte
+  - complexidade e heuristicas
+
+### Metodos Numericos (Analise Numerica)  ·  _[Superior]_
+- **Aritmetica de Ponto Flutuante e Erros**
+  - representacao IEEE 754
+  - erro de arredondamento
+  - erro absoluto e relativo
+  - numero de condicionamento
+  - estabilidade numerica
+  - propagacao de erros
+  - cancelamento catastrofico
+- **Solucao de Equacoes Nao-Lineares**
+  - metodo da bisseccao
+  - metodo de Newton-Raphson
+  - metodo da secante
+  - iteracao de ponto fixo
+  - criterios de convergencia
+  - ordem de convergencia
+- **Algebra Linear Numerica**
+  - eliminacao de Gauss e pivoteamento
+  - decomposicao LU
+  - decomposicao de Cholesky
+  - decomposicao QR
+  - metodos iterativos (Jacobi, Gauss-Seidel)
+  - gradiente conjugado
+  - decomposicao em valores singulares (SVD)
+  - calculo de autovalores (metodo QR e da potencia)
+- **Interpolacao e Aproximacao**
+  - interpolacao de Lagrange
+  - diferencas divididas de Newton
+  - splines cubicos
+  - minimos quadrados
+  - aproximacao de Chebyshev
+  - fenomeno de Runge
+- **Integracao e Diferenciacao Numerica**
+  - regra do trapezio
+  - regra de Simpson
+  - quadratura de Gauss
+  - quadratura adaptativa
+  - diferencas finitas para derivadas
+- **Solucao Numerica de Equacoes Diferenciais**
+  - metodo de Euler
+  - metodos de Runge-Kutta
+  - metodos multipasso
+  - estabilidade e rigidez (stiffness)
+  - diferencas finitas para EDP
+  - introducao ao metodo dos elementos finitos
+
+### Matematica Computacional  ·  _[Superior]_
+- **Complexidade Computacional**
+  - complexidade de tempo e espaco
+  - classes P e NP
+  - NP-completude
+  - reducoes polinomiais
+  - problemas intrataveis
+  - aproximabilidade
+- **Algoritmos e sua Analise**
+  - notacao assintotica (Big-O)
+  - dividir para conquistar
+  - teorema mestre
+  - programacao dinamica
+  - algoritmos gulosos
+  - backtracking
+- **Teoria dos Grafos Algoritmica**
+  - representacao de grafos
+  - busca em largura (BFS)
+  - busca em profundidade (DFS)
+  - caminho minimo (Dijkstra)
+  - Bellman-Ford
+  - arvore geradora minima
+  - fluxo maximo (Ford-Fulkerson)
+- **Algebra Computacional**
+  - aritmetica modular rapida
+  - exponenciacao rapida
+  - transformada rapida de Fourier (FFT)
+  - bases de Grobner
+  - algoritmos de fatoracao de inteiros
+- **Metodos de Monte Carlo**
+  - geracao de numeros pseudoaleatorios
+  - integracao de Monte Carlo
+  - reducao de variancia
+  - cadeias de Markov Monte Carlo (MCMC)
+  - algoritmo de Metropolis-Hastings
+  - amostragem de Gibbs
+
+### Equacoes Diferenciais Aplicadas  ·  _[Superior]_
+- **Equacoes Diferenciais Ordinarias**
+  - EDO de primeira ordem (separaveis, exatas, lineares)
+  - EDO linear de ordem superior
+  - coeficientes constantes e variacao de parametros
+  - sistemas lineares de EDO
+  - teorema de existencia e unicidade (Picard-Lindelof)
+  - transformada de Laplace
+- **Sistemas Dinamicos**
+  - pontos de equilibrio
+  - estabilidade e linearizacao
+  - plano de fase
+  - classificacao de pontos criticos
+  - ciclos limite
+  - bifurcacoes
+  - introducao ao caos
+- **Equacoes Diferenciais Parciais Classicas**
+  - equacao do calor
+  - equacao da onda
+  - equacao de Laplace/Poisson
+  - separacao de variaveis
+  - condicoes de contorno
+  - problemas de Sturm-Liouville
+- **Analise de Fourier Aplicada**
+  - series de Fourier
+  - transformada de Fourier
+  - convolucao
+  - transformada de Laplace aplicada
+  - aplicacoes a EDP
+- **Calculo Variacional**
+  - funcionais
+  - equacao de Euler-Lagrange
+  - principio de minima acao
+  - problemas isoperimetricos
+  - condicoes de contorno naturais
+- **Modelagem Matematica**
+  - modelos populacionais (logistico)
+  - modelos predador-presa (Lotka-Volterra)
+  - modelos epidemiologicos (SIR)
+  - equacoes de reacao-difusao
+  - adimensionalizacao
+
+### Matematica Financeira Quantitativa  ·  _[Superior]_
+- **Fundamentos Financeiros**
+  - juros simples e compostos
+  - valor presente e valor futuro
+  - anuidades e perpetuidades
+  - amortizacao de emprestimos
+  - taxa interna de retorno (TIR)
+  - valor presente liquido (VPL)
+- **Teoria de Portfolio**
+  - retorno esperado e risco (variancia)
+  - covariancia e correlacao de ativos
+  - diversificacao
+  - fronteira eficiente de Markowitz
+  - modelo CAPM
+  - indice de Sharpe
+- **Calculo Estocastico**
+  - movimento browniano (processo de Wiener)
+  - martingales
+  - integral de Ito
+  - lema de Ito
+  - equacoes diferenciais estocasticas
+  - processo de Ornstein-Uhlenbeck
+- **Precificacao de Derivativos**
+  - opcoes de compra e venda (call/put)
+  - modelo binomial (CRR)
+  - medida neutra ao risco
+  - equacao e formula de Black-Scholes
+  - as gregas (delta, gamma, vega, theta)
+  - cobertura delta (hedging)
+  - paridade put-call
+- **Gestao de Risco**
+  - Value at Risk (VaR)
+  - Expected Shortfall (CVaR)
+  - modelagem de volatilidade (GARCH)
+  - testes de estresse
+  - risco de credito (introducao)
+
+### Teoria dos Jogos  ·  _[Superior]_
+- **Jogos Estrategicos (Forma Normal)**
+  - jogo em forma normal
+  - estrategias dominantes e dominadas
+  - equilibrio de Nash
+  - estrategias mistas
+  - dilema do prisioneiro
+  - existencia do equilibrio de Nash
+- **Jogos Sequenciais**
+  - forma extensiva e arvore do jogo
+  - informacao perfeita e imperfeita
+  - inducao retroativa
+  - equilibrio perfeito em subjogos
+  - compromisso e ameacas criveis
+- **Jogos de Soma Zero**
+  - matriz de payoffs
+  - estrategias maximin e minimax
+  - teorema minimax de von Neumann
+  - valor do jogo
+  - solucao via programacao linear
+- **Jogos Cooperativos**
+  - funcao caracteristica
+  - coalizoes
+  - nucleo (core)
+  - valor de Shapley
+  - poder de barganha
+- **Informacao Incompleta e Desenho de Mecanismos**
+  - jogos bayesianos
+  - equilibrio bayesiano de Nash
+  - leiloes (tipos e estrategias)
+  - desenho de mecanismos
+  - compatibilidade de incentivos
+  - teorema da revelacao
+- **Jogos Evolutivos e Repetidos**
+  - estrategia evolutivamente estavel (ESS)
+  - dinamica do replicador
+  - jogos repetidos
+  - teorema folk
+  - estrategia tit-for-tat
+
+### Pesquisa Operacional  ·  _[Superior]_
+- **Modelagem e Programacao Matematica**
+  - formulacao de problemas de decisao
+  - programacao linear aplicada
+  - programacao inteira aplicada
+  - programacao por metas
+  - analise de cenarios
+- **Teoria das Filas**
+  - processos de chegada e servico
+  - notacao de Kendall
+  - modelo M/M/1
+  - modelo M/M/c
+  - lei de Little
+  - medidas de desempenho de filas
+- **Cadeias de Markov e Decisao**
+  - estados e matriz de transicao
+  - distribuicao estacionaria
+  - cadeias absorventes
+  - processos de decisao de Markov (MDP)
+  - equacao de Bellman
+  - iteracao de valor e de politica
+- **Gestao de Estoques**
+  - modelo do lote economico (EOQ)
+  - ponto de reposicao
+  - estoque de seguranca
+  - modelos com demanda estocastica (newsvendor)
+- **Otimizacao em Redes e Projetos**
+  - problema de transporte
+  - problema de atribuicao
+  - fluxo de custo minimo
+  - PERT e CPM
+  - caminho critico
+- **Simulacao**
+  - simulacao de eventos discretos
+  - geracao de variaveis aleatorias
+  - metodo da transformada inversa
+  - analise estatistica de resultados
+  - validacao de modelos
+
+### Criptografia Matematica  ·  _[Avancado/Pesquisa]_
+- **Fundamentos Aritmeticos**
+  - aritmetica modular
+  - exponenciacao modular rapida
+  - teorema de Euler aplicado
+  - problema do logaritmo discreto
+  - teste de primalidade de Miller-Rabin
+  - geracao de primos grandes
+- **Criptografia de Chave Publica**
+  - principio de chave publica/privada
+  - algoritmo RSA (geracao, cifra, decifra)
+  - troca de chaves de Diffie-Hellman
+  - criptossistema de ElGamal
+  - dificuldade da fatoracao
+- **Criptografia de Curvas Elipticas**
+  - grupo de pontos de curva eliptica
+  - problema do logaritmo discreto eliptico
+  - Diffie-Hellman eliptico (ECDH)
+  - assinatura ECDSA
+- **Criptografia Simetrica**
+  - cifras de bloco e de fluxo
+  - corpos finitos GF(2^n)
+  - estrutura matematica do AES
+  - modos de operacao
+  - rede de substituicao-permutacao
+- **Funcoes Hash e Assinaturas Digitais**
+  - funcoes hash criptograficas
+  - resistencia a colisao
+  - assinaturas digitais
+  - codigos de autenticacao de mensagem (MAC)
+- **Topicos Avancados**
+  - compartilhamento de segredos de Shamir
+  - provas de conhecimento zero
+  - criptografia baseada em reticulados (lattices)
+  - problema LWE
+  - panorama pos-quantico
+
+### Matematica para Machine Learning  ·  _[Superior]_
+- **Algebra Linear para ML**
+  - vetores, matrizes e operacoes
+  - espacos vetoriais e bases
+  - autovalores e autovetores
+  - decomposicao em valores singulares (SVD)
+  - analise de componentes principais (PCA)
+  - normas de vetores e matrizes
+  - projecoes ortogonais
+- **Calculo Multivariavel e Otimizacao**
+  - gradiente
+  - matriz jacobiana
+  - matriz hessiana
+  - regra da cadeia multivariavel
+  - retropropagacao (backpropagation)
+  - gradiente descendente e variantes
+  - diferenciacao automatica
+- **Probabilidade e Estatistica para ML**
+  - distribuicoes de probabilidade
+  - esperanca e variancia
+  - teorema de Bayes
+  - estimacao por maxima verossimilhanca (MLE)
+  - inferencia bayesiana (MAP)
+  - entropia e divergencia de Kullback-Leibler
+  - estimacao de densidade
+- **Teoria do Aprendizado Estatistico**
+  - minimizacao do risco empirico
+  - compromisso vies-variancia
+  - sobreajuste e regularizacao
+  - dimensao VC
+  - limites de generalizacao
+  - validacao cruzada (base teorica)
+- **Metodos Kernel e Espacos de Hilbert**
+  - truque do kernel
+  - espaco de Hilbert com nucleo reprodutor (RKHS)
+  - funcoes kernel (RBF, polinomial)
+  - fundamento matematico das SVM
+  - teorema do representante
+- **Teoria da Informacao e Redes Neurais**
+  - entropia de Shannon
+  - informacao mutua
+  - entropia cruzada como funcao de perda
+  - teorema da aproximacao universal
+  - funcoes de ativacao
+  - geometria da paisagem de otimizacao
